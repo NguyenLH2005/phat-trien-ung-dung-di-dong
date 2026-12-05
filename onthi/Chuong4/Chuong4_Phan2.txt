@@ -1,0 +1,302 @@
+Cau 1: Điều hướng lồng nhau (nested navigation) trong Flutter (Slide 37) là gì?
+A. Một ứng dụng có nhiều hơn một `Navigator`, thường gặp khi điều hướng độc lập bên trong từng thẻ của `NavigationBar`
+B. Việc gọi `Navigator.push` nhiều lần liên tiếp trên cùng một màn hình
+C. Việc lồng nhiều `MaterialApp` vào nhau
+D. Việc đặt `AppBar` bên trong `Drawer`
+Cau 2: Theo minh họa ở Slide 38, điểm khác biệt khi nhấn `PUSH` giữa việc dùng `Navigator` mặc định của ứng dụng và dùng `Navigator` riêng cho từng thẻ (`red`, `green`, `blue`) là gì?
+A. Dùng `Navigator` riêng cho từng thẻ giúp thanh `NavigationBar` bên dưới vẫn luôn hiển thị khi chuyển sang trang con; còn dùng `Navigator` mặc định sẽ đẩy trang mới đè che mất thanh điều hướng dưới
+B. Dùng `Navigator` riêng cho từng thẻ sẽ xóa hết dữ liệu của các thẻ khác
+C. Dùng `Navigator` mặc định không thể quay lại trang trước
+D. Không có sự khác biệt nào về giao diện
+Cau 3: Trong Navigator 1.0 (Slide 39), phương thức `pushReplacement` / `pushReplacementNamed` có chức năng gì?
+A. Đẩy thêm trang mới lên trên đỉnh ngăn xếp và giữ nguyên trang cũ bên dưới
+B. Thay thế trang hiện thời trên đỉnh ngăn xếp bằng trang mới
+C. Xóa toàn bộ các trang trong ngăn xếp trừ trang đầu tiên
+D. Đổi vị trí hai trang trên cùng của ngăn xếp
+Cau 4: Phương thức `popUntil(context, predicate)` của `Navigator` (Slide 39) hoạt động như thế nào?
+A. Chỉ đóng đúng 1 trang hiện tại
+B. Gọi `pop` liên tiếp cho đến khi hàm điều kiện `predicate` trả về `true`
+C. Đóng toàn bộ ứng dụng
+D. Thêm trang mới cho đến khi `predicate` trả về `false`
+Cau 5: Trong `popUntil` hoặc `pushAndRemoveUntil`, hàm tiện ích nào của `ModalRoute` thường được dùng để tạo `predicate` dựa trên tên route (Slide 39)?
+A. `ModalRoute.of()`
+B. `ModalRoute.withName()`
+C. `ModalRoute.byPath()`
+D. `ModalRoute.equals()`
+Cau 6: Phương thức `pushAndRemoveUntil` / `pushNamedAndRemoveUntil` của `Navigator` (Slide 39) thực hiện thao tác nào?
+A. Chỉ xóa các trang cũ mà không thêm trang mới
+B. Thêm trang mới vào ngăn xếp và xóa các trang trước đó cho đến khi `predicate` trả về `true`
+C. Thay thế trang đầu tiên ở đáy ngăn xếp
+D. Tạm ẩn các trang cũ mà không xóa khỏi bộ nhớ
+Cau 7: Những nhược điểm nào sau đây của Navigator 1.0 (Navigator API) được nêu ở Slide 40? (Chọn 2 đáp án)
+A. Không thể hiện ngăn xếp route ra cho nhà phát triển, nên phải tự ghi nhớ và khó xử lý các thao tác thêm/xóa trang phức tạp ở giữa ngăn xếp
+B. Trong trường hợp có các navigator lồng nhau, nút Back trên thiết bị Android có thể không hoạt động đúng
+C. Không hỗ trợ truyền tham số khi chuyển trang
+D. Không thể chạy trên hệ điều hành iOS
+Cau 8: Đặc điểm cốt lõi của Navigator 2.0 (Router API) ở Slide 41 là gì?
+A. Là API dạng mệnh lệnh, chỉ cho phép gọi `push` và `pop`
+B. Là API dạng khai báo (declarative), trong đó ngăn xếp route của `Navigator` được tái tạo dựa trên sự thay đổi trạng thái ứng dụng
+C. Thay thế hoàn toàn và không thể dùng chung với Navigator 1.0
+D. Chỉ hỗ trợ cho ứng dụng web, không hỗ trợ mobile
+Cau 9: Phát biểu nào sau đây là ĐÚNG về Navigator 2.0 (Router API) (Slide 41)? (Chọn 2 đáp án)
+A. Mạnh mẽ, mềm dẻo hơn và khắc phục hầu hết nhược điểm của Navigator 1.0, nhưng cài đặt trực tiếp khá phức tạp/dài dòng
+B. Nhà phát triển thường không dùng trực tiếp Router API mà dùng các thư viện wrapper như `go_router` hoặc `beamer`
+C. Cài đặt trực tiếp Router API luôn ngắn gọn hơn Navigator 1.0
+D. Không thể hoạt động cùng với Navigator API (1.0)
+Cau 10: Hai thư viện wrapper phổ biến cho Navigator 2.0 được giới thiệu ở Slide 41 là gì? (Chọn 2 đáp án)
+A. `go_router`
+B. `beamer`
+C. `http_router`
+D. `drawer_nav`
+Cau 11: Lệnh Flutter CLI dùng để thêm gói `go_router` vào dự án là gì (Slide 42)?
+A. `flutter install go_router`
+B. `flutter pub add go_router`
+C. `dart get go_router`
+D. `flutter create go_router`
+Cau 12: Để tích hợp đối tượng `_router` (kiểu `GoRouter`) vào `MaterialApp` (Slide 43), ta dùng hàm xây dựng và thuộc tính nào?
+A. `MaterialApp(router: _router)`
+B. `MaterialApp.router(routerConfig: _router)`
+C. `MaterialApp(routes: _router)`
+D. `MaterialApp.go(config: _router)`
+Cau 13: Trong `GoRouter`, danh sách các tuyến đường trong thuộc tính `routes` được cấu hình bằng các đối tượng thuộc lớp nào (Slide 43)?
+A. `MaterialPageRoute`
+B. `GoRoute`
+C. `NamedRoute`
+D. `RouteConfig`
+Cau 14: Cho khai báo `GoRoute(path: '/users/:userId', builder: (context, state) => ...)`. Làm thế nào để lấy giá trị `userId` từ đường dẫn `/users/123` (Slide 44)?
+A. `state.pathParameters['userId']`
+B. `state.uri.queryParameters['userId']`
+C. `state.extra['userId']`
+D. `ModalRoute.of(context)!.settings.arguments`
+Cau 15: Cho đường dẫn chứa chuỗi truy vấn `/users?filter=admins`. Làm thế nào để lấy giá trị của `filter` trong `builder` của `GoRoute` (Slide 44)?
+A. `state.pathParameters['filter']`
+B. `state.uri.queryParameters['filter']`
+C. `state.query['filter']`
+D. `state.params['filter']`
+Cau 16: Xét cấu hình route con trong `GoRouter` (Slide 45): `GoRoute(path: '/', builder: ..., routes: [ GoRoute(path: 'details', builder: ...) ])`. Khi điều hướng trực tiếp đến `'/details'`, cấu trúc ngăn xếp điều hướng sẽ như thế nào?
+A. Chỉ có duy nhất `DetailsScreen` trong ngăn xếp
+B. Route cha (`HomeScreen`) sẽ nằm bên dưới route con (`DetailsScreen`) trong ngăn xếp điều hướng
+C. Route con nằm bên dưới route cha
+D. Báo lỗi vì `path: 'details'` thiếu dấu `/` ở đầu
+Cau 17: Thuộc tính nào của `GoRouter` dùng để chỉ định đường dẫn trang đầu tiên khi ứng dụng khởi chạy (ví dụ `'/details'`) (Slide 46)?
+A. `initialRoute`
+B. `initialLocation`
+C. `homePath`
+D. `startUrl`
+Cau 18: Trong `GoRouter`, hai thuộc tính `debugLogDiagnostics: true` và `errorBuilder` (Slide 46) lần lượt có chức năng gì? (Chọn 2 đáp án)
+A. `debugLogDiagnostics: true` bật tính năng ghi nhật ký chẩn đoán quá trình điều hướng
+B. `errorBuilder` định nghĩa màn hình lỗi tùy biến hiển thị khi điều hướng gặp lỗi (ví dụ đường dẫn không tồn tại)
+C. `debugLogDiagnostics: true` ẩn dải băng DEBUG trên màn hình
+D. `errorBuilder` tự động sửa lỗi chính tả trong URL
+Cau 19: Phương thức `context.go('/users/123')` trong `go_router` (Slide 47) tác động đến ngăn xếp trang như thế nào?
+A. Luôn đẩy thêm trang mới chồng lên ngăn xếp cũ
+B. Thay thế ngăn xếp trang hiện thời bằng các trang được cấu hình tương ứng với `path`
+C. Chỉ quay lại trang trước đó
+D. Xóa sạch dữ liệu trong `GoRouterState`
+Cau 20: Theo Slide 47, cách viết nào dùng để gọi `context.go()` kèm theo chuỗi truy vấn (`queryParameters: {'filter': 'abc'}`)?
+A. `context.go('/users/123', queryParameters: {'filter': 'abc'})`
+B. `context.go(Uri(path: '/users/123', queryParameters: {'filter': 'abc'}).toString())`
+C. `context.go('/users/123', arguments: {'filter': 'abc'})`
+D. `context.goQuery('/users/123', {'filter': 'abc'})`
+Cau 21: Hai phương thức nào của `go_router` cho phép thêm trực tiếp một trang lên đỉnh ngăn xếp `Navigator` và đẩy trang hiện tại ra khỏi ngăn xếp (Slide 48)? (Chọn 2 đáp án)
+A. `context.push()`
+B. `context.pop()`
+C. `context.replaceAll()`
+D. `context.back()`
+Cau 22: Khi đang sử dụng `go_router`, lập trình viên có thể tiếp tục dùng `Navigator.of(context).push(...)` (Navigator 1.0) trong ứng dụng hay không (Slide 48)?
+A. Không, trình biên dịch sẽ báo lỗi
+B. Có, vẫn có thể tiếp tục sử dụng Navigator API (Navigator 1.0) để push và pop trang
+C. Chỉ dùng được trên nền tảng Web
+D. Chỉ dùng được khi tắt `GoRouter`
+Cau 23: Trong `go_router` (Slide 49), để mở trang `'/page2'` và chờ nhận về một giá trị kiểu `bool?`, ta viết lệnh nào?
+A. `final bool? result = await context.go<bool>('/page2');`
+B. `final bool? result = await context.push<bool>('/page2');`
+C. `final bool? result = context.pop<bool>('/page2');`
+D. `final bool? result = await context.open<bool>('/page2');`
+Cau 24: Tại trang con khi dùng `go_router` (Slide 49), lệnh nào dùng để đóng trang và trả giá trị `true` về trang trước đó?
+A. `context.go(true)`
+B. `context.pop(true)`
+C. `context.return(true)`
+D. `context.push(true)`
+Cau 25: Ngoài tham số đường dẫn và chuỗi truy vấn, `go_router` hỗ trợ gửi kèm một đối tượng dữ liệu bất kỳ khi điều hướng thông qua tham số nào (Slide 49)?
+A. `arguments`
+B. `extra`
+C. `payload`
+D. `body`
+Cau 26: Khi điều hướng bằng `context.go('/123', extra: 'abc');`, làm thế nào để đọc lại chuỗi `'abc'` tại trang đích (Slide 49)?
+A. `final String extraString = GoRouterState.of(context).extra! as String;`
+B. `final String extraString = ModalRoute.of(context)!.extra! as String;`
+C. `final String extraString = Navigator.of(context).extra as String;`
+D. `final String extraString = context.extra as String;`
+Cau 27: Thuộc tính `redirect` trong `go_router` (Slide 50) dùng để làm gì?
+A. Tự động chuyển hướng trang dựa trên trạng thái ứng dụng khi điều hướng xảy ra (ví dụ chưa đăng nhập thì chuyển sang `'/signin'`)
+B. Tạo hiệu ứng trượt khi chuyển trang
+C. Khóa xoay màn hình
+D. Chuyển đổi giữa chế độ sáng và tối
+Cau 28: Bên trong hàm callback `redirect: (BuildContext context, GoRouterState state)` (Slide 50), nếu không muốn chuyển hướng mà giữ nguyên đường dẫn người dùng yêu cầu, ta trả về giá trị nào?
+A. `''` (chuỗi rỗng)
+B. `'/'`
+C. `null`
+D. `false`
+Cau 29: Phát biểu nào sau đây là ĐÚNG về `redirect` và `refreshListenable` trong `go_router` (Slide 50)? (Chọn 2 đáp án)
+A. Callback `redirect` có thể được thêm vào hàm xây dựng của `GoRouter` (toàn cục) hoặc hàm xây dựng của từng `GoRoute`
+B. Thuộc tính `refreshListenable: authState` sẽ tự động thực thi lại `redirect` mỗi khi `authState` báo hiệu thay đổi
+C. `redirect` chỉ chạy đúng một lần duy nhất khi mở app dù có `refreshListenable`
+D. `refreshListenable` chỉ dùng được cho trang báo lỗi `errorBuilder`
+Cau 30: Trong `go_router`, để tùy biến hiệu ứng chuyển trang cho một `GoRoute` cụ thể (Slide 51), ta dùng tham số nào thay cho `builder` và trả về lớp nào?
+A. Tham số `pageBuilder` trả về `CustomTransitionPage`
+B. Tham số `transitionBuilder` trả về `MaterialPageRoute`
+C. Tham số `animationBuilder` trả về `Hero`
+D. Tham số `routeBuilder` trả về `AnimatedContainer`
+Cau 31: Trong ví dụ `CustomTransitionPage` (Slide 51), thuộc tính `key` của trang được truyền giá trị nào?
+A. `UniqueKey()`
+B. `state.pageKey`
+C. `ValueKey(context)`
+D. `GlobalKey()`
+Cau 32: Trong `CustomTransitionPage` ở Slide 51, hiệu ứng `FadeTransition` được điều khiển thông qua thuộc tính nào?
+A. `position`
+B. `opacity`
+C. `scale`
+D. `turns`
+Cau 33: Khi một `GoRoute` được đặt tên bằng thuộc tính `name: 'song'` và `path: 'songs/:songId'` (Slide 52), ta dùng phương thức nào để điều hướng bằng tên?
+A. `context.go('song', pathParameters: {'songId': '123'});`
+B. `context.goNamed('song', pathParameters: {'songId': '123'});`
+C. `context.pushRoute('song', params: {'songId': '123'});`
+D. `Navigator.goNamed(context, 'song');`
+Cau 34: Khi muốn chuyển hướng trong callback `redirect` dựa trên tên của `GoRoute` (thay vì viết cứng URL chuỗi) (Slide 53), ta dùng phương thức nào?
+A. `context.namedLocation('signIn')`
+B. `context.goNamed('signIn')`
+C. `state.nameOf('signIn')`
+D. `GoRouter.findName('signIn')`
+Cau 35: `go_router` hỗ trợ điều hướng lồng nhau (nested navigation) thông qua hai lớp nào (Slide 54)? (Chọn 2 đáp án)
+A. `ShellRoute`
+B. `StatefulShellRoute`
+C. `NestedRoute`
+D. `SubNavigatorRoute`
+Cau 36: Khái niệm "deep linking" được đề cập ở Slide 54 có nghĩa là gì?
+A. Liên kết hai `StatefulWidget` bằng `InheritedWidget`
+B. Mở ứng dụng trực tiếp tại một trang cụ thể thông qua một URI (đường dẫn)
+C. Gọi `Navigator.push` lồng nhau quá 5 cấp
+D. Tải hình ảnh từ một liên kết URL sâu trên máy chủ
+Cau 37: Theo Slide 56, trong hệ thống thiết kế Material, hai tùy chọn chính cho điều hướng (cùng với `Scaffold`) là gì?
+A. Tab và Drawer
+B. Slider và Checkbox
+C. Card và Stack
+D. Dialog và SnackBar
+Cau 38: Để thêm một ngăn kéo điều hướng (Drawer) vào màn hình `Scaffold` (Slide 56), ta gán widget `Drawer` vào thuộc tính nào?
+A. `leftMenu`
+B. `drawer`
+C. `sideBar`
+D. `navigationDrawer`
+Cau 39: Trong ví dụ cài đặt `Drawer` (Slide 57), tại sao các mục bên trong `Drawer` thường được đặt trong một `ListView`?
+A. Để đảm bảo người dùng có thể cuộn qua tất cả các tùy chọn nếu không đủ không gian theo chiều dọc
+B. Vì `Drawer` chỉ nhận duy nhất `ListView` làm `child`
+C. Để các mục tự động xếp theo chiều ngang
+D. Để tự động đóng `Drawer` khi vuốt lên
+Cau 40: Widget nào được đặt ở đầu `ListView` bên trong `Drawer` (Slide 57) để hiển thị phần tiêu đề/ảnh nền nổi bật của ngăn kéo?
+A. `AppBar`
+B. `DrawerHeader`
+C. `DrawerTitle`
+D. `TopBanner`
+Cau 41: Trong `Drawer` (Slide 57), lệnh nào được gọi trong `onTap` của `ListTile` để đóng ngăn kéo `Drawer` lại sau khi người dùng chọn một mục?
+A. `Drawer.close(context);`
+B. `Navigator.pop(context);`
+C. `Scaffold.of(context).hide();`
+D. `context.exit();`
+Cau 42: Trong ví dụ `Drawer` (Slide 57), thuộc tính `padding: EdgeInsets.zero` trên `ListView` có tác dụng gì?
+A. Loại bỏ khoảng đệm mặc định ở phía trên của `ListView`, giúp `DrawerHeader` phủ kín lên sát mép trên (thanh trạng thái)
+B. Xóa khoảng cách chữ trong các `ListTile`
+C. Thu nhỏ chiều rộng `Drawer` về 0
+D. Ẩn toàn bộ phần tiêu đề `DrawerHeader`
+Cau 43: Khi làm việc với Tab trong Flutter (Slide 58), ba thành phần chính nào phối hợp với nhau?
+A. `TabBar`, `TabBarView` và `TabController`
+B. `TabHeader`, `TabBody` và `TabState`
+C. `NavigationBar`, `IndexedStack` và `PageController`
+D. `AppBar`, `ListView` và `ScrollController`
+Cau 44: Vai trò của `TabBar` và `TabBarView` lần lượt là gì (Slide 58)? (Chọn 2 đáp án)
+A. `TabBar` dùng để tạo thanh hiển thị các thẻ tab (biểu tượng/tiêu đề)
+B. `TabBarView` dùng để tạo phần nội dung hiển thị tương ứng với từng tab
+C. `TabBar` chứa nội dung chính của trang; `TabBarView` chỉ chứa biểu tượng
+D. Cả hai đều tự động đồng bộ mà không cần `TabController`
+Cau 45: Vai trò của `TabController` trong điều hướng bằng Tab là gì (Slide 58)?
+A. Vẽ biểu tượng cho từng tab
+B. Đồng bộ hóa tab đang được chọn trên `TabBar` với phần nội dung tương ứng trong `TabBarView`
+C. Tạo hiệu ứng trượt khi mở `Drawer`
+D. Quản lý ngăn xếp các URL của `go_router`
+Cau 46: Widget nào giúp tự động tạo và chia sẻ chung một `TabController` cho các widget hậu duệ (`TabBar` và `TabBarView`) mà không cần tự khởi tạo thủ công (Slide 58–59)?
+A. `SharedTabController`
+B. `DefaultTabController`
+C. `InheritedTab`
+D. `AutoTabWrapper`
+Cau 47: Trong `DefaultTabController(length: 3, child: Scaffold(...))` (Slide 59–60), giá trị `length: 3` biểu thị điều gì?
+A. Chiều cao của `TabBar` là 3
+B. Tổng số lượng tab là 3 (phải khớp với số `Tab` trong `TabBar` và số widget con trong `TabBarView`)
+C. Thời gian chuyển tab là 3 giây
+D. Số lần được phép chuyển tab tối đa
+Cau 48: Trong ví dụ Tabs Demo (Slide 59–60), `TabBar` và `TabBarView` lần lượt được đặt vào vị trí nào trong `Scaffold`?
+A. `TabBar` đặt ở thuộc tính `bottom` của `AppBar`; `TabBarView` đặt ở thuộc tính `body` của `Scaffold`
+B. `TabBar` đặt ở `bottomNavigationBar`; `TabBarView` đặt ở `drawer`
+C. `TabBar` đặt ở `title` của `AppBar`; `TabBarView` đặt ở `floatingActionButton`
+D. Cả hai cùng đặt trong `body` của `Scaffold` mà không cần `AppBar`
+Cau 49: Nếu muốn đăng xuất người dùng và xóa sạch toàn bộ các màn hình trước đó trong ngăn xếp bằng Navigator 1.0 để người dùng không thể nhấn Back quay lại, ta dùng phương thức nào với `predicate` luôn trả về `false`?
+A. `Navigator.pushReplacement`
+B. `Navigator.pushAndRemoveUntil` (hoặc `pushNamedAndRemoveUntil`)
+C. `Navigator.pop`
+D. `Navigator.pushNamed`
+Cau 50: Trong ví dụ Slide 45, tại sao `GoRoute` con (`DetailsScreen`) nằm trong `routes` của `GoRoute` cha (`path: '/'`) lại khai báo `path: 'details'` (không có dấu `/` ở đầu)?
+A. Vì đường dẫn của route con được ghép nối tương đối vào sau đường dẫn của route cha (tạo thành `'/details'`)
+B. Vì `go_router` cấm dùng dấu `/` ở mọi route
+C. Vì `details` là một `queryParameter`
+D. Vì `DetailsScreen` là một `Drawer`
+
+DAP AN
+1. A
+2. A
+3. B
+4. B
+5. B
+6. B
+7. A,B
+8. B
+9. A,B
+10. A,B
+11. B
+12. B
+13. B
+14. A
+15. B
+16. B
+17. B
+18. A,B
+19. B
+20. B
+21. A,B
+22. B
+23. B
+24. B
+25. B
+26. A
+27. A
+28. C
+29. A,B
+30. A
+31. B
+32. B
+33. B
+34. A
+35. A,B
+36. B
+37. A
+38. B
+39. A
+40. B
+41. B
+42. A
+43. A
+44. A,B
+45. B
+46. B
+47. B
+48. A
+49. B
+50. A

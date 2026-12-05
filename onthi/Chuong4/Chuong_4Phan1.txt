@@ -1,0 +1,302 @@
+Cau 1: Flutter hỗ trợ hai cơ chế điều hướng chính nào sau đây? (Chọn 2 đáp án)
+A. Dạng mệnh lệnh (imperative) với Navigator API (Navigator 1.0)
+B. Dạng khai báo (declarative) với Router API (Navigator 2.0)
+C. Dạng tuyến tính (linear) với ListView API
+D. Dạng bất đồng bộ (async) với Isolate API
+Cau 2: Trong Flutter, các thuật ngữ "màn hình" (screen) và "trang" (page) được gọi chung là gì?
+A. View
+B. Activity
+C. Tuyến đường (route)
+D. Fragment
+Cau 3: Trong Navigator 1.0 (Navigator API), các trang được tổ chức theo cấu trúc dữ liệu nào?
+A. Hàng đợi (Queue)
+B. Ngăn xếp (Stack)
+C. Danh sách liên kết vòng (Circular Linked List)
+D. Cây nhị phân (Binary Tree)
+Cau 4: Để truy xuất đến widget `Navigator` gần nhất trong cây widget, ta sử dụng cú pháp nào?
+A. Navigator.get(context)
+B. Navigator.of(context)
+C. Context.navigator()
+D. Route.of(context)
+Cau 5: Trong trường hợp thông thường và trường hợp cần điều hướng lồng nhau (nested navigation), việc sử dụng widget `Navigator` khác nhau như thế nào?
+A. Trường hợp thông thường dùng `Navigator` được tạo sẵn bởi `MaterialApp`; khi cần điều hướng lồng nhau thì có thể trực tiếp tạo thêm widget `Navigator`
+B. Luôn phải tự khởi tạo `Navigator` thủ công ở mọi màn hình
+C. `MaterialApp` không tự tạo `Navigator`
+D. Mỗi ứng dụng Flutter chỉ được phép có duy nhất một `Navigator`
+Cau 6: Giả sử ngăn xếp `Navigator` hiện đang có các trang từ dưới lên trên là `LoginScreen`, `OnboardingScreen`, `Home`, `GroceryScreen`. Khi gọi `Navigator.push()` đến `GroceryItemScreen`, màn hình nào sẽ nằm trên đỉnh ngăn xếp?
+A. Home
+B. GroceryScreen
+C. GroceryItemScreen
+D. LoginScreen
+Cau 7: Tiếp theo câu trên, khi đang ở `GroceryItemScreen` và gọi `Navigator.pop(context)`, màn hình nào sẽ được hiển thị trở lại?
+A. LoginScreen
+B. OnboardingScreen
+C. Home
+D. GroceryScreen
+Cau 8: Hai cách viết nào sau đây dùng để chuyển từ `FirstRoute` sang `SecondRoute` trong Navigator 1.0? (Chọn 2 đáp án)
+A. `Navigator.push(context, MaterialPageRoute(builder: (context) => const SecondRoute()));`
+B. `Navigator.of(context).push(MaterialPageRoute(builder: (context) => const SecondRoute()));`
+C. `Navigator.pop(context, const SecondRoute());`
+D. `Navigator.open(context, const SecondRoute());`
+Cau 9: Hai cách viết nào sau đây dùng để đóng trang hiện tại (`SecondRoute`) và quay trở lại trang trước đó (`FirstRoute`)? (Chọn 2 đáp án)
+A. `Navigator.pop(context);`
+B. `Navigator.of(context).pop();`
+C. `Navigator.back(context);`
+D. `Navigator.close(context);`
+Cau 10: Khi muốn gửi dữ liệu (`todos[index]`) sang `DetailScreen` thông qua `MaterialPageRoute` mà không truyền trực tiếp qua constructor, ta đặt dữ liệu vào thuộc tính nào?
+A. `data: todos[index]`
+B. `settings: RouteSettings(arguments: todos[index])`
+C. `extra: todos[index]`
+D. `params: todos[index]`
+Cau 11: Tại `DetailScreen`, câu lệnh nào được dùng để đọc tham số `Todo` đã truyền qua `RouteSettings`?
+A. `final todo = Navigator.of(context).arguments as Todo;`
+B. `final todo = ModalRoute.of(context)!.settings.arguments as Todo;`
+C. `final todo = RouteSettings.of(context).arguments as Todo;`
+D. `final todo = Theme.of(context).arguments as Todo;`
+Cau 12: Tại sao khi muốn nhận dữ liệu trả về từ `SelectionScreen`, ta có thể dùng `final result = await Navigator.push(...);`?
+A. Vì `Navigator.push` trả về một `Future` sẽ hoàn thành sau khi `SelectionScreen` gọi `Navigator.pop`
+B. Vì `Navigator.push` là một `Stream` liên tục phát dữ liệu
+C. Vì mọi hàm trong Flutter đều bắt buộc dùng `await`
+D. Vì `MaterialPageRoute` trả về một chuỗi `String`
+Cau 13: Tại màn hình con (`SelectionScreen`), làm thế nào để đóng màn hình và trả về giá trị `'Yep!'` cho màn hình gọi trước đó?
+A. `return 'Yep!';`
+B. `Navigator.pop(context, 'Yep!');`
+C. `Navigator.push(context, 'Yep!');`
+D. `Navigator.returnValue(context, 'Yep!');`
+Cau 14: Trong ví dụ trả về dữ liệu (Slide 13), tại sao dòng `final scaffold = ScaffoldMessenger.of(context);` được gọi TRƯỚC lệnh `await Navigator.push(...)`?
+A. Để truy cập `BuildContext` trước lời gọi bất đồng bộ (`async`), tránh sử dụng `context` không an toàn sau khi màn hình đã tạm dừng chờ
+B. Vì `ScaffoldMessenger` không thể gọi sau khi có kết quả `result`
+C. Vì `SnackBar` phải hiển thị trước khi mở `SelectionScreen`
+D. Vì `Navigator.push` xóa mất `ScaffoldMessenger`
+Cau 15: Trong ví dụ Slide 13, đoạn mã `scaffold..removeCurrentSnackBar()..showSnackBar(SnackBar(content: Text('$result')));` thực hiện việc gì?
+A. Ẩn `SnackBar` cũ (nếu đang hiển thị) rồi hiển thị `SnackBar` mới chứa giá trị `result`
+B. Xóa toàn bộ `Scaffold` của trang hiện tại
+C. Hiển thị cùng lúc hai `SnackBar` chồng lên nhau
+D. Đóng màn hình hiện tại và quay lại trang chủ
+Cau 16: Để định nghĩa các tuyến đường có tên (named routes) trong `MaterialApp`, ta sử dụng hai thuộc tính nào (Slide 16)? (Chọn 2 đáp án)
+A. `initialRoute`
+B. `routes`
+C. `routeList`
+D. `startPage`
+Cau 17: Lưu ý quan trọng nào cần tuân thủ khi sử dụng thuộc tính `initialRoute` trong `MaterialApp` (Slide 16)?
+A. Bắt buộc phải gán thêm thuộc tính `home` trùng với `initialRoute`
+B. KHÔNG đặt giá trị cho thuộc tính `home` của `MaterialApp` nếu đã sử dụng `initialRoute`
+C. `initialRoute` không được đặt tên là `'/'`
+D. Không thể dùng `Navigator.pop` khi đã khai báo `initialRoute`
+Cau 18: Để điều hướng từ `FirstScreen` sang `SecondScreen` đã được đăng ký với tên `'/second'`, ta gọi phương thức nào?
+A. `Navigator.push(context, '/second');`
+B. `Navigator.pushNamed(context, '/second');`
+C. `Navigator.goNamed(context, '/second');`
+D. `Navigator.openRoute(context, '/second');`
+Cau 19: Khi truyền tham số với `Navigator.pushNamed`, ta truyền đối tượng dữ liệu (ví dụ `ScreenArguments`) thông qua tham số tùy chọn nào?
+A. `data:`
+B. `settings:`
+C. `arguments:`
+D. `payload:`
+Cau 20: Trong Slide 20, việc khai báo `static const routeName = '/extractArguments';` bên trong lớp `ExtractArgumentsScreen` có ích lợi gì?
+A. Định nghĩa tên định danh cố định cho route gắn với màn hình đó, tránh gõ sai chuỗi tên route ở nhiều nơi
+B. Tự động đăng ký màn hình đó vào `MaterialApp` mà không cần khai báo `routes`
+C. Cho phép truyền tham số mà không cần `ModalRoute.of(context)`
+D. Bắt buộc phải có để màn hình kế thừa `StatelessWidget`
+Cau 21: Khi sử dụng named routes kèm tham số, những cách nào sau đây được giới thiệu trong Slide 20–22 để trích xuất `arguments`? (Chọn 2 đáp án)
+A. Đọc trực tiếp trong hàm `build` của màn hình đích hoặc trong bảng `routes` bằng `ModalRoute.of(context)!.settings.arguments`
+B. Đọc trong hàm `onGenerateRoute: (settings)` của `MaterialApp` thông qua `settings.arguments` rồi truyền vào constructor của màn hình
+C. Đọc thông qua `Theme.of(context).arguments`
+D. Đọc thông qua `MediaQuery.of(context).arguments`
+Cau 22: Trong `MaterialApp`, thuộc tính `onGenerateRoute` sẽ được gọi khi nào (Slide 23)?
+A. Luôn được gọi trước bảng `routes` cho mọi tuyến đường
+B. Được gọi nếu route được yêu cầu KHÔNG tìm thấy trong bảng `routes`
+C. Chỉ được gọi khi người dùng nhấn nút quay lại (`pop`)
+D. Chỉ được gọi khi ứng dụng xảy ra lỗi mạng
+Cau 23: Điểm khác biệt chính giữa `onGenerateRoute` và `routes` trong `MaterialApp` (Slide 23) là gì?
+A. `routes` mặc định dùng `MaterialPageRoute` để tạo route; còn `onGenerateRoute` cho phép tùy biến quá trình tạo route (như tùy biến hiệu ứng chuyển trang)
+B. `routes` chỉ hỗ trợ tối đa 2 trang; `onGenerateRoute` hỗ trợ không giới hạn
+C. `onGenerateRoute` không thể nhận `arguments`
+D. `routes` không hoạt động trên iOS
+Cau 24: Trong ngăn xếp của `Navigator` chứa các đối tượng thuộc kiểu dữ liệu nào (Slide 24)?
+A. `Widget`
+B. `Route`
+C. `Screen`
+D. `State`
+Cau 25: Hai lớp nào thường được dùng để tạo đối tượng kiểu `Route` trong Navigator 1.0 (Slide 24)? (Chọn 2 đáp án)
+A. `MaterialPageRoute`
+B. `PageRouteBuilder`
+C. `ScaffoldRoute`
+D. `WidgetRoute`
+Cau 26: Những cách nào sau đây dùng để tùy biến hiệu ứng chuyển trang trong Navigator 1.0 (Slide 24)? (Chọn 2 đáp án)
+A. Cấu hình `PageTransitionsTheme` (thuộc tính của `ThemeData`) hoặc ghi đè `buildTransitions()` của `MaterialPageRoute`
+B. Định nghĩa `transitionsBuilder` trong `PageRouteBuilder`
+C. Thay đổi thuộc tính `elevation` của `AppBar`
+D. Bọc `MaterialApp` trong `SingleChildScrollView`
+Cau 27: Khi tạo hiệu ứng chuyển trang bằng `PageRouteBuilder` (Slide 25), vai trò của hai tham số `pageBuilder` và `transitionsBuilder` lần lượt là gì?
+A. `pageBuilder` tạo nội dung của route; `transitionsBuilder` tạo hiệu ứng chuyển route (trả về một `AnimatedWidget`)
+B. `pageBuilder` tạo hiệu ứng; `transitionsBuilder` tạo nội dung trang
+C. `pageBuilder` đóng trang cũ; `transitionsBuilder` xóa bộ nhớ đệm
+D. Cả hai đều chỉ trả về đối tượng `RouteSettings`
+Cau 28: Hàm `pageBuilder` trong `PageRouteBuilder` nhận vào 3 tham số nào (Slide 25)?
+A. `(context, index, child)`
+B. `(context, animation, secondaryAnimation)`
+C. `(context, state, settings)`
+D. `(animation, curve, duration)`
+Cau 29: So với `pageBuilder`, hàm `transitionsBuilder` trong `PageRouteBuilder` nhận thêm tham số thứ 4 là gì?
+A. `child` (widget trang được tạo bởi `pageBuilder`)
+B. `duration`
+C. `routeName`
+D. `navigator`
+Cau 30: Theo Slide 27, hiệu ứng động (animation) trong Flutter có thể thuộc một trong hai dạng chính nào? (Chọn 2 đáp án)
+A. Hiệu ứng động dựa trên sự thay đổi giá trị thuộc tính của đối tượng (tween-based animation)
+B. Hiệu ứng động dựa trên mô hình vật lý (physic-based animation)
+C. Hiệu ứng động dựa trên cơ sở dữ liệu (database-based animation)
+D. Hiệu ứng động chỉ dựa trên văn bản (text-based animation)
+Cau 31: Mô tả nào sau đây đúng với `tween-based animation` (Slide 27)?
+A. Thuộc tính thay đổi từ giá trị ban đầu (`begin`) đến giá trị kết thúc (`end`) trong một khoảng thời gian (`duration`), tốc độ có thể không tuyến tính dựa trên một hàm `curve`
+B. Giả lập lực hấp dẫn, ma sát và lò xo thực tế trong môi trường ảo
+C. Không có điểm kết thúc xác định trước
+D. Chỉ thay đổi được màu sắc, không thay đổi được vị trí
+Cau 32: Mô tả nào sau đây đúng với `physic-based animation` (Slide 27)?
+A. Luôn biến đổi tuyến tính theo thời gian cố định
+B. Giả lập chuyển động vật lý thực tế của đối tượng trong môi trường ảo
+C. Chỉ sử dụng lớp `Tween<double>`
+D. Không hoạt động trên thiết bị di động
+Cau 33: Trong `tween-based animation` (Slide 28), việc thay đổi `opacity` (0.0 -> 1.0), tỉ lệ kích thước (0 -> 1.0) và `offset` của đối tượng lần lượt tạo ra ba hiệu ứng nào?
+A. Slide, Fade, Scale
+B. Fade, Scale, Slide
+C. Rotate, Fade, Bounce
+D. Zoom, Blur, Slide
+Cau 34: Trong hệ thống animation của Flutter (Slide 29), vai trò của `Tween<T>` là gì?
+A. Điều khiển việc dừng, lặp lại hoặc đảo ngược hiệu ứng
+B. Định nghĩa một phép nội suy tuyến tính từ giá trị `begin` đến giá trị `end` thuộc kiểu `T`
+C. Vẽ trực tiếp pixel lên màn hình
+D. Lưu giữ danh sách các trang trong `Navigator`
+Cau 35: Đối tượng `Animation<T>` trong Flutter (Slide 29) bao gồm giá trị kiểu `T` cùng với một trạng thái thuộc tập 4 trạng thái nào?
+A. `init`, `running`, `paused`, `stopped`
+B. `dismissed`, `forward`, `reverse`, `completed`
+C. `start`, `middle`, `end`, `error`
+D. `open`, `active`, `inactive`, `closed`
+Cau 36: Thành phần nào trong Flutter dùng để điều khiển hoạt ảnh (như chạy, dừng, lặp lại hoặc đảo ngược hiệu ứng) (Slide 29)?
+A. `AnimationManager`
+B. `AnimationController`
+C. `TweenController`
+D. `CurveDriver`
+Cau 37: Những cách viết nào sau đây dùng để liên kết một `Animation<double>` (giá trị trong đoạn `[0.0; 1.0]`) hoặc `controller` với một `Tween<T>` nhằm tạo ra tween-based animation (Slide 30)? (Chọn 2 đáp án)
+A. `tween.animate(animation)`
+B. `animation.drive(tween)` hoặc `controller.drive(tween)`
+C. `tween.run(animation)`
+D. `animation.merge(tween)`
+Cau 38: Trong ví dụ `SlideTransition` (Slide 31–32), với `const begin = Offset(0.0, 1.0);` và `const end = Offset.zero;`, trang mới sẽ trượt vào màn hình theo hướng nào?
+A. Từ cạnh trên xuống dưới
+B. Từ cạnh dưới màn hình trượt lên trên
+C. Từ cạnh trái sang phải
+D. Từ cạnh phải sang trái
+Cau 39: Trong đoạn mã Slide 31: `final tween = Tween(begin: Offset(0.0, 1.0), end: Offset.zero); final offsetAnimation = animation.drive(tween);`. Kiểu dữ liệu của `offsetAnimation` là gì?
+A. `Animation<double>`
+B. `Animation<Offset>`
+C. `Tween<double>`
+D. `Offset`
+Cau 40: Widget nào trong Slide 31 nhận `position: offsetAnimation` để tạo hiệu ứng trượt khi chuyển trang?
+A. `FadeTransition`
+B. `ScaleTransition`
+C. `SlideTransition`
+D. `RotationTransition`
+Cau 41: Để thêm hàm đường cong `curve` (ví dụ `Curves.ease`) trực tiếp vào một `Tween<T>` (Slide 33), ta dùng cú pháp nào?
+A. `Tween(begin: begin, end: end).chain(CurveTween(curve: curve))`
+B. `Tween(begin: begin, end: end).withCurve(curve)`
+C. `Tween(begin: begin, end: end).add(Curves.ease)`
+D. `CurveTween(begin: begin, end: end)`
+Cau 42: Cách thứ hai để thêm hàm `curve` bằng cách áp dụng trực tiếp lên đối tượng `Animation<double>` (Slide 34) sử dụng lớp nào?
+A. `CurvedTween`
+B. `CurvedAnimation(parent: animation, curve: curve)`
+C. `CurveController(animation, curve)`
+D. `EaseAnimation(animation)`
+Cau 43: Để tạo hiệu ứng chuyển động mượt cho một widget dùng chung (như một bức ảnh) "bay" từ màn hình này sang màn hình khác khi chuyển trang (Slide 35–36), ta bọc widget đó bằng widget nào?
+A. `AnimatedContainer`
+B. `Hero`
+C. `SlideTransition`
+D. `FlyWidget`
+Cau 44: Hai tham số bắt buộc của widget `Hero` (Slide 36) là gì? (Chọn 2 đáp án)
+A. `tag`
+B. `child`
+C. `duration`
+D. `curve`
+Cau 45: Quy tắc bắt buộc đối với tham số `tag` của widget `Hero` khi kết nối hai trang là gì (Slide 36)?
+A. `tag` phải khác nhau hoàn toàn ở hai trang
+B. `tag` phải là đối tượng giống nhau ở cả hai trang
+C. `tag` bắt buộc phải là số nguyên `int`
+D. Chỉ cần đặt `tag` ở trang đầu tiên
+Cau 46: Trong ví dụ `onGenerateRoute` ở Slide 22, câu lệnh `assert(false, 'Need to implement ${settings.name}'); return null;` có ý nghĩa gì?
+A. Báo lỗi trong chế độ debug nếu có một tên route được đẩy vào nhưng chưa được xử lý trong `onGenerateRoute`
+B. Tự động tạo ra một màn hình trống hợp lệ
+C. Tự động quay về trang chủ `'/'`
+D. Bỏ qua mọi lỗi trong quá trình chạy ứng dụng
+Cau 47: Trong `PageTransition extends PageRouteBuilder` (Slide 25), từ khóa `: super(settings: settings, ...)` có tác dụng gì?
+A. Gọi hàm xây dựng của lớp cha `PageRouteBuilder` và truyền các tham số cấu hình (`settings`, `pageBuilder`, `transitionsBuilder`) lên lớp cha
+B. Ghi đè phương thức `build` của `StatelessWidget`
+C. Tạo một `MaterialApp` mới
+D. Hủy bỏ hiệu ứng chuyển trang mặc định của hệ điều hành
+Cau 48: Trong `Slide 21`, khi dùng `routes` của `MaterialApp` để đọc `arguments` rồi truyền vào `PassArgumentsScreen(title: args.title, message: args.message)`, lợi ích so với việc đọc trực tiếp trong `ExtractArgumentsScreen` là gì?
+A. Widget `PassArgumentsScreen` độc lập với `ModalRoute`, chỉ cần nhận tham số thông thường qua constructor nên dễ tái sử dụng và kiểm thử hơn
+B. Giảm số lượng tệp tin trong dự án xuống còn 1 tệp
+C. Không cần dùng `Navigator.pushNamed`
+D. Tự động chuyển đổi sang Navigator 2.0
+Cau 49: Nếu muốn thay đổi hiệu ứng chuyển trang mặc định cho toàn bộ ứng dụng Material thông qua `ThemeData`, ta cấu hình thuộc tính nào (Slide 24)?
+A. `pageTransitionsTheme` (`PageTransitionsTheme`)
+B. `routeAnimationTheme`
+C. `heroTheme`
+D. `navigatorTheme`
+Cau 50: Khi giá trị của `Animation<double>` đạt `0.5` trong quá trình chạy `Tween(begin: Offset(0.0, 1.0), end: Offset.zero)` (tuyến tính), giá trị của `Animation<Offset>` là bao nhiêu?
+A. `Offset(0.0, 1.0)`
+B. `Offset(0.0, 0.5)`
+C. `Offset(0.5, 0.5)`
+D. `Offset(0.0, 0.0)`
+
+DAP AN
+1. A,B
+2. C
+3. B
+4. B
+5. A
+6. C
+7. D
+8. A,B
+9. A,B
+10. B
+11. B
+12. A
+13. B
+14. A
+15. A
+16. A,B
+17. B
+18. B
+19. C
+20. A
+21. A,B
+22. B
+23. A
+24. B
+25. A,B
+26. A,B
+27. A
+28. B
+29. A
+30. A,B
+31. A
+32. B
+33. B
+34. B
+35. B
+36. B
+37. A,B
+38. B
+39. B
+40. C
+41. A
+42. B
+43. B
+44. A,B
+45. B
+46. A
+47. A
+48. A
+49. A
+50. B

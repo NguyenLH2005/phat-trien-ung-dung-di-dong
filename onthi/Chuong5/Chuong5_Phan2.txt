@@ -1,0 +1,302 @@
+Cau 1: Trong widget `TextField` (Slide 47), những thuộc tính nào sau đây điều khiển kiểu bàn phím nhập liệu và việc ẩn văn bản (như khi nhập mật khẩu)? (Chọn 2 đáp án)
+A. `keyboardType`
+B. `obscureText`
+C. `maxLines`
+D. `autofocus`
+Cau 2: Trong `TextField` (Slide 47), hai thuộc tính `inputFormatters` và `textInputAction` lần lượt có chức năng gì?
+A. `inputFormatters` kiểm tra và định dạng dữ liệu nhập liệu; `textInputAction` điều khiển hành xử của phím hành động (phím Enter) trên bàn phím
+B. `inputFormatters` đổi màu chữ; `textInputAction` tạo viền cho ô nhập
+C. `inputFormatters` lưu dữ liệu xuống file; `textInputAction` đóng ứng dụng
+D. Cả hai đều dùng để ẩn văn bản mật khẩu
+Cau 3: Trong `TextField` (Slide 47), sự khác biệt giữa hai callback `onChanged` và `onSubmitted` là gì?
+A. `onChanged` được gọi mỗi khi văn bản nhập liệu thay đổi; `onSubmitted` được gọi khi người dùng kết thúc nhập liệu (nhấn nút Done/Enter)
+B. `onChanged` chỉ gọi một lần lúc mở màn hình; `onSubmitted` gọi mỗi khi gõ một ký tự
+C. `onSubmitted` dùng cho số, `onChanged` dùng cho chuỗi
+D. Không có sự khác biệt nào
+Cau 4: Sự khác biệt chính giữa `TextField` và `TextFormField` (Slide 48) là gì?
+A. `TextFormField` kết hợp `TextField` vào một `FormField`, hỗ trợ lưu (`save`), đặt lại (`reset`), kiểm tra hợp lệ (`validate`) và hiển thị thông báo lỗi khi dùng cùng widget `Form`
+B. `TextField` chỉ dùng trên Android, `TextFormField` chỉ dùng trên iOS
+C. `TextFormField` không thể dùng `InputDecoration`
+D. `TextField` không cho phép nhập tiếng Việt
+Cau 5: Trong thuộc tính `validator: (value) { ... }` của `TextFormField` (Slide 49), hàm cần trả về giá trị nào khi dữ liệu nhập vào HỢP LỆ và khi KHÔNG HỢP LỆ?
+A. Trả về `true` nếu hợp lệ, `false` nếu không hợp lệ
+B. Trả về `null` nếu hợp lệ, và trả về chuỗi thông báo lỗi (`String`) nếu không hợp lệ
+C. Trả về chuỗi rỗng `''` nếu không hợp lệ, trả về `'OK'` nếu hợp lệ
+D. Ném ra ngoại lệ nếu không hợp lệ
+Cau 6: Để tạo đường viền (`OutlineInputBorder`, `UnderlineInputBorder`), thêm nhãn (`labelText`), văn bản gợi ý (`hintText`), biểu tượng cho `TextField` hoặc `TextFormField` (Slide 50), ta truyền đối tượng thuộc lớp nào vào thuộc tính `decoration`?
+A. `BoxDecoration`
+B. `InputDecoration`
+C. `FieldDecoration`
+D. `BorderDecoration`
+Cau 7: Lớp điều khiển nào cho phép widget cha đọc, thay đổi giá trị và lắng nghe sự thay đổi của `TextField`/`TextFormField` (Slide 51)?
+A. `TextController`
+B. `TextEditingController`
+C. `InputController`
+D. `FormController`
+Cau 8: Khi sử dụng `TextEditingController` bên trong một `StatefulWidget` (Slide 51, 70), hai việc quan trọng cần làm trong vòng đời widget là gì? (Chọn 2 đáp án)
+A. Gắn listener bằng `myController.addListener(...)` (nếu cần lắng nghe) trong `initState()`
+B. Giải phóng tài nguyên bằng `myController.dispose()` trong phương thức `dispose()`
+C. Khởi tạo lại `TextEditingController()` mới bên trong hàm `build()` mỗi lần rebuild
+D. Gọi `myController.dispose()` bên trong `initState()`
+Cau 9: Hai cách để điều khiển trạng thái `focus` (được chọn và sẵn sàng nhận nhập liệu) của `TextField`/`TextFormField` (Slide 52) là gì? (Chọn 2 đáp án)
+A. Dùng thuộc tính `autofocus: true`
+B. Sử dụng đối tượng `FocusNode`
+C. Dùng thuộc tính `obscureText: true`
+D. Dùng thuộc tính `maxLines: 1`
+Cau 10: Vai trò chính của thuộc tính `key` trên widget trong Flutter (Slide 53) là gì?
+A. Là định danh cho widget (và element tương ứng), giúp duy trì trạng thái trong cây element khi các widget di chuyển, thêm, xóa hoặc đổi thứ tự
+B. Là khóa mã hóa dữ liệu gửi lên máy chủ
+C. Là khóa chính trong bảng cơ sở dữ liệu
+D. Là phím tắt trên bàn phím vật lý
+Cau 11: Khi nào ta thường cần sử dụng thuộc tính `key` cho widget (Slide 53)?
+A. Khi cần thêm, xóa hoặc thay đổi thứ tự các widget trong một tập hợp các widget cùng loại và có trạng thái (stateful)
+B. Cho tất cả mọi widget `Text` tĩnh không bao giờ thay đổi
+C. Chỉ khi sử dụng `StatelessWidget` đơn lẻ
+D. Chỉ khi viết ứng dụng cho nền tảng Web
+Cau 12: Hai nhóm `Key` chính trong Flutter (Slide 53) là gì? (Chọn 2 đáp án)
+A. `LocalKey` (gồm `ObjectKey`, `UniqueKey`, `ValueKey`) — duy nhất trong tập các con cùng cha
+B. `GlobalKey` — duy nhất trong toàn bộ ứng dụng
+C. `PrimaryKey` — duy nhất trong bảng dữ liệu
+D. `PrivateKey` — chỉ dùng trong cùng một file Dart
+Cau 13: Hai trường hợp sử dụng chính của `GlobalKey` được nêu ở Slide 54 là gì? (Chọn 2 đáp án)
+A. Cho phép truy xuất trạng thái của widget thông qua `GlobalKey.currentState` (như truy xuất `FormState` của widget `Form`)
+B. Cho phép widget thay đổi widget cha (di chuyển sang vị trí/màn hình khác) mà không làm mất trạng thái
+C. Thay thế cho `const` để tăng tốc độ vẽ `StatelessWidget`
+D. Dùng để đặt tên đường dẫn cho `go_router`
+Cau 14: Để truy cập và gọi các phương thức kiểm tra hợp lệ (`validate`), lưu (`save`) hoặc đặt lại (`reset`) toàn bộ các `FormField` con trong một `Form` (Slide 55–56), ta khai báo khóa nào?
+A. `final _formKey = ValueKey<FormState>();`
+B. `final _formKey = GlobalKey<FormState>();`
+C. `final _formKey = UniqueKey();`
+D. `final _formKey = ObjectKey(Form);`
+Cau 15: Trong nút `Submit` của `Form` (Slide 56), câu lệnh `_formKey.currentState!.validate()` trả về giá trị gì?
+A. Trả về `true` nếu tất cả các `FormField` con đều hợp lệ, ngược lại trả về `false`
+B. Trả về chuỗi chứa toàn bộ dữ liệu người dùng nhập
+C. Trả về số lượng ô nhập liệu đang bị trống
+D. Trả về `void`
+Cau 16: Trong ứng dụng Danh sách mua hàng (Slide 57–58), lớp `GroceryManager` kế thừa từ lớp nào để quản lý danh sách `_groceryItems` và thông báo thay đổi cho UI?
+A. `ValueNotifier`
+B. `ChangeNotifier`
+C. `StatelessWidget`
+D. `InheritedWidget`
+Cau 17: Trong `GroceryManager` (Slide 58), bốn phương thức thao tác dữ liệu (và đều gọi `notifyListeners()` sau khi thay đổi) là gì?
+A. `addItem`, `deleteItem`, `updateItem`, `completeItem`
+B. `pushItem`, `popItem`, `clearItem`, `sortItem`
+C. `saveItem`, `loadItem`, `resetItem`, `validateItem`
+D. `insertItem`, `removeItem`, `findItem`, `filterItem`
+Cau 18: Trong lớp `GroceryItem` (Slide 58), `enum Importance` gồm ba mức độ ưu tiên nào?
+A. `small`, `normal`, `large`
+B. `low`, `medium`, `high`
+C. `one`, `two`, `three`
+D. `minor`, `major`, `critical`
+Cau 19: Trong hàm `build` chính của ứng dụng `GroceryList` (Slide 60), `GroceryScreen` được bọc bởi widget nào để cung cấp `GroceryManager` xuống cây widget?
+A. `Provider`
+B. `ChangeNotifierProvider`
+C. `FutureProvider`
+D. `StreamProvider`
+Cau 20: Trong `GroceryScreen` (Slide 61), `Consumer<GroceryManager>` kiểm tra điều kiện `manager.groceryItems.isNotEmpty` để quyết định hiển thị màn hình nào?
+A. Nếu khác rỗng hiển thị `GroceryListScreen(manager: manager)`, ngược lại hiển thị `EmptyGroceryScreen()`
+B. Nếu khác rỗng hiển thị `GroceryItemScreen()`, ngược lại hiển thị `GroceryListScreen()`
+C. Luôn hiển thị cả hai màn hình cùng lúc
+D. Nếu rỗng thì đóng ứng dụng
+Cau 21: Trong `GroceryListScreen` (Slide 63), thứ tự bọc ba widget từ ngoài vào trong cho mỗi mục mua hàng là gì?
+A. `InkWell` -> `Dismissible` -> `GroceryTile`
+B. `Dismissible` -> `InkWell` -> `GroceryTile`
+C. `GroceryTile` -> `InkWell` -> `Dismissible`
+D. `Dismissible` -> `GroceryTile` -> `InkWell`
+Cau 22: Trong `GroceryListScreen` (Slide 63), vai trò của hai widget `InkWell` và `Dismissible` bọc ngoài `GroceryTile` lần lượt là gì?
+A. `InkWell` hỗ trợ thao tác chạm ("tap") có hiệu ứng gợn sóng để mở trang cập nhật; `Dismissible` hỗ trợ thao tác vuốt để xóa bỏ mục
+B. `InkWell` dùng để xóa mục; `Dismissible` dùng để chỉnh sửa mục
+C. `InkWell` dùng để vẽ ảnh nền; `Dismissible` dùng để đánh dấu hoàn thành
+D. Cả hai đều chỉ dùng để tạo khoảng đệm
+Cau 23: Trong `GroceryTile` (Slide 64), hai thuộc tính quan trọng của widget `Checkbox` là gì?
+A. `checked` và `onClick`
+B. `value` và `onChanged`
+C. `isSelected` và `onTap`
+D. `active` và `onPressed`
+Cau 24: Trong widget `Dismissible` (Slide 65–66), thuộc tính nào là BẮT BUỘC phải cung cấp để định danh chính xác phần tử bị xóa?
+A. `secondaryBackground`
+B. `key` (ví dụ `Key(item.id)`)
+C. `confirmDismiss`
+D. `elevation`
+Cau 25: Trong widget `Dismissible` (Slide 65), hai thuộc tính `background` và `secondaryBackground` hoạt động như thế nào khi cả hai cùng được chỉ định?
+A. `background` là nền khi vuốt xuống (`down`) hoặc sang phải (`startToEnd`); `secondaryBackground` là nền khi vuốt lên (`up`) hoặc sang trái (`endToStart`)
+B. `secondaryBackground` có thể sử dụng độc lập mà không cần khai báo `background`
+C. `background` là nền khi vuốt sang trái; `secondaryBackground` là nền khi vuốt sang phải
+D. Cả hai hiển thị chồng lên nhau cùng một lúc
+Cau 26: Trong `Dismissible` (Slide 65), sự khác biệt giữa hai callback `confirmDismiss` và `onDismissed` là gì?
+A. `confirmDismiss` được gọi để xác nhận trước khi loại bỏ (trả về `true` mới xóa, `false` sẽ quay về vị trí cũ); `onDismissed` được gọi sau khi widget đã được loại bỏ khỏi khung nhìn
+B. `onDismissed` trả về `bool` để hủy xóa; `confirmDismiss` chỉ hiển thị `SnackBar`
+C. `confirmDismiss` luôn xóa widget bất kể trả về giá trị nào
+D. Hai callback này có chức năng giống hệt nhau
+Cau 27: Trong `GroceryListScreen` (Slide 66), hướng vuốt nào được cấu hình cho `Dismissible` để xóa một `GroceryItem`?
+A. `DismissDirection.startToEnd`
+B. `DismissDirection.endToStart`
+C. `DismissDirection.up`
+D. `DismissDirection.vertical`
+Cau 28: Trong `GroceryItemScreen` (Slide 69), thuộc tính `final bool isUpdating;` được xác định trong initializer list bằng biểu thức nào?
+A. `isUpdating = (originalItem != null)`
+B. `isUpdating = (originalItem == null)`
+C. `isUpdating = true`
+D. `isUpdating = (onUpdate != null)`
+Cau 29: Trong `GroceryItemScreen` (Slide 69–70), các biến `_name`, `_importance`, `_dueDate`, `_timeOfDay`, `_currentColor`, `_currentSliderValue` trong `_GroceryItemScreenState` thuộc loại trạng thái nào?
+A. Trạng thái chia sẻ (app state) lưu trong `Provider`
+B. Trạng thái cục bộ (local state) chỉ dùng bên trong màn hình tạo/sửa `GroceryItemScreen`
+C. Trạng thái dịch vụ (service state) lưu trên máy chủ
+D. Hằng số biên dịch (`const`)
+Cau 30: Trong `initState()` của `_GroceryItemScreenState` (Slide 70), khi `widget.originalItem != null` (chế độ cập nhật), chương trình thực hiện việc gì?
+A. Gán các giá trị có sẵn của `originalItem` (`name`, `quantity`, `importance`, `color`, `date`) vào các biến trạng thái cục bộ và `_nameController.text`
+B. Xóa `originalItem` khỏi `GroceryManager`
+C. Đóng màn hình ngay lập tức
+D. Không làm gì cả, giữ nguyên các giá trị mặc định
+Cau 31: Trong `GroceryItemScreen` (Slide 71), những thuộc tính viền nào của `InputDecoration` được tùy chỉnh bằng `UnderlineInputBorder` cho `TextField` nhập tên món hàng? (Chọn 2 đáp án)
+A. `enabledBorder` và `focusedBorder`
+B. `border`
+C. `shadowBorder`
+D. `circleBorder`
+Cau 32: Widget nào được dùng trong `GroceryItemScreen` (Slide 72) để cho phép người dùng chọn một trong ba mức độ ưu tiên (`low`, `medium`, `high`)?
+A. `RadioListTile`
+B. `ChoiceChip`
+C. `Switch`
+D. `DropdownButton`
+Cau 33: Trong `ChoiceChip` (Slide 72), hai thuộc tính nào dùng để xác định chip có đang được chọn hay không và xử lý khi người dùng nhấn chọn chip đó?
+A. `selected` và `onSelected`
+B. `checked` và `onChanged`
+C. `active` và `onTap`
+D. `value` và `onPressed`
+Cau 34: Hàm tích hợp sẵn nào của Flutter được gọi bất đồng bộ (`await`) trong `GroceryItemScreen` (Slide 73) để hiển thị hộp thoại chọn ngày tháng?
+A. `showCalendar()`
+B. `showDatePicker(...)`
+C. `openDateDialog(...)`
+D. `pickDate(...)`
+Cau 35: Khi gọi `showDatePicker` (Slide 73), những tham số quan trọng nào cần truyền vào?
+A. `context`, `initialDate`, `firstDate`, `lastDate`
+B. `context`, `minYear`, `maxYear`
+C. `context`, `startTime`, `endTime`
+D. `context`, `selectedDate`, `format`
+Cau 36: Hàm tích hợp sẵn nào của Flutter được gọi bất đồng bộ (`await`) trong `GroceryItemScreen` (Slide 74) để hiển thị hộp thoại chọn giờ trong ngày?
+A. `showClock()`
+B. `showTimePicker(context: context, initialTime: TimeOfDay.now())`
+C. `pickTimeOfDay(context)`
+D. `showDateTimePicker(context)`
+Cau 37: Khi người dùng nhấn nút `CANCEL` trong `showDatePicker` hoặc `showTimePicker`, giá trị trả về của hai hàm này là gì (nên trong code Slide 73–74 phải kiểm tra trước khi gán)?
+A. `DateTime.now()`
+B. `null`
+C. `0`
+D. Ném ra ngoại lệ `CancelException`
+Cau 38: Trong `GroceryItemScreen` (Slide 75), gói thư viện ngoài nào được khai báo để sử dụng widget chọn màu `BlockPicker`?
+A. `flutter_colors`
+B. `flutter_colorpicker`
+C. `material_color_selector`
+D. `color_dialog`
+Cau 39: Theo Slide 76, hàm `showDialog(context, builder)` dùng để làm gì và hai dạng widget `Dialog` phổ biến trong Flutter là gì?
+A. Hiển thị một hộp thoại phía trên nội dung hiện thời; hai dạng phổ biến là `AlertDialog` (thông tin + xác nhận) và `SimpleDialog` (danh sách các tùy chọn)
+B. Hiển thị thông báo ở cạnh dưới màn hình; hai dạng là `SnackBar` và `Toast`
+C. Mở màn hình toàn trang mới; hai dạng là `ModalDialog` và `PageDialog`
+D. Tạo thanh menu trượt từ cạnh trái; hai dạng là `DrawerDialog` và `SheetDialog`
+Cau 40: Ba thuộc tính quan trọng của một `AlertDialog` được liệt kê ở Slide 76 là gì?
+A. `header`, `body`, `footer`
+B. `title`, `content`, `actions`
+C. `label`, `child`, `buttons`
+D. `icon`, `message`, `onConfirm`
+Cau 41: Trong `GroceryItemScreen` (Slide 75), khi người dùng nhấn nút `'Save'` trong `actions` của `AlertDialog`, lệnh nào được gọi để đóng hộp thoại chọn màu?
+A. `Dialog.close(context);`
+B. `Navigator.pop(context);`
+C. `setState(() {});`
+D. `showDialog.dismiss();`
+Cau 42: Trong `GroceryItemScreen` (Slide 77), widget `Slider` chọn số lượng (`Quantity`) được cấu hình dải giá trị và số phân đoạn như thế nào?
+A. `min: 0`, `max: 100`, `divisions: 100`
+B. `min: 1`, `max: 10`, `divisions: 10`
+C. `min: 0`, `max: 50`, `divisions: 5`
+D. `min: 1`, `max: 100`, `divisions: 20`
+Cau 43: Khi nhấn nút dấu tích (`Icons.check`) trên `AppBar` của `GroceryItemScreen` để lưu món hàng (Slide 78), câu lệnh `id: widget.originalItem?.id ?? const Uuid().v1()` hoạt động như thế nào?
+A. Nếu đang cập nhật (`originalItem != null`) thì giữ nguyên `id` cũ; nếu đang tạo mới (`originalItem == null`) thì sinh một mã định danh duy nhất mới bằng `const Uuid().v1()`
+B. Luôn sinh một `id` mới mỗi lần lưu
+C. Luôn gán `id` bằng `null` khi tạo mới
+D. Dùng tên món hàng làm `id`
+Cau 44: Khi nhấn nút lưu trên `GroceryItemScreen` (Slide 78), ứng dụng quyết định gọi `widget.onUpdate(groceryItem)` hay `widget.onCreate(groceryItem)` dựa vào điều kiện nào?
+A. Kiểm tra `if (widget.isUpdating)`
+B. Kiểm tra `if (_name.isEmpty)`
+C. Kiểm tra `if (_currentSliderValue > 0)`
+D. Kiểm tra `if (mounted)`
+Cau 45: Tại nút `FloatingActionButton` (tạo mới món hàng - Slide 79), cách nào được dùng để lấy đối tượng `GroceryManager` trước khi gọi `Navigator.push` sang `GroceryItemScreen`?
+A. `final manager = context.watch<GroceryManager>();`
+B. `final manager = context.read<GroceryManager>();`
+C. `final manager = GroceryManager();`
+D. `final manager = Consumer<GroceryManager>();`
+Cau 46: Trong callback `onCreate: (item)` khi mở `GroceryItemScreen` từ `FloatingActionButton` (Slide 79), hai câu lệnh nào được thực thi sau khi người dùng xác nhận tạo món hàng mới?
+A. `manager.addItem(item);` và `Navigator.pop(context);`
+B. `manager.updateItem(item, 0);` và `Navigator.push(...)`
+C. `manager.deleteItem(0);` và `setState(...)`
+D. `manager.completeItem(0, true);` và `showDialog(...)`
+Cau 47: Trong `GroceryListScreen` (Slide 80), khi người dùng chạm (`onTap`) vào một `GroceryTile` để cập nhật, những tham số nào được truyền vào `GroceryItemScreen`? (Chọn 2 đáp án)
+A. `originalItem: item`
+B. `onUpdate: (item) { manager.updateItem(item, index); Navigator.pop(context); }`
+C. `isUpdating: true` (truyền trực tiếp qua constructor)
+D. `manager: manager`
+Cau 48: Trong `GroceryManager` (Slide 58), phương thức `completeItem(int index, bool change)` cập nhật trạng thái hoàn thành của phần tử thứ `index` bằng cách nào?
+A. Thay đổi trực tiếp `_groceryItems[index].isComplete = change;`
+B. Tạo bản sao mới với `item.copyWith(isComplete: change)`, gán lại vào `_groceryItems[index]` và gọi `notifyListeners()`
+C. Xóa phần tử cũ rồi thêm phần tử mới vào cuối danh sách
+D. Gọi `setState()` bên trong `GroceryManager`
+Cau 49: Trong `GroceryTile` (Slide 63), bố cục tổng thể của một dòng mục mua hàng (`Parent Row`) sử dụng `MainAxisAlignment` nào để đẩy khối thông tin tên/ngày/độ ưu tiên (`Row 1`) sang trái và khối số lượng/checkbox (`Row 2`) sang sát bên phải?
+A. `MainAxisAlignment.center`
+B. `MainAxisAlignment.spaceBetween`
+C. `MainAxisAlignment.start`
+D. `MainAxisAlignment.end`
+Cau 50: Trong `GroceryListScreen` (Slide 66), sau khi vuốt xóa một mục trong callback `onDismissed`, hai hành động nào được thực hiện? (Chọn 2 đáp án)
+A. Gọi `manager.deleteItem(index);` để xóa dữ liệu trong `GroceryManager`
+B. Hiển thị `SnackBar` thông báo `'${item.name} dismissed'` thông qua `ScaffoldMessenger.of(context).showSnackBar(...)`
+C. Gọi `Navigator.pop(context);` để thoát màn hình danh sách
+D. Mở lại `GroceryItemScreen` để tạo mục mới
+
+DAP AN
+1. A,B
+2. A
+3. A
+4. A
+5. B
+6. B
+7. B
+8. A,B
+9. A,B
+10. A
+11. A
+12. A,B
+13. A,B
+14. B
+15. A
+16. B
+17. A
+18. B
+19. B
+20. A
+21. B
+22. A
+23. B
+24. B
+25. A
+26. A
+27. B
+28. A
+29. B
+30. A
+31. A,B
+32. B
+33. A
+34. B
+35. A
+36. B
+37. B
+38. B
+39. A
+40. B
+41. B
+42. A
+43. A
+44. A
+45. B
+46. A
+47. A,B
+48. B
+49. B
+50. A,B

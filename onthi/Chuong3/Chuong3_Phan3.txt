@@ -1,0 +1,302 @@
+Cau 1: Quy luật vàng tóm tắt cơ chế tạo bố cục (layout) trong Flutter (Slide 92) là gì?
+A. Kích thước đi xuống. Ràng buộc đi lên. Con tự định vị trí
+B. Ràng buộc đi xuống. Kích thước đi lên. Cha định vị trí (Constraints go down. Sizes go up. Parent sets positions)
+C. Vị trí đi xuống. Màu sắc đi lên. Con định kích thước
+D. Ràng buộc đi lên. Vị trí đi xuống. Cha định màu sắc
+Cau 2: Đối tượng `BoxConstraints` trong Flutter bao gồm tập hợp 4 giá trị thực nào?
+A. top, bottom, left, right
+B. minWidth, maxWidth, minHeight, maxHeight
+C. x, y, width, height
+D. padding, margin, border, radius
+Cau 3: Khi nào một `BoxConstraints` được gọi là ràng buộc chặt (tight) và khi nào là ràng buộc lỏng lẻo (loose) (Slide 93)? (Chọn 2 đáp án)
+A. Ràng buộc chặt (tight): `minWidth == maxWidth` và `minHeight == maxHeight`
+B. Ràng buộc lỏng lẻo (loose): `minWidth == 0` và `minHeight == 0`
+C. Ràng buộc chặt (tight): `maxWidth == double.infinity`
+D. Ràng buộc lỏng lẻo (loose): `minWidth == maxWidth`
+Cau 4: Sự khác biệt giữa ràng buộc có giới hạn (bounded) và ràng buộc không giới hạn (unbounded) trong `BoxConstraints` (Slide 93) là gì?
+A. Bounded: `maxWidth < double.infinity` và `maxHeight < double.infinity`; Unbounded: `maxWidth == double.infinity` hoặc `maxHeight == double.infinity`
+B. Bounded: `minWidth > 0`; Unbounded: `minWidth == 0`
+C. Bounded chỉ dùng cho `Row`; Unbounded chỉ dùng cho `Column`
+D. Không có sự khác biệt nào về giá trị `maxWidth`, `maxHeight`
+Cau 5: Theo Slide 93, khái niệm "ràng buộc mở rộng (expanding)" được định nghĩa như thế nào?
+A. Ràng buộc lỏng lẻo có giới hạn
+B. Ràng buộc chặt không giới hạn (`minWidth == maxWidth == double.infinity`, `minHeight == maxHeight == double.infinity`)
+C. Ràng buộc có kích thước bằng 0
+D. Ràng buộc chỉ giới hạn chiều rộng
+Cau 6: Trong quy trình tính bố cục của Flutter (Slide 95), bước nào diễn ra ĐẦU TIÊN?
+A. Widget tự quyết định vị trí (x, y) của chính nó trên màn hình
+B. Widget nhận các ràng buộc kích thước (`BoxConstraints`) từ widget cha truyền xuống
+C. Widget báo kích thước của nó lên widget cha trước khi hỏi các widget con
+D. Widget vẽ trực tiếp lên màn hình rồi mới hỏi kích thước con
+Cau 7: Theo Slide 96, những hạn chế nào sau đây là ĐÚNG về kích thước và vị trí của một widget trong Flutter? (Chọn 2 đáp án)
+A. Widget chỉ có thể chọn kích thước nằm trong phạm vi ràng buộc được đưa ra bởi widget cha
+B. Widget không thể tự biết và không thể tự quyết định vị trí của chính nó trên màn hình (do cha định vị trí)
+C. Widget con luôn có quyền ghi đè bỏ qua ràng buộc của widget cha
+D. Widget con luôn biết chính xác tọa độ (x, y) tuyệt đối của mình trong hàm `build`
+Cau 8: Tại sao khi đặt trực tiếp một `ListView` (không có `shrinkWrap` và không bọc giới hạn kích thước) bên trong một `Column`, Flutter lại báo lỗi `unbounded height` (Slide 91, 97)?
+A. Vì `Column` không cho phép chứa bất kỳ widget cuộn nào
+B. Vì `Column` truyền xuống cho con ràng buộc chiều cao không giới hạn (unbounded), trong khi `ListView` lại muốn giãn hết chiều cao không giới hạn -> xung đột gây lỗi
+C. Vì `ListView` có chiều rộng bằng 0
+D. Vì `Column` chỉ nhận tối đa 1 phần tử con
+Cau 9: Những giải pháp nào sau đây khắc phục lỗi `unbounded height` khi đặt `ListView` bên trong `Column` (Slide 97)? (Chọn 2 đáp án)
+A. Bọc `ListView` bằng widget xác định kích thước như `Expanded`, `Flexible` hoặc `SizedBox` có `height` cụ thể
+B. Đặt thuộc tính `shrinkWrap: true` trên `ListView` để định kích thước `ListView` bằng tổng nội dung của nó
+C. Đặt `mainAxisSize: MainAxisSize.max` trên `Column`
+D. Xóa `scrollDirection` khỏi `ListView`
+Cau 10: Widget `GridView` trong Flutter dùng để hiển thị cấu trúc dữ liệu giao diện nào (Slide 98)?
+A. Danh sách tuyến tính 1 chiều
+B. Mảng 2 chiều các widget (dạng lưới), hỗ trợ cuộn theo chiều dọc và chiều ngang
+C. Các lớp widget chồng lên nhau theo trục Z
+D. Thanh điều hướng ở cạnh trên màn hình
+Cau 11: Trong `GridView` mặc định (cuộn theo chiều dọc), trục chính (`main axis`) và trục cắt (`cross axis`) lần lượt là hai trục nào (Slide 98, 101)?
+A. Trục chính là trục đứng (dọc); trục cắt là trục ngang
+B. Trục chính là trục ngang; trục cắt là trục đứng (dọc)
+C. Cả hai đều là trục ngang
+D. Cả hai đều là trục đứng
+Cau 12: Các phương thức xây dựng nào sau đây thuộc về `GridView` (Slide 99)? (Chọn 2 đáp án)
+A. `GridView.builder()` và `GridView.count()`
+B. `GridView.extent()` và `GridView.custom()`
+C. `GridView.separated()` và `GridView.column()`
+D. `GridView.stack()` và `GridView.flex()`
+Cau 13: Sự khác biệt giữa `GridView.count()` và `GridView.extent()` (Slide 99) là gì?
+A. `GridView.count()` xác định số lượng phần tử cố định trên trục cắt (số cột); `GridView.extent()` xác định khoảng rộng tối đa (`maxCrossAxisExtent`) cho mỗi phần tử trên trục cắt
+B. `GridView.count()` chỉ cuộn dọc; `GridView.extent()` chỉ cuộn ngang
+C. `GridView.extent()` không cần `children`
+D. `GridView.count()` chỉ tạo phần tử theo yêu cầu, còn `GridView.extent()` tạo sẵn toàn bộ
+Cau 14: Hai lớp `gridDelegate` phổ biến dùng với `GridView.builder` (Slide 100) là gì? (Chọn 2 đáp án)
+A. `SliverGridDelegateWithFixedCrossAxisCount` (số lượng cột cố định trên trục cắt)
+B. `SliverGridDelegateWithMaxCrossAxisExtent` (khoảng rộng tối đa cho mỗi ô trên trục cắt)
+C. `SliverGridDelegateWithInfiniteScroll`
+D. `SliverGridDelegateWithAutoWrap`
+Cau 15: Trong `GridView`, tham số `crossAxisCount` quy định điều gì (Slide 101)?
+A. Tổng số phần tử trong toàn bộ lưới
+B. Số lượng phần tử con trên trục cắt (mặc định là số lượng cột trong lưới cuộn dọc)
+C. Khoảng cách giữa các hàng
+D. Tỷ lệ chiều rộng trên chiều cao của mỗi ô
+Cau 16: Trong `GridView`, tham số `childAspectRatio` biểu thị điều gì (Slide 101)?
+A. Số lượng cột hiển thị khi xoay ngang màn hình
+B. Tỉ số giữa khoảng rộng trên trục cắt và khoảng rộng trên trục chính của mỗi phần tử con
+C. Độ bo góc của mỗi ô trong lưới
+D. Tốc độ cuộn của lưới
+Cau 17: Trong `GridView` cuộn dọc mặc định, hai tham số `crossAxisSpacing` và `mainAxisSpacing` lần lượt điều khiển khoảng cách nào (Slide 101)?
+A. `crossAxisSpacing` là khoảng cách giữa các cột (trục ngang); `mainAxisSpacing` là khoảng cách giữa các hàng (trục đứng)
+B. `crossAxisSpacing` là khoảng cách giữa các hàng; `mainAxisSpacing` là khoảng cách giữa các cột
+C. Cả hai đều là khoảng đệm ngoài cùng của `GridView`
+D. `crossAxisSpacing` là chiều rộng ô; `mainAxisSpacing` là chiều cao ô
+Cau 18: Khi đặt một `GridView` bên trong một khung cuộn cha (như trên trang Restaurant - Slide 103–104), để ngăn không cho `GridView` tự cuộn riêng lẻ bên trong, ta thường kết hợp thuộc tính nào?
+A. `physics: const NeverScrollableScrollPhysics()` (và `shrinkWrap: true`)
+B. `scrollDirection: Axis.none`
+C. `disableScroll: true`
+D. `crossAxisCount: 0`
+Cau 19: Khái niệm "sliver" trong Flutter (Slide 105) được định nghĩa là gì?
+A. Một loại bảng màu xám bạc trong Material 3
+B. Một phần của khu vực có thể cuộn (scrollable area), thường được dùng bên trong một `ScrollView` như `CustomScrollView`
+C. Một hàm xây dựng danh sách không cuộn được
+D. Một công cụ kiểm tra lỗi bố cục
+Cau 20: Widget `CustomScrollView` dùng để làm gì (Slide 105)?
+A. Tạo một thanh cuộn ngang đơn giản
+B. Kết hợp nhiều sliver khác nhau để tạo các hiệu ứng cuộn tùy biến mượt mà trên cùng một vùng cuộn
+C. Thay thế cho `MaterialApp`
+D. Khóa hướng xoay của màn hình
+Cau 21: Hai loại sliver nào tương đương với `ListView` và `GridView` khi sử dụng bên trong `CustomScrollView` (Slide 105)?
+A. `SliverRow` và `SliverColumn`
+B. `SliverList` và `SliverGrid`
+C. `SliverBox` và `SliverTable`
+D. `SliverStack` và `SliverFlex`
+Cau 22: Vai trò của `SliverAppBar` bên trong `CustomScrollView` là gì (Slide 105)?
+A. Tạo một thanh `AppBar` cố định không bao giờ thay đổi khi cuộn
+B. Tạo thanh `AppBar` với các hiệu ứng cuộn tùy biến (như tự động thu gọn/mở rộng, ghim lại khi người dùng cuộn trang)
+C. Tạo thanh điều hướng ở cạnh dưới màn hình
+D. Chuyển đổi một widget thường thành sliver
+Cau 23: Để đặt một widget thông thường (non-sliver widget như `Padding`, `Column`, `Container`...) vào bên trong danh sách `slivers` của `CustomScrollView`, ta phải bọc nó bằng widget nào (Slide 105)?
+A. `SliverWrapper`
+B. `SliverToBoxAdapter`
+C. `BoxToSliver`
+D. `SliverContainer`
+Cau 24: Theo cấu trúc trang `Restaurant` (Slide 107–108), những thành phần chính nào được kết hợp trong `CustomScrollView`?
+A. `SliverAppBar`, `SliverToBoxAdapter` và `GridView`
+B. `BottomNavigationBar`, `Drawer` và `SnackBar`
+C. `PageView`, `TabBar` và `Slider`
+D. `AnimatedContainer`, `ClipOval` và `RotatedBox`
+Cau 25: Ba widget cuộn khác được giới thiệu thêm ở Slide 112–113 (ngoài `ListView`, `GridView`, `CustomScrollView`) là gì?
+A. `SingleChildScrollView`, `PageView`, `StaggeredGridView`
+B. `ScrollBox`, `SlideView`, `MasonryBox`
+C. `ListWheel`, `CarouselApp`, `TableScroll`
+D. `FlexScroll`, `WrapScroll`, `StackScroll`
+Cau 26: Widget `PageView` (Slide 112–113) thường được sử dụng cho kiểu tương tác cuộn nào?
+A. Cuộn từng trang toàn màn hình (vuốt sang trái/phải hoặc lên/xuống để lật từng trang riêng biệt)
+B. Hiển thị lưới ảnh có chiều cao các ô so le nhau
+C. Cuộn một đoạn văn bản đơn giản
+D. Tạo thanh tiêu đề co giãn
+Cau 27: Widget `StaggeredGridView` (Slide 112–113) có đặc điểm hiển thị nổi bật nào so với `GridView` thông thường?
+A. Chỉ hiển thị đúng 1 cột
+B. Hiển thị dạng lưới với các ô có kích thước / chiều cao so le nhau linh hoạt (kiểu Pinterest)
+C. Không hỗ trợ cuộn
+D. Chỉ chứa được văn bản thuần túy
+Cau 28: Khi nào ta nên sử dụng `SingleChildScrollView`?
+A. Khi chỉ có một khối giao diện (như một `Column` chứa form đăng nhập) có thể dài hơn màn hình và cần cuộn được, với số lượng phần tử ít
+B. Khi cần hiển thị danh sách 100.000 bản ghi từ cơ sở dữ liệu
+C. Khi cần hiệu ứng `SliverAppBar` co giãn
+D. Khi muốn tạo mảng 2 chiều nhiều cột
+Cau 29: Sự khác biệt giữa "Platform-aware UI" và "Giao diện đáp ứng (Responsive UI)" (Slide 116) là gì? (Chọn 2 đáp án)
+A. Platform-aware UI: khả năng tùy biến giao diện widget cho phù hợp với từng nền tảng thiết bị khác nhau (mobile/desktop, Android/iOS...)
+B. Responsive UI: khả năng điều chỉnh vị trí, bố cục các thành phần giao diện để phù hợp với không gian màn hình có sẵn
+C. Platform-aware UI chỉ đổi màu sáng/tối; Responsive UI chỉ đổi cỡ chữ
+D. Hai khái niệm này hoàn toàn giống nhau và không liên quan đến kích thước màn hình
+Cau 30: Để "khóa" ứng dụng Flutter vào một chế độ xoay màn hình cố định (ví dụ chỉ cho phép dọc), ta cần import thư viện nào của Flutter (Slide 117)?
+A. `import 'package:flutter/orientation.dart';`
+B. `import 'package:flutter/services.dart';`
+C. `import 'package:flutter/layout.dart';`
+D. `import 'package:flutter/device.dart';`
+Cau 31: Widget `LayoutBuilder` trong xây dựng giao diện đáp ứng (Slide 118) cung cấp thông tin gì trong hàm `builder`?
+A. Đối tượng `BoxConstraints` cho biết các ràng buộc kích thước (như `maxWidth`, `maxHeight`) từ widget cha
+B. Danh sách các trang trong `Navigator`
+C. Thông tin kết nối mạng của thiết bị
+D. Bộ màu sắc `ColorScheme` của ứng dụng
+Cau 32: Khi nào hàm `builder` của `LayoutBuilder` sẽ tự động thực thi lại để tái tạo giao diện (Slide 118)?
+A. Khi ràng buộc kích thước thay đổi (ví dụ người dùng xoay màn hình hoặc thay đổi kích thước cửa sổ trên desktop/web)
+B. Chỉ chạy một lần duy nhất khi mở ứng dụng
+C. Mỗi khi người dùng nhấn vào một nút bất kỳ
+D. Khi ứng dụng chuyển từ chế độ sáng sang tối
+Cau 33: Sự khác biệt giữa `OrientationBuilder` và `LayoutBuilder` (Slide 118) là gì?
+A. `OrientationBuilder` hoạt động tương tự `LayoutBuilder` nhưng cung cấp trực tiếp chế độ xoay (`Orientation.portrait` hoặc `Orientation.landscape`) dựa trên kích thước của widget cha
+B. `OrientationBuilder` chỉ chạy trên Android, `LayoutBuilder` chỉ chạy trên iOS
+C. `OrientationBuilder` khóa cứng màn hình không cho xoay
+D. `LayoutBuilder` không hoạt động khi xoay màn hình
+Cau 34: Phương thức `MediaQuery.of(context)` dùng để làm gì trong xây dựng giao diện đáp ứng (Slide 119)?
+A. Lấy thông tin về kích thước màn hình, chế độ xoay (`orientation`) và các thuộc tính môi trường của thiết bị trong phương thức `build`
+B. Phát âm thanh và video trên thiết bị
+C. Truy xuất hình ảnh từ thư mục `assets/`
+D. Gửi truy vấn SQL đến cơ sở dữ liệu
+Cau 35: Điều gì xảy ra với các widget có sử dụng `MediaQuery.of(context)` khi các thuộc tính trả về từ `MediaQuery.of(context)` thay đổi (Slide 119)?
+A. Không có gì thay đổi cho đến khi khởi động lại ứng dụng
+B. Phương thức `build` của các widget đó sẽ tự động chạy lại để cập nhật giao diện
+C. Ứng dụng sẽ ném ra ngoại lệ
+D. Widget đó bị xóa khỏi cây widget
+Cau 36: Ngoài `LayoutBuilder`, `OrientationBuilder` và `MediaQuery`, những widget hỗ trợ tạo giao diện đáp ứng nào khác được liệt kê ở Slide 119? (Chọn 2 đáp án)
+A. `AspectRatio` và `FittedBox`
+B. `FractionallySizedBox`
+C. `Navigator` và `MaterialPageRoute`
+D. `FutureBuilder` và `StreamBuilder`
+Cau 37: Trong ví dụ ứng dụng responsive gồm ba trang `login`, `home`, `profile` (Slide 121–126), trang `login` sử dụng widget nào để tùy chỉnh `padding` và widget nào để tạo hiệu ứng mượt khi thuộc tính thay đổi?
+A. `LayoutBuilder` và `AnimatedContainer`
+B. `OrientationBuilder` và `SizedBox`
+C. `MediaQuery.sizeOf()` và `Card`
+D. `GridView` và `SliverAppBar`
+Cau 38: Trong ví dụ ứng dụng responsive (Slide 123–126), trang `home` và trang `profile` lần lượt sử dụng công cụ nào để tùy chỉnh bố cục?
+A. Trang `home` dùng `MediaQuery.sizeOf()`; trang `profile` dùng `OrientationBuilder`
+B. Trang `home` dùng `OrientationBuilder`; trang `profile` dùng `LayoutBuilder`
+C. Cả hai trang đều dùng `CustomScrollView`
+D. Trang `home` dùng `SliverGrid`; trang `profile` dùng `PageView`
+Cau 39: Widget `AnimatedContainer` (Slide 121) khác với `Container` thông thường ở điểm nào?
+A. `AnimatedContainer` tự động tạo hiệu ứng chuyển động mượt (animation) khi các thuộc tính của nó (như padding, width, color...) thay đổi
+B. `AnimatedContainer` chỉ dùng để phát file ảnh động GIF
+C. `AnimatedContainer` không thể chứa widget con
+D. `AnimatedContainer` bắt buộc phải nằm trong `CustomScrollView`
+Cau 40: Những gói thư viện (packages) nào trên pub.dev được giới thiệu ở Slide 127 để hỗ trợ xây dựng giao diện đáp ứng dựa vào các điểm ngắt (breakpoint)? (Chọn 2 đáp án)
+A. `flutter_adaptive_scaffold` và `responsive_framework`
+B. `responsive_builder`
+C. `http_responsive`
+D. `sqflite_layout`
+Cau 41: Tại sao `MediaQuery.sizeOf(context)` (được dùng ở Slide 123) thường được ưa chuộng hơn `MediaQuery.of(context).size` khi chỉ cần lấy kích thước màn hình?
+A. Vì widget chỉ đăng ký lắng nghe thay đổi của riêng thuộc tính `size`, tránh phải `build` lại không cần thiết khi các thuộc tính khác của `MediaQuery` (như bàn phím bật/tắt `viewInsets`) thay đổi
+B. Vì `MediaQuery.of(context)` không có thuộc tính `size`
+C. Vì `MediaQuery.sizeOf(context)` trả về số nguyên `int`
+D. Vì `MediaQuery.sizeOf(context)` hoạt động được cả bên trong `initState()`
+Cau 42: Trong quy luật bố cục Flutter, khi widget con muốn một kích thước khác với widget cha và widget cha không biết cách sắp xếp vị trí cho widget con (ví dụ không có `Center` hay `Align`), điều gì sẽ xảy ra (Slide 96)?
+A. Kích thước chỉ định cho widget con có thể sẽ bị bỏ qua
+B. Ứng dụng lập tức tắt đột ngột
+C. Widget cha tự động đổi thành `ListView`
+D. Flutter tự động thêm `Padding` vào widget con
+Cau 43: Nếu muốn tạo một lưới ảnh sao cho trên màn hình điện thoại hẹp thì hiển thị 2 cột, còn trên máy tính bảng rộng thì tự động tăng lên 4 cột mà mỗi ô không rộng quá 200px, ta nên dùng `gridDelegate` nào?
+A. `SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2)`
+B. `SliverGridDelegateWithMaxCrossAxisExtent(maxCrossAxisExtent: 200)`
+C. `SliverGridDelegateWithSingleColumn()`
+D. `SliverToBoxAdapter()`
+Cau 44: Trong `GridView.custom()` (Slide 99), lập trình viên có thể tùy biến sâu bằng cách truyền vào hai đối tượng delegate nào?
+A. `SliverGridDelegate` và `SliverChildDelegate`
+B. `BoxDelegate` và `ScrollDelegate`
+C. `LayoutDelegate` và `PaintDelegate`
+D. `MainAxisDelegate` và `CrossAxisDelegate`
+Cau 45: Nếu một `Container` nhận ràng buộc chặt (tight) từ màn hình gốc `minWidth: 400, maxWidth: 400, minHeight: 800, maxHeight: 800`, nhưng bên trong ta khai báo `Container(width: 100, height: 100)`, kích thước thực tế hiển thị của `Container` đó sẽ là bao nhiêu?
+A. 100 x 100
+B. 400 x 800 (vì phải tuân thủ ràng buộc chặt của cha)
+C. 250 x 450
+D. 0 x 0
+Cau 46: Widget `FractionallySizedBox` (Slide 27, 119) hỗ trợ thiết kế giao diện đáp ứng theo cách nào?
+A. Định kích thước widget con theo một tỷ lệ phần trăm (phân số, ví dụ `widthFactor: 0.5`) so với không gian sẵn có của widget cha
+B. Xoay widget con theo góc 45 độ
+C. Chia màn hình thành lưới 2 chiều cố định
+D. Chỉ hiển thị widget trên thiết bị iOS
+Cau 47: Khi đặt một `ListView.builder` cuộn ngang (`scrollDirection: Axis.horizontal`) bên trong `Column` (như `RestaurantSection` ở Slide 87, 90), tại sao cần bọc `ListView.builder` trong `SizedBox(height: 230, ...)`?
+A. Vì `Column` truyền xuống ràng buộc chiều cao không giới hạn, nên cần `SizedBox` cung cấp chiều cao giới hạn (bounded) là 230 cho `ListView` cuộn ngang
+B. Vì `ListView` cuộn ngang không thể tự tính chiều rộng màn hình
+C. Để khóa không cho `ListView` cuộn ngang nữa
+D. Vì `SizedBox` là widget duy nhất chứa được `ListView.builder`
+Cau 48: Trong `CustomScrollView`, các phần tử con được truyền vào thuộc tính tên là gì?
+A. `children`
+B. `slivers`
+C. `items`
+D. `sections`
+Cau 49: Nếu muốn một widget con tự động co giãn tỷ lệ để nằm gọn bên trong vùng không gian cha mà không bị tràn (overflow), ta có thể dùng widget hỗ trợ nào trong danh sách ở Slide 119?
+A. `FittedBox`
+B. `RotatedBox`
+C. `UnconstrainedBox`
+D. `ClipRRect`
+Cau 50: Khái niệm "breakpoint" trong xây dựng giao diện đáp ứng (Slide 127) dùng để chỉ điều gì?
+A. Điểm dừng gỡ lỗi (debug) trong VS Code
+B. Các ngưỡng kích thước màn hình (ví dụ mobile, tablet, desktop) mà tại đó bố cục giao diện thay đổi để tối ưu cho thiết bị
+C. Lỗi tràn bộ nhớ khi cuộn `ListView` quá nhanh
+D. Khoảng cách giữa hai cột trong `GridView`
+
+DAP AN
+1. B
+2. B
+3. A,B
+4. A
+5. B
+6. B
+7. A,B
+8. B
+9. A,B
+10. B
+11. A
+12. A,B
+13. A
+14. A,B
+15. B
+16. B
+17. A
+18. A
+19. B
+20. B
+21. B
+22. B
+23. B
+24. A
+25. A
+26. A
+27. B
+28. A
+29. A,B
+30. B
+31. A
+32. A
+33. A
+34. A
+35. B
+36. A,B
+37. A
+38. A
+39. A
+40. A,B
+41. A
+42. A
+43. B
+44. A
+45. B
+46. A
+47. A
+48. B
+49. A
+50. B

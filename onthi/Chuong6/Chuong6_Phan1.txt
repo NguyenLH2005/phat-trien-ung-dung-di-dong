@@ -1,0 +1,302 @@
+Cau 1: Hai nhóm hình thức truy xuất và lưu trữ dữ liệu chính trong ứng dụng Flutter được phân loại ở Slide 3 là gì?
+A. Dữ liệu đồng bộ và dữ liệu bất đồng bộ
+B. Dữ liệu từ xa/trực tuyến và dữ liệu cục bộ/ngoại tuyến
+C. Dữ liệu văn bản và dữ liệu hình ảnh
+D. Dữ liệu tạm thời và dữ liệu hệ điều hành
+Cau 2: Đối với dữ liệu từ xa/trực tuyến (Slide 3), ứng dụng Flutter thường truy xuất thông qua hai cách nào? (Chọn 2 đáp án)
+A. Truy xuất dữ liệu qua JSON/REST API
+B. Dùng các SDK riêng của dịch vụ lưu trữ
+C. Dùng trực tiếp `SharedPreferences`
+D. Dùng trực tiếp tập tin trên thẻ nhớ
+Cau 3: Đối với dữ liệu cục bộ/ngoại tuyến (Slide 3), những giải pháp nào tương ứng với từng mức độ dữ liệu? (Chọn 2 đáp án)
+A. Dữ liệu đơn giản (khóa-giá trị): `SharedPreferences` trên Android, `NSUserDefault` trên iOS/macOS
+B. Dữ liệu phức tạp: cơ sở dữ liệu SQL/NoSQL cục bộ (như SQLite, Isar, ObjectBox) hoặc tập tin có định dạng tùy biến
+C. Dữ liệu đơn giản: bắt buộc phải dùng REST API
+D. Dữ liệu phức tạp: chỉ có thể lưu trong biến `const`
+Cau 4: Từ viết tắt REST trong REST API có nghĩa là gì (Slide 5)?
+A. Remote Execution State Transfer
+B. REpresentational State Transfer
+C. Reliable Endpoint Service Technology
+D. Resource Encoding Standard Transport
+Cau 5: Phát biểu nào sau đây là ĐÚNG về REST API (Slide 5)? (Chọn 2 đáp án)
+A. Là cơ chế giao tiếp liên tiến trình dựa trên yêu cầu-trả lời của giao thức HTTP, dùng URI chỉ định tài nguyên và phương thức HTTP thể hiện tác vụ
+B. Là một đặc tả/giao diện chứ không phải là một công nghệ cụ thể, có thể xây dựng bằng nhiều ngôn ngữ/nền tảng (Java, .NET, PHP...)
+C. Chỉ có thể xây dựng bằng ngôn ngữ Dart và Flutter
+D. Định dạng dữ liệu trao đổi duy nhất được phép dùng là tệp nhị phân
+Cau 6: Định dạng dữ liệu trao đổi (trạng thái đại diện) được sử dụng phổ biến nhất trong REST API là gì (Slide 5)?
+A. XML
+B. YAML
+C. JSON
+D. CSV
+Cau 7: Trong REST API (Slide 7), hai lời gọi `GET <collection URI>` và `GET <instance URI>` lần lượt thực hiện tác vụ gì?
+A. Đọc tất cả các tài nguyên và đọc một tài nguyên cụ thể
+B. Tạo mới tài nguyên và xóa tài nguyên
+C. Cập nhật một phần tài nguyên và thay thế toàn bộ tài nguyên
+D. Đọc một tài nguyên và xóa tất cả tài nguyên
+Cau 8: Trong REST API (Slide 7), phương thức HTTP nào dùng để tạo mới một tài nguyên tại `<collection URI>`?
+A. GET
+B. POST
+C. PATCH
+D. DELETE
+Cau 9: Trong REST API (Slide 7), sự khác biệt giữa hai phương thức `PATCH <instance URI>` và `PUT <instance URI>` là gì?
+A. `PATCH` cập nhật một phần tài nguyên; `PUT` tạo mới hoặc thay thế tài nguyên
+B. `PATCH` xóa tài nguyên; `PUT` đọc tài nguyên
+C. `PUT` chỉ dùng cho chuỗi; `PATCH` chỉ dùng cho số
+D. Hai phương thức hoàn toàn không khác nhau
+Cau 10: Trong REST API (Slide 7), phương thức HTTP nào dùng để xóa một tài nguyên cụ thể (`<instance URI>`)?
+A. REMOVE
+B. DROP
+C. DELETE
+D. CLEAR
+Cau 11: Trên trình giả lập Android (Android Emulator), để truy xuất đến một API server đang chạy cục bộ trên máy tính (`localhost`), ta phải dùng địa chỉ host nào thay cho `localhost` (Slide 8)?
+A. 127.0.0.1
+B. 10.0.2.2
+C. 192.168.0.1
+D. 0.0.0.0
+Cau 12: Từ viết tắt JSON có nghĩa là gì (Slide 9)?
+A. Java Standard Object Notation
+B. JavaScript Object Notation
+C. Joint Service Object Network
+D. JavaScript Oriented Naming
+Cau 13: Phát biểu nào sau đây là ĐÚNG về cú pháp định dạng JSON (Slide 9)? (Chọn 2 đáp án)
+A. Là định dạng trao đổi dữ liệu dựa trên văn bản, gồm các cặp `"name": value` trong đó tên trường phải đặt trong dấu nháy kép
+B. JSON KHÔNG hỗ trợ ghi chú thích (comments)
+C. Tên trường trong JSON có thể đặt trong dấu nháy đơn hoặc không cần dấu nháy
+D. JSON hỗ trợ ghi chú một dòng bằng `//` và nhiều dòng bằng `/* */`
+Cau 14: Một giá trị (`value`) hợp lệ trong JSON có thể thuộc những kiểu nào sau đây (Slide 9)? (Chọn 2 đáp án)
+A. Chuỗi trong dấu nháy kép, số, `true`/`false`/`null`
+B. Một đối tượng (`{...}`) hoặc một mảng (`[...]`), và các cấu trúc này có thể lồng nhau
+C. Hàm (function) và kiểu `DateTime` nguyên thủy
+D. Biểu thức chính quy (RegExp) và `Future`
+Cau 15: Trong Dart, một đối tượng JSON thường được biểu diễn dưới dạng hai kiểu dữ liệu nào (Slide 10–11)?
+A. `List<String>` hoặc `Set<Object>`
+B. `Map<String, dynamic>` hoặc `Map<String, Object?>`
+C. `Map<int, String>` hoặc `Map<Object, String>`
+D. `StringBuffer` hoặc `Stream<String>`
+Cau 16: Hai hàm `jsonDecode()` và `jsonEncode()` dùng để chuyển đổi qua lại giữa chuỗi JSON và `Map`/`List` nằm trong thư viện lõi nào của Dart (Slide 11)?
+A. `dart:io`
+B. `dart:async`
+C. `dart:convert`
+D. `dart:json`
+Cau 17: Vai trò của hai hàm `jsonDecode()` và `jsonEncode()` (Slide 11) lần lượt là gì?
+A. `jsonDecode()` chuyển chuỗi JSON thành cấu trúc dữ liệu Dart (`Map`/`List`); `jsonEncode()` chuyển cấu trúc dữ liệu Dart thành chuỗi JSON
+B. `jsonDecode()` chuyển `Map` thành chuỗi JSON; `jsonEncode()` chuyển chuỗi JSON thành `Map`
+C. Cả hai đều dùng để gửi yêu cầu HTTP lên server
+D. `jsonDecode()` dùng để nén chuỗi JSON; `jsonEncode()` dùng để giải nén
+Cau 18: Để chuyển đổi qua lại giữa `Map<String, dynamic>` (hoặc `Map<String, Object?>`) và lớp mô hình dữ liệu trong Dart (Slide 12–13), hai phương thức quy ước thường được định nghĩa là gì?
+A. `fromMap()` và `toMap()` (bắt buộc)
+B. `fromJson()` (thường là `factory` constructor) và `toJson()`
+C. `decode()` và `encode()`
+D. `parse()` và `stringify()`
+Cau 19: Trong lớp `MyModel` (Slide 12), vì sao phương thức `MyModel.fromJson(Map<String, Object?> json)` thường được khai báo với từ khóa `factory`?
+A. Để tạo và trả về một thể hiện `MyModel` mới sau khi trích xuất và ép kiểu các trường dữ liệu từ `Map` đầu vào
+B. Vì Dart không cho phép lớp có nhiều hơn 1 hàm xây dựng
+C. Vì `factory` tự động gọi `http.get()`
+D. Vì `factory` giúp lớp không cần khai báo thuộc tính `final`
+Cau 20: Gói thư viện phổ biến nào được khai báo trong `pubspec.yaml` (Slide 14–15) để thực hiện các lời gọi HTTP (`GET`, `PUT`,...) trong Flutter?
+A. `dart_net`
+B. `http`
+C. `rest_client`
+D. `fetch`
+Cau 21: Trong `AlbumService` (Slide 15), câu lệnh `import 'package:http/http.dart' as http;` dùng từ khóa `as http` nhằm mục đích gì?
+A. Đổi tên gói thư viện trong `pubspec.yaml`
+B. Đặt tiền tố (prefix) `http` để gọi rõ ràng các hàm như `http.get()`, `http.put()`, tránh xung đột tên với các thư viện khác
+C. Chỉ nhập duy nhất hàm `get`
+D. Ép kiểu toàn bộ thư viện thành lớp `http`
+Cau 22: Trong `AlbumService.fetchAlbum()` (Slide 15), để chuyển chuỗi URL `'https://jsonplaceholder.typicode.com/albums/1'` thành đối tượng `Uri` truyền vào `http.get(...)`, ta dùng phương thức nào?
+A. `Uri.fromString(...)`
+B. `Uri.parse(...)`
+C. `Uri.create(...)`
+D. `Uri.decode(...)`
+Cau 23: Trong `AlbumService.fetchAlbum()` (Slide 15), mã trạng thái HTTP (`response.statusCode`) nào được kiểm tra để xác định yêu cầu thành công trước khi gọi `SimpleAlbum.fromJson(jsonDecode(response.body))`?
+A. 100
+B. 200
+C. 404
+D. 500
+Cau 24: Trong `AlbumService.updateAlbum(String title)` (Slide 15), những thành phần nào được truyền vào lời gọi `http.put(...)`? (Chọn 2 đáp án)
+A. `headers` chứa `'Content-Type': 'application/json; charset=UTF-8'`
+B. `body` chứa chuỗi JSON được mã hóa bằng `jsonEncode(<String, String>{'title': title})`
+C. `query` chứa câu lệnh SQL `UPDATE`
+D. `timeout` bắt buộc phải là 1 giây
+Cau 25: Theo khuyến nghị quan trọng ở Slide 16–17 khi sử dụng `FutureBuilder<T>`, tại sao KHÔNG nên gọi trực tiếp hàm tạo `Future` (như `albumService.fetchAlbum()`) bên trong thuộc tính `future:` của `FutureBuilder` trong phương thức `build`?
+A. Vì mỗi lần widget `build()` lại (do `setState` hay thay đổi bố cục), lời gọi API sẽ bị thực thi lại không cần thiết; thay vào đó nên khởi tạo biến `_futureAlbum` trong `initState()`
+B. Vì `FutureBuilder` không chấp nhận biến trả về kiểu `Future<T>`
+C. Vì trình biên dịch Dart cấm gọi phương thức trong `build()`
+D. Vì `initState()` tự động chuyển `Future` thành đồng bộ
+Cau 26: Trong Ví dụ 1 (Slide 17), khi người dùng nhập tiêu đề mới và nhấn nút `'Update Data'`, cách nào được dùng để cập nhật lại giao diện với `FutureBuilder`?
+A. Gọi `setState(() { _futureAlbum = albumService.updateAlbum(_controller.text); });`
+B. Gọi lại trực tiếp `initState()`
+C. Tạo lại `MaterialApp`
+D. Gán trực tiếp `snapshot.data!.title = _controller.text;`
+Cau 27: Trong Ví dụ 2 (Slide 18), dữ liệu JSON trả về từ `GET http://jsonplaceholder.typicode.com/photos` có cấu trúc gốc là gì?
+A. Một đối tượng JSON duy nhất `{...}`
+B. Một mảng JSON `[...]` chứa danh sách nhiều đối tượng `Photo`
+C. Một chuỗi văn bản thuần túy phân tách bằng dấu phẩy
+D. Một tệp ảnh nhị phân
+Cau 28: Trong `PhotoService.parsePhotos(String responseBody)` (Slide 20), câu lệnh `(parsed as List).map<Photo>((json) => Photo.fromJson(json as Map<String, dynamic>)).toList()` thực hiện việc gì?
+A. Chuyển danh sách động sau khi `jsonDecode` thành `List<Photo>` bằng cách áp dụng `Photo.fromJson` lên từng phần tử
+B. Gửi từng ảnh lên máy chủ
+C. Lọc ra các ảnh có `id` chẵn
+D. Sắp xếp danh sách ảnh theo `albumId`
+Cau 29: Trong `FutureBuilder<List<Photo>>` ở Ví dụ 2 (Slide 21), ba nhánh kiểm tra trên `snapshot` được xử lý theo thứ tự nào?
+A. `if (snapshot.hasError)` -> hiển thị thông báo lỗi; `else if (snapshot.hasData)` -> hiển thị `PhotosList`; `else` -> hiển thị `CircularProgressIndicator`
+B. Chỉ kiểm tra `snapshot.hasData` và bỏ qua lỗi
+C. Nếu `snapshot.hasData` thì hiển thị `CircularProgressIndicator`
+D. Kiểm tra `snapshot.isEmpty` trước tiên
+Cau 30: Trong widget `PhotosList` (Slide 22), widget nào được dùng để tải và hiển thị ảnh từ đường dẫn URL `photos[index].thumbnailUrl` trên mạng?
+A. `Image.asset(...)`
+B. `Image.network(...)`
+C. `Image.file(...)`
+D. `Image.memory(...)`
+Cau 31: Trong Ví dụ 2 (Slide 22), danh sách ảnh `PhotosList` được hiển thị dạng lưới 2 cột bằng widget và delegate nào?
+A. `ListView.builder` với `crossAxisCount: 2`
+B. `GridView.builder` với `SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2)`
+C. `Column` chứa 2 `Row`
+D. `CustomScrollView` với `SliverAppBar`
+Cau 32: Khi dữ liệu JSON trả về từ API rất lớn (ví dụ hàng nghìn đối tượng `Photo`), tại sao việc chạy `parsePhotos(response.body)` trực tiếp trên luồng chính lại có thể gây vấn đề?
+A. Có thể tốn nhiều thời gian hơn 16ms làm giật/khựng giao diện (jank) vì Dart là đơn luồng
+B. Vì `jsonDecode` không hoạt động trên luồng chính
+C. Vì `http.get` chỉ chạy trên luồng nền
+D. Vì `GridView` không thể nhận dữ liệu từ luồng chính
+Cau 33: Để giải quyết vấn đề phân tích JSON lớn mà không làm đơ giao diện (Slide 23–24), Flutter cung cấp hàm tiện ích nào để chạy hàm xử lý trong một `Isolate` riêng?
+A. `asyncRun()`
+B. `compute()`
+C. `spawnThread()`
+D. `backgroundParse()`
+Cau 34: Hàm `compute(callback, message)` được nhập từ gói thư viện nào của Flutter (Slide 23)?
+A. `dart:convert`
+B. `package:flutter/foundation.dart`
+C. `package:http/http.dart`
+D. `package:flutter/services.dart`
+Cau 35: Trong câu lệnh `return compute(parsePhotos, response.body);` (Slide 23–24), hai tham số `callback` và `message` có đặc điểm gì? (Chọn 2 đáp án)
+A. `callback` (`parsePhotos`) có thể là hàm toàn cục, phương thức tĩnh hoặc bao đóng (closure)
+B. `message` (`response.body`) và dữ liệu trả về thuộc các kiểu cơ bản (`null`, `num`, `bool`, `double`, `String`) hoặc đối tượng đơn giản (như `List<Photo>`)
+C. `callback` bắt buộc phải trả về một `Widget`
+D. `compute()` thực thi đồng bộ ngay trên luồng UI chính
+Cau 36: Trong `AlbumService` (Slide 15), nếu `response.statusCode != 200`, phương thức `fetchAlbum()` xử lý như thế nào?
+A. Trả về `null`
+B. Ném ra ngoại lệ bằng `throw Exception('Failed to load album');`
+C. Trả về một `SimpleAlbum(id: 0, title: '')`
+D. Tự động gọi lại `http.get` vô hạn lần
+Cau 37: Khi `fetchAlbum()` ném ra một `Exception`, trạng thái của `snapshot` trong `FutureBuilder` sẽ thay đổi như thế nào?
+A. `snapshot.hasError` trở thành `true` (và `snapshot.error` chứa ngoại lệ đó)
+B. `snapshot.hasData` trở thành `true`
+C. `snapshot.connectionState` giữ nguyên ở `ConnectionState.waiting` mãi mãi
+D. Ứng dụng tự động đóng lại mà `FutureBuilder` không biết
+Cau 38: Trong Slide 16, tại sao biến `_futureAlbum` trong `_MyAppState` được khai báo là `late Future<SimpleAlbum> _futureAlbum;`?
+A. Vì `_futureAlbum` là non-nullable và không được gán ngay lúc khai báo mà sẽ được khởi tạo trong `initState()` trước khi dùng trong `build()`
+B. Vì `late` giúp `Future` chạy nhanh hơn
+C. Vì `FutureBuilder` chỉ nhận biến `late`
+D. Vì `_futureAlbum` có thể nhận giá trị `null`
+Cau 39: Trong Ví dụ 1 (Slide 14), dữ liệu JSON trả về từ API có 3 trường `"userId"`, `"id"`, `"title"`, nhưng lớp `SimpleAlbum` chỉ khai báo `id` và `title`. Điều này có gây lỗi khi gọi `SimpleAlbum.fromJson(jsonDecode(response.body))` không?
+A. Có, bắt buộc lớp model phải khai báo đầy đủ 100% trường của JSON
+B. Không, `fromJson` chỉ cần trích xuất các trường cần thiết (`json['id']`, `json['title']`) và có thể bỏ qua các trường không dùng (`userId`)
+C. Có, trừ khi xóa trường `userId` trên server
+D. Không, nhưng `userId` sẽ tự động bị nối vào cuối `title`
+Cau 40: Xét đoạn JSON trong Slide 10: `"personal": { "name": "Smith Jones", "age": 28, "address": { "city": "New York" } }`. Sau khi `jsonDecode` thành biến `data`, cách truy xuất giá trị `"New York"` trong Dart là gì?
+A. `data['city']`
+B. `data['personal']['address']['city']`
+C. `data.personal.address.city`
+D. `data['personal.address.city']`
+Cau 41: Trong `MyModel` (Slide 12), trường `final List<Object?> listField;` cho biết điều gì về các phần tử bên trong mảng JSON `listField`?
+A. Các phần tử trong mảng có thể thuộc nhiều kiểu khác nhau và có thể mang giá trị `null`
+B. Các phần tử bắt buộc đều phải là số nguyên `int` khác `null`
+C. Mảng luôn phải rỗng
+D. Không thể thêm phần tử vào mảng
+Cau 42: Trong ví dụ REST API với `jsonplaceholder.typicode.com` (Slide 8), lời gọi nào dùng để đọc duy nhất bài đăng có `id = 1`?
+A. `GET /posts`
+B. `GET /posts/1`
+C. `POST /posts/1`
+D. `PUT /posts`
+Cau 43: Trong ví dụ REST API (Slide 8), lời gọi `PUT /posts/1` và `DELETE /posts/1` lần lượt dùng để làm gì?
+A. Cập nhật bài đăng có `id = 1` và xóa bài đăng có `id = 1`
+B. Tạo mới bài đăng có `id = 1` và đọc bài đăng có `id = 1`
+C. Xóa tất cả bài đăng và đọc tất cả bài đăng
+D. Tìm kiếm bài đăng và sao chép bài đăng
+Cau 44: Trong `http.put(...)` ở Slide 15, việc đặt header `'Content-Type': 'application/json; charset=UTF-8'` có ý nghĩa gì?
+A. Báo cho máy chủ biết phần thân (`body`) của yêu cầu được gửi đi ở định dạng JSON với bảng mã UTF-8
+B. Yêu cầu máy chủ trả về tệp HTML
+C. Xác thực mật khẩu người dùng với máy chủ
+D. Giới hạn kích thước dữ liệu trả về là 8 byte
+Cau 45: Trong Slide 21, biến `_photoList` được khai báo là `Future<List<Photo>>? _photoList;` (nullable) thay vì `late`. Điều này có hợp lệ khi truyền vào `FutureBuilder(future: _photoList, ...)` không?
+A. Không hợp lệ, sẽ báo lỗi biên dịch
+B. Hợp lệ, vì tham số `future` của `FutureBuilder` nhận kiểu `Future<T>?` (có thể `null`)
+C. Chỉ hợp lệ trên iOS
+D. Hợp lệ nhưng `FutureBuilder` sẽ không bao giờ gọi `builder`
+Cau 46: Khi kiểm tra `if (snapshot.connectionState == ConnectionState.done) { if (snapshot.hasData) { ... } }` trong `FutureBuilder` (Slide 17), `snapshot.data!` dùng toán tử `!` vì lý do gì?
+A. Để phủ định giá trị `snapshot.data`
+B. Vì đã kiểm tra `snapshot.hasData` là `true`, ta khẳng định với trình biên dịch rằng `snapshot.data` chắc chắn không `null`
+C. Để ép kiểu `snapshot.data` sang `String`
+D. Để buộc `FutureBuilder` tải lại dữ liệu
+Cau 47: Trong `PhotoService` (Slide 23), hàm `compute(parsePhotos, response.body)` trả về kiểu dữ liệu gì?
+A. `List<Photo>` (đồng bộ)
+B. `Future<List<Photo>>` (bất đồng bộ)
+C. `Stream<Photo>`
+D. `Isolate`
+Cau 48: Theo sơ đồ REST API ở Slide 6, những loại client nào có thể cùng giao tiếp với một Server cung cấp REST API?
+A. Chỉ Mobile App
+B. Browser App, Mobile App và các công cụ của Developers (nhiều loại client khác nhau qua HTTP)
+C. Chỉ trình duyệt web có cài Java
+D. Chỉ các ứng dụng viết bằng cùng ngôn ngữ với Server
+Cau 49: Trong JSON (Slide 9–11), chuỗi văn bản `"numField": 1` và `"boolField": true` khi qua `jsonDecode()` trong Dart sẽ được chuyển tương ứng thành hai kiểu dữ liệu nào?
+A. `String` và `String`
+B. `int` và `bool`
+C. `double` và `int`
+D. `dynamic` và `null`
+Cau 50: Theo Slide 3, ngoài lưu trữ trực tuyến và cục bộ tách biệt, các dịch vụ lưu trữ hiện đại (như Firestore, Supabase...) còn có thể hỗ trợ tính năng nào?
+A. Lưu trữ ngoại tuyến (offline persistence) và đồng bộ hóa dữ liệu tự động
+B. Biên dịch ngược ứng dụng sang C++
+C. Thay thế hoàn toàn lớp UI của Flutter
+D. Tăng tốc độ khung hình lên 240 fps
+
+DAP AN
+1. B
+2. A,B
+3. A,B
+4. B
+5. A,B
+6. C
+7. A
+8. B
+9. A
+10. C
+11. B
+12. B
+13. A,B
+14. A,B
+15. B
+16. C
+17. A
+18. B
+19. A
+20. B
+21. B
+22. B
+23. B
+24. A,B
+25. A
+26. A
+27. B
+28. A
+29. A
+30. B
+31. B
+32. A
+33. B
+34. B
+35. A,B
+36. B
+37. A
+38. A
+39. B
+40. B
+41. A
+42. B
+43. A
+44. A
+45. B
+46. B
+47. B
+48. B
+49. B
+50. A

@@ -1,0 +1,302 @@
+Cau 1: Trong Flutter, phương pháp xây dựng giao diện người dùng dạng khai báo (declarative UI) được biểu diễn bằng công thức nào?
+A. state = f(UI)
+B. UI = f(state)
+C. UI = state + layout
+D. layout = f(event)
+Cau 2: Theo Slide 4, sự khác biệt giữa lập trình UI dạng mệnh lệnh (imperative) và dạng khai báo (declarative) là gì?
+A. Dạng mệnh lệnh trực tiếp gọi các phương thức thay đổi đối tượng view cũ (như `b.setColor(red)`, `b.clearChildren()`, `b.add(c3)`); dạng khai báo trả về cấu trúc widget mới mô tả UI ứng với trạng thái hiện tại
+B. Dạng khai báo yêu cầu xóa từng widget con thủ công bằng `clearChildren()`
+C. Dạng mệnh lệnh không thể thay đổi màu sắc của view
+D. Cả hai cách đều có cú pháp giống hệt nhau
+Cau 3: Theo định nghĩa hữu ích cho nhà phát triển (Slide 5), "trạng thái ứng dụng" là gì và có hai tính chất nào?
+A. Bất kỳ dữ liệu nào cần thiết để xây dựng lại UI; có thể đọc một cách đồng bộ trong quá trình xây dựng UI và có khả năng phát sinh báo hiệu khi thay đổi
+B. Chỉ là các tập tin hình ảnh lưu trong thư mục `assets/`
+C. Chỉ là dữ liệu lưu trên máy chủ từ xa không thể đọc đồng bộ
+D. Là mã nguồn Dart sau khi biên dịch AOT
+Cau 4: Trạng thái ứng dụng trong Flutter thường được chia thành hai loại chính nào? (Chọn 2 đáp án)
+A. Trạng thái cục bộ (local state / UI state / ephemeral state)
+B. Trạng thái chia sẻ (shared state / app state)
+C. Trạng thái biên dịch (compile-time state)
+D. Trạng thái phần cứng (hardware state)
+Cau 5: Những ví dụ nào sau đây thường thuộc về trạng thái cục bộ (ephemeral state) (Slide 6)? (Chọn 2 đáp án)
+A. Tiến trình hiện tại của một hoạt ảnh phức tạp
+B. Thẻ đang được chọn hiện tại trong một `BottomNavigationBar` hoặc trang hiện thời trong một `PageView`
+C. Giỏ hàng mua sắm dùng chung ở nhiều màn hình
+D. Thông tin đăng nhập của người dùng
+Cau 6: Để quản lý trạng thái cục bộ (ephemeral state) gói gọn trong một widget duy nhất, công cụ cơ bản nào là đủ dùng (Slide 6)?
+A. `StatelessWidget`
+B. `StatefulWidget` (kết hợp `setState`)
+C. `MultiProvider`
+D. `GetIt`
+Cau 7: Những ví dụ nào sau đây thuộc về trạng thái chia sẻ / trạng thái ứng dụng (app state) (Slide 8)? (Chọn 2 đáp án)
+A. Thông tin thiết lập người dùng (user preferences) và thông tin đăng nhập
+B. Giỏ hàng mua sắm, thông báo mạng xã hội, trạng thái đọc/chưa đọc của bài đăng
+C. Vị trí con trỏ trong một ô tìm kiếm tạm thời
+D. Giá trị `_index` cục bộ không cần lưu giữa các phiên làm việc
+Cau 8: Theo lưu ý ở Slide 10, phát biểu nào sau đây là ĐÚNG về ranh giới giữa trạng thái cục bộ (ephemeral state) và trạng thái ứng dụng (app state)?
+A. Luôn có ranh giới cứng nhắc không bao giờ thay đổi
+B. Không có ranh giới rõ ràng giữa hai loại trạng thái; việc phân loại phụ thuộc vào việc chỉ một widget hay nhiều widget cần đến dữ liệu đó
+C. Mọi biến kiểu `int` đều là ephemeral state
+D. Mọi danh sách `List` đều là app state
+Cau 9: Theo Slide 12, kiến trúc ứng dụng Flutter có thể được tổ chức thành 3 lớp (layer) chính nào?
+A. Model, View, Controller
+B. Layer UI, Layer quản lý trạng thái (State Management Layer), và Layer dịch vụ (Service Layer)
+C. Layer Dart, Layer C++, Layer Native
+D. Layer Network, Layer Cache, Layer Widget
+Cau 10: Trong kiến trúc 3 lớp (Slide 13), nhiệm vụ duy nhất của Layer UI là gì?
+A. Truy xuất trực tiếp cơ sở dữ liệu và gọi API
+B. Hiển thị trạng thái ứng dụng cho người dùng và lắng nghe các thay đổi của trạng thái để xây dựng lại UI
+C. Lưu giữ toàn bộ logic nghiệp vụ của ứng dụng
+D. Mã hóa mật khẩu người dùng trước khi lưu vào bộ nhớ cục bộ
+Cau 11: Trong Layer UI (Slide 13), các widget có nhiệm vụ lắng nghe trạng thái và xây dựng lại UI khi có thay đổi thường được gọi chung là gì?
+A. Widget controller
+B. Widget builder
+C. Widget service
+D. Widget storage
+Cau 12: Trong kiến trúc 3 lớp (Slide 14–16), những tên gọi nào thường dùng cho các lớp thuộc Layer quản lý trạng thái?
+A. Bloc, Cubit, ViewModel, Model, Controller, Manager
+B. Scaffold, AppBar, Card, ListView
+C. Local storage, Remote storage, Fake storage
+D. StatelessWidget, StatefulWidget, InheritedWidget
+Cau 13: Phát biểu nào sau đây là ĐÚNG về nguyên tắc thiết kế của Layer quản lý trạng thái (Slide 15–16)? (Chọn 2 đáp án)
+A. Lưu giữ trạng thái, xử lý cập nhật trạng thái dựa trên các sự kiện (event) và cung cấp cơ chế để Layer UI lắng nghe thay đổi
+B. Layer quản lý trạng thái KHÔNG nên biết gì về Layer UI
+C. Layer quản lý trạng thái phải chứa trực tiếp các widget `Scaffold` và `Text`
+D. Layer quản lý trạng thái chỉ nhận sự kiện từ bàn phím, không nhận sự kiện từ timer hay mạng
+Cau 14: Vai trò của Layer dịch vụ (Service Layer / data repository) trong kiến trúc 3 lớp là gì (Slide 17)? (Chọn 2 đáp án)
+A. Cung cấp dữ liệu cho nhiều nơi trong ứng dụng thông qua việc truy xuất cơ sở dữ liệu, gọi API đến máy chủ từ xa
+B. Layer quản lý trạng thái tương tác với Layer dịch vụ thông qua giao diện (interface) dịch vụ
+C. Vẽ trực tiếp các nút bấm lên màn hình
+D. Quản lý ngăn xếp chuyển trang `Navigator`
+Cau 15: Theo Slide 18, một giải pháp quản lý trạng thái cần trả lời được mấy câu hỏi cốt lõi?
+A. 2 câu hỏi
+B. 3 câu hỏi
+C. 4 câu hỏi
+D. 6 câu hỏi
+Cau 16: Hai cách phổ biến được nêu ở Slide 19 giúp Layer UI tham chiếu đến đối tượng thuộc Layer quản lý trạng thái là gì? (Chọn 2 đáp án)
+A. Sử dụng `Provider` (thư viện wrapper của `InheritedWidget`)
+B. Sử dụng một Service Locator như `GetIt`
+C. Dùng `Navigator.pop()`
+D. Dùng `ClipRRect`
+Cau 17: Trong `GetIt` (Slide 19), lệnh nào dùng để đăng ký một đối tượng `HomePageManager` dạng singleton khởi tạo trễ (chỉ tạo khi được gọi lần đầu) và lệnh nào dùng để truy xuất nó?
+A. `getIt.registerLazySingleton<HomePageManager>(() => HomePageManager());` và `getIt<HomePageManager>()`
+B. `getIt.add<HomePageManager>()` và `getIt.find<HomePageManager>()`
+C. `getIt.push<HomePageManager>()` và `getIt.pop<HomePageManager>()`
+D. `getIt.create<HomePageManager>()` và `getIt.read<HomePageManager>()`
+Cau 18: Trong kiến trúc quản lý trạng thái đơn giản và kiến trúc `flutter_bloc` (Slide 20), Layer UI báo hiệu sự kiện xảy ra cho Layer quản lý trạng thái theo hai cách nào?
+A. Gọi trực tiếp phương thức trên đối tượng quản lý trạng thái (như `loginPageManager.submitUserInfo(...)`), hoặc đẩy sự kiện vào `Stream` (Stream of events -> BLOC -> stream of states)
+B. Thay đổi trực tiếp biến private trong Layer dịch vụ
+C. Gọi `Navigator.pushNamed`
+D. Tạo lại `MaterialApp`
+Cau 19: Đặc điểm của `ValueNotifier<T>` trong Flutter là gì (Slide 21–22)?
+A. Lưu giữ một giá trị đơn kiểu `T`; khi thuộc tính `.value` thay đổi thì tự động báo hiệu cho các đối tượng đang lắng nghe
+B. Chỉ lưu được danh sách `List<String>`
+C. Bắt buộc phải tự gọi `notifyListeners()` mỗi khi gán lại `.value`
+D. Không thể kế thừa để viết thêm phương thức nghiệp vụ
+Cau 20: Với lớp `CartModel extends ChangeNotifier` (Slide 23), sau khi thêm hoặc xóa phần tử trong `_items`, cần gọi phương thức nào để báo cho các widget đang lắng nghe tiến hành build lại?
+A. `setState()`
+B. `notifyListeners()`
+C. `updateUI()`
+D. `emitState()`
+Cau 21: Trong lớp `CartModel` (Slide 23), dòng `UnmodifiableListView<Item> get items => UnmodifiableListView(_items);` có mục đích gì?
+A. Cho phép bên ngoài đọc danh sách `_items` nhưng ngăn không cho bên ngoài tự ý thêm/xóa trực tiếp mà không đi qua phương thức của `CartModel`
+B. Cho phép bên ngoài xóa trực tiếp phần tử của `_items`
+C. Tự động sắp xếp `_items` theo giá tăng dần
+D. Chuyển `_items` sang dạng JSON
+Cau 22: Bên cạnh `ValueNotifier<T>` và `ChangeNotifier`, hai kiểu dữ liệu bất đồng bộ nào của Dart cũng có thể dùng để lưu giữ trạng thái vì Flutter có sẵn widget builder tương ứng (Slide 24)?
+A. `Future` và `Stream`
+B. `Map` và `Set`
+C. `Isolate` và `SendPort`
+D. `Tween` và `Curve`
+Cau 23: Ghép đúng cặp widget `*Builder` của Flutter với loại đối tượng trạng thái mà nó lắng nghe (Slide 25):
+A. `ValueListenableBuilder` dùng với `ValueNotifier`; `ListenableBuilder` dùng với `ChangeNotifier` (và `ValueNotifier`); `FutureBuilder` dùng với `Future`; `StreamBuilder` dùng với `Stream`
+B. `ValueListenableBuilder` dùng với `Stream`; `FutureBuilder` dùng với `ChangeNotifier`
+C. `StreamBuilder` dùng với `ValueNotifier`; `ListenableBuilder` dùng với `Future`
+D. Tất cả đều chỉ dùng với `Future`
+Cau 24: Trong ví dụ ứng dụng Timer (Slide 26–27), hai đơn vị trạng thái cần quản lý trong `Timer Page Manager` là gì?
+A. `Time Left Notifier` (chuỗi thời gian) và `Button Notifier` (trạng thái timer: initial, started, paused, finished)
+B. `Login Notifier` và `Cart Notifier`
+C. `Theme Notifier` và `Color Notifier`
+D. `Route Notifier` và `Tab Notifier`
+Cau 25: Nguyên lý "Nâng trạng thái lên" (Lifting state up) trong Flutter (Slide 30) có nghĩa là gì?
+A. Đặt trạng thái ở widget lá thấp nhất trong cây widget
+B. Giữ trạng thái ở widget cha / tổ tiên chung nằm phía trên tất cả các widget cần sử dụng trạng thái đó
+C. Chuyển toàn bộ trạng thái lên máy chủ đám mây
+D. Đưa mọi biến vào hàm `main()` dưới dạng biến toàn cục
+Cau 26: Trong cây widget `MyApp -> (MyCatalog -> MyListItem, MyCart)` (Slide 29–30), vì sao trạng thái giỏ hàng (`CART`) nên được đặt tại `MyApp`?
+A. Vì cả `MyListItem` (con của `MyCatalog`) và `MyCart` đều cần truy cập hoặc thay đổi trạng thái giỏ hàng, và `MyApp` là tổ tiên chung của chúng
+B. Vì `MyCart` không thể là `StatefulWidget`
+C. Vì `MyListItem` không có phương thức `build`
+D. Vì `MyApp` là widget duy nhất trong Flutter có thể chứa biến
+Cau 27: Gói thư viện `provider` trong Flutter là wrapper (lớp bao) được xây dựng dựa trên cơ chế lõi nào của Flutter (Slide 32)?
+A. `StatefulWidget`
+B. `InheritedWidget`
+C. `RenderObject`
+D. `Navigator`
+Cau 28: Hai nguyên tắc vàng về vị trí đặt `Provider` và `Consumer`/`Selector` trong cây widget (Slide 34) là gì? (Chọn 2 đáp án)
+A. Đặt `Provider` phía trên các widget cần truy xuất đối tượng, nhưng chỉ nên đặt ở vị trí cao vừa đủ
+B. `Consumer`/`Selector` phải là hậu duệ của `Provider` và nên đặt ở vị trí thấp nhất có thể trong cây widget
+C. Luôn đặt `Consumer` ở ngay trên đỉnh `MaterialApp`
+D. Đặt `Provider` bên dưới `Consumer`
+Cau 29: Những vai trò nào sau đây mà widget `Provider` có thể thực hiện đối với đối tượng dữ liệu (Slide 34)?
+A. Không chỉ cung cấp, mà còn có thể tạo (create), lắng nghe và tự động hủy (dispose) đối tượng
+B. Chỉ cho phép đọc giá trị kiểu `String`
+C. Chỉ dùng để thay đổi giao diện sáng/tối
+D. Chỉ dùng cho các đối tượng không bao giờ thay đổi
+Cau 30: Trong gói `provider` (Slide 35), loại Provider nào dùng để cung cấp và lắng nghe một đối tượng kế thừa `ChangeNotifier`?
+A. `Provider`
+B. `ChangeNotifierProvider`
+C. `FutureProvider`
+D. `StreamProvider`
+Cau 31: Các hàm xây dựng có hậu tố `.value` (như `ChangeNotifierProvider.value(...)`, `Provider.value(...)`) khác với hàm xây dựng mặc định (`create: ...`) ở điểm nào (Slide 35)?
+A. Tái sử dụng một đối tượng đã có sẵn thay vì tạo mới đối tượng
+B. Luôn tạo mới đối tượng mỗi khi `build` chạy lại
+C. Tự động lưu đối tượng xuống `SharedPreferences`
+D. Không cho phép `Consumer` đọc đối tượng đó
+Cau 32: Widget nào của gói `provider` cho phép kết hợp và khai báo nhiều `Provider` cùng lúc một cách gọn gàng thay vì lồng ghép sâu nhiều cấp (Slide 36)?
+A. `GroupProvider`
+B. `MultiProvider`
+C. `ListProvider`
+D. `StackProvider`
+Cau 33: Khi nào ta cần sử dụng `*ProxyProvider<T, R>` (ví dụ `ChangeNotifierProxyProvider<CatalogModel, CartModel>` ở Slide 37)?
+A. Khi đối tượng cần cung cấp (kiểu `R`) phụ thuộc vào một giá trị/đối tượng khác từ Provider bên ngoài (kiểu `T`) cần theo dõi thay đổi để đồng bộ hóa
+B. Khi ứng dụng cần kết nối qua máy chủ proxy mạng
+C. Khi chỉ muốn cung cấp một hằng số kiểu `int`
+D. Khi muốn ẩn đối tượng khỏi các widget con
+Cau 34: Trong `Consumer<CartModel>` (Slide 39), tham số `child` truyền vào `Consumer` và nhận lại trong `builder: (context, cart, child)` có tác dụng tối ưu hiệu năng như thế nào?
+A. Chứa phần cây widget con nặng/tốn kém (`SomeExpensiveWidget`) không phụ thuộc vào dữ liệu `cart`, giúp nó không bị xây dựng lại mỗi khi `CartModel` thay đổi
+B. Thay thế hoàn toàn cho hàm `builder`
+C. Ép `SomeExpensiveWidget` luôn phải xây dựng lại đầu tiên
+D. Chỉ dùng để truyền `Text` tiêu đề
+Cau 35: Phương thức mở rộng `context.read<T>()` của `BuildContext` (gói `provider` - Slide 41) tương đương với lời gọi nào?
+A. `Provider.of<T>(context, listen: true)`
+B. `Provider.of<T>(context, listen: false)`
+C. `Consumer<T>(context)`
+D. `Selector<T, R>(context)`
+Cau 36: Phương thức mở rộng `context.watch<T>()` của `BuildContext` (Slide 41) tương đương với lời gọi nào?
+A. `Provider.of<T>(context, listen: false)`
+B. `Provider.of<T>(context, listen: true)`
+C. `GetIt.instance<T>()`
+D. `Navigator.of(context)`
+Cau 37: Khi nào nên dùng `context.select<T, R>(R cb(T value))` thay vì `context.watch<T>()` (Slide 41)?
+A. Khi chỉ muốn đọc và lắng nghe thay đổi của một giá trị dẫn xuất/thuộc tính cụ thể kiểu `R` từ đối tượng `T` (tránh rebuild khi các thuộc tính khác của `T` thay đổi)
+B. Khi muốn gọi phương thức trong `onPressed` mà không lắng nghe thay đổi
+C. Khi muốn xóa đối tượng `T` khỏi cây widget
+D. Khi `T` là một `Future`
+Cau 38: Trong sự kiện `onPressed` của một nút bấm (ví dụ gọi `addItem`), ta nên dùng phương thức nào của `BuildContext` để lấy đối tượng manager từ `Provider`?
+A. `context.read<T>()` (vì chỉ cần gọi phương thức, không cần lắng nghe để rebuild trong callback)
+B. `context.watch<T>()`
+C. `context.select<T, R>()`
+D. `context.listen<T>()`
+Cau 39: Những giải pháp quản lý trạng thái phổ biến khác trong hệ sinh thái Flutter được liệt kê ở Slide 44 là gì? (Chọn 2 đáp án)
+A. BLOC/Cubit (`flutter_bloc`) và Riverpod
+B. MobX và Redux (`flutter_redux`)
+C. Hibernate và Spring Boot
+D. React Context và Vuex
+Cau 40: Theo phần Tổng kết ở Slide 45, khi quản lý trạng thái cục bộ bằng `setState`, ta có thể dùng widget nào để giới hạn phạm vi tái xây dựng nhỏ hơn thay vì rebuild toàn bộ widget cha?
+A. `StatefulBuilder`
+B. `FutureBuilder`
+C. `StreamBuilder`
+D. `LayoutBuilder`
+Cau 41: Trong gói `provider` (Slide 35), hai loại Provider nào dùng để lắng nghe trực tiếp `Stream` và `Future` rồi cung cấp giá trị của chúng xuống cây widget?
+A. `StreamProvider` và `FutureProvider`
+B. `AsyncProvider` và `SyncProvider`
+C. `ValueProvider` và `EventProvider`
+D. `ListenableProvider` và `ProxyProvider`
+Cau 42: Trong ví dụ `FavoriteNotifier extends ValueNotifier<bool>` (Slide 22), câu lệnh `FavoriteNotifier() : super(false);` có ý nghĩa gì?
+A. Khởi tạo giá trị ban đầu của `ValueNotifier` là `false`
+B. Tắt tính năng thông báo thay đổi cho các listener
+C. Đánh dấu bài hát không thể yêu thích
+D. Hủy đối tượng `FavoriteNotifier` ngay lập tức
+Cau 43: Trong `FavoriteNotifier` (Slide 22), khi gọi `value = !value;`, tại sao không cần gọi thêm `notifyListeners()` một cách tường minh?
+A. Vì setter `value` của lớp `ValueNotifier` đã tự động gọi `notifyListeners()` khi giá trị mới khác giá trị cũ
+B. Vì `bool` không cần thông báo cho UI
+C. Vì `_storageService` tự gọi `setState()`
+D. Vì `ValueNotifier` không hỗ trợ lắng nghe thay đổi
+Cau 44: Trong `ValueListenableProvider` (Slide 35), đối tượng mà nó lắng nghe thuộc kiểu nào?
+A. `ChangeNotifier`
+B. `ValueListenable` (như `ValueNotifier`)
+C. `Future`
+D. `Stream`
+Cau 45: Trong kiến trúc 3 lớp (Slide 12, 27), `SharedPreferencesService` (lưu trữ cục bộ), `Remote storage` và `Fake storage` đều thuộc lớp nào?
+A. UI Layer
+B. State Management Layer
+C. Service Layer
+D. Navigation Layer
+Cau 46: Tại sao việc đặt `Consumer` ở vị trí thấp nhất có thể trong cây widget (Slide 34, 40) lại giúp tối ưu hiệu năng ứng dụng?
+A. Vì khi trạng thái thay đổi, chỉ phần cây widget nhỏ bên trong hàm `builder` của `Consumer` phải xây dựng lại thay vì xây dựng lại cả màn hình lớn
+B. Vì `Consumer` không thể đặt trên widget `Text`
+C. Vì đặt thấp hơn sẽ làm giảm dung lượng file APK
+D. Vì `Provider` chỉ gửi dữ liệu đến các widget ở độ sâu lớn hơn 5
+Cau 47: Trong `ChangeNotifierProxyProvider<CatalogModel, CartModel>` (Slide 37), hai hàm callback `create` và `update` có nhiệm vụ gì?
+A. `create` khởi tạo đối tượng `CartModel` ban đầu; `update` được gọi để cập nhật/đồng bộ `catalog` vào `cart` mỗi khi `CatalogModel` thay đổi
+B. `create` xóa `CatalogModel`; `update` vẽ giao diện
+C. Cả hai đều chạy khi người dùng nhấn nút đăng xuất
+D. `update` chỉ chạy một lần duy nhất trước `create`
+Cau 48: Nếu trong một widget con gọi `context.watch<CartModel>()` nhưng không có bất kỳ `Provider<CartModel>` hay `ChangeNotifierProvider<CartModel>` nào nằm ở widget tổ tiên phía trên nó, điều gì sẽ xảy ra?
+A. Trả về `null` an toàn
+B. Phát sinh lỗi `ProviderNotFoundException` tại thời điểm chạy
+C. Tự động tạo ra một `CartModel` mới
+D. Ứng dụng tự động chuyển sang trang chủ
+Cau 49: Điểm chung giữa `ValueNotifier<T>` và `ChangeNotifier` là gì?
+A. Cả hai đều có thể được lắng nghe bởi `ListenableBuilder` để cập nhật UI khi trạng thái thay đổi
+B. Cả hai đều kế thừa từ `StatelessWidget`
+C. Cả hai đều dùng để định tuyến URL
+D. Cả hai đều chỉ chạy trong `Isolate` phụ
+Cau 50: Theo Slide 9, trong trường hợp ứng dụng đơn giản cần chia sẻ trạng thái giữa cha và con, giải pháp nào có thể dùng trước khi cần đến thư viện bên ngoài?
+A. Widget cha truyền trực tiếp trạng thái và hàm callback cập nhật trạng thái (kết hợp `setState`) xuống widget con
+B. Tạo cơ sở dữ liệu SQL riêng cho mỗi nút bấm
+C. Bắt buộc cài đặt cả Redux lẫn BLOC cùng lúc
+D. Dùng biến `const` toàn cục để thay đổi trạng thái
+
+DAP AN
+1. B
+2. A
+3. A
+4. A,B
+5. A,B
+6. B
+7. A,B
+8. B
+9. B
+10. B
+11. B
+12. A
+13. A,B
+14. A,B
+15. C
+16. A,B
+17. A
+18. A
+19. A
+20. B
+21. A
+22. A
+23. A
+24. A
+25. B
+26. A
+27. B
+28. A,B
+29. A
+30. B
+31. A
+32. B
+33. A
+34. A
+35. B
+36. B
+37. A
+38. A
+39. A,B
+40. A
+41. A
+42. A
+43. A
+44. B
+45. C
+46. A
+47. A
+48. B
+49. A
+50. A

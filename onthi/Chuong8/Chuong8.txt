@@ -1,0 +1,302 @@
+Cau 1: Tập tin cấu hình nào trong dự án Android định nghĩa các thuộc tính liên quan đến quá trình khởi động, quyền hạn, Play Store và hệ thống Android?
+A. `pubspec.yaml`
+B. `android/app/src/main/AndroidManifest.xml`
+C. `lib/main.dart`
+D. `android/settings.gradle`
+Cau 2: Trong tập tin `AndroidManifest.xml`, thuộc tính nào định nghĩa biểu tượng (icon) của ứng dụng Android?
+A. `android:logo="@drawable/icon"`
+B. `android:icon="@mipmap/ic_launcher"`
+C. `android:image="@assets/launcher"`
+D. `android:avatar="@mipmap/app"`
+Cau 3: Giá trị `@mipmap/ic_launcher` trong `AndroidManifest.xml` tham chiếu đến tập tin nào trong cấu trúc dự án Android?
+A. Tập tin `ic_launcher` nằm trong các thư mục `res/mipmap-{resolution}` (tùy theo mật độ màn hình thiết bị)
+B. Tập tin `ic_launcher.dart` trong thư mục `lib/`
+C. Tập tin `ic_launcher.png` trong thư mục `assets/`
+D. Tập tin `ic_launcher.xml` trong thư mục `java/`
+Cau 4: Khi tạo biểu tượng ứng dụng từ tập tin ảnh bằng công cụ có sẵn của Android Studio (Slide 4–5), ta cần mở thư mục nào của dự án Flutter?
+A. Thư mục `lib`
+B. Thư mục `android`
+C. Thư mục `ios`
+D. Thư mục `build`
+Cau 5: Trong Android Studio (Slide 5), thao tác đúng để mở cửa sổ cấu hình tạo biểu tượng ứng dụng từ tập tin ảnh là gì?
+A. Chuột phải lên thư mục `res` > `New` > `Image Asset`
+B. Chuột phải lên thư mục `java` > `New` > `Vector Asset`
+C. Chuột phải lên `AndroidManifest.xml` > `Refactor` > `Change Icon`
+D. Chuột phải lên `Gradle Scripts` > `New` > `Launcher Icon`
+Cau 6: Trong cửa sổ `Configure Image Asset` của Android Studio (Slide 6–7), giá trị mặc định của `Icon Type` và `Name` khi tạo biểu tượng ứng dụng là gì?
+A. `Launcher Icons (Adaptive and Legacy)` và `ic_launcher`
+B. `Notification Icons` và `ic_notify`
+C. `Action Bar Icons` và `ic_action`
+D. `Splash Icons` và `ic_splash`
+Cau 7: Trong cửa sổ `Configure Image Asset` (Slide 6–7), để chọn tập tin ảnh làm biểu tượng (ví dụ `IconArtwork_1024x1024.png`), ta chọn tại mục nào?
+A. `Options` > `File`
+B. `Source Asset` > `Path` (với `Asset Type` là `Image`)
+C. `Preview` > `Density`
+D. `Scaling` > `Trim`
+Cau 8: Trong cửa sổ `Configure Image Asset` (Slide 6–8), ba tab cấu hình chính cho biểu tượng Adaptive Icon là gì?
+A. `Foreground Layer`, `Background Layer`, `Options`
+B. `Top Layer`, `Bottom Layer`, `Border`
+C. `Image`, `Text`, `Color`
+D. `Android`, `iOS`, `Web`
+Cau 9: Theo Slide 8, khi tùy chỉnh kích thước (`Scaling` / `Resize`) trong `Configure Image Asset`, cần điều chỉnh sao cho nội dung chính của biểu tượng nằm ở đâu?
+A. Tràn ra sát 4 góc của hình vuông
+B. Nằm gọn bên trong vòng tròn vùng an toàn (`safe zone`)
+C. Nằm hoàn toàn ở góc trên bên trái
+D. Phóng to tối đa lên 200%
+Cau 10: Tại sao cần giữ nội dung chính của biểu tượng nằm trong vùng an toàn (`safe zone`) khi thiết kế Adaptive Icon trên Android (Slide 6–8)?
+A. Vì các thiết bị Android khác nhau có thể cắt biểu tượng theo nhiều hình dạng khung khác nhau (Circle, Squircle, Rounded Square, Square), đảm bảo nội dung chính không bị cắt mất
+B. Vì vùng ngoài vòng tròn sẽ bị chuyển thành màu đen
+C. Vì Android chỉ hỗ trợ biểu tượng hình tam giác
+D. Để giảm dung lượng file ảnh xuống 1 KB
+Cau 11: Ở bước `Confirm Icon Path` sau khi nhấn `Next` (Slide 9), ta đặt giá trị cho mục `Res Directory` là gì trước khi nhấn `Finish`?
+A. `debug`
+B. `main`
+C. `release`
+D. `test`
+Cau 12: Quan sát cửa sổ `Confirm Icon Path` (Slide 9), những tệp tin biểu tượng nào sau đây được Android Studio tự động sinh ra? (Chọn 2 đáp án)
+A. Các file `ic_launcher.png`, `ic_launcher_foreground.png`, `ic_launcher_round.png` trong các thư mục `mipmap-xxxhdpi`, `mipmap-xxhdpi`...
+B. File `ic_launcher-playstore.png` (kích thước 512x512) và `mipmap-anydpi-v26/ic_launcher.xml`
+C. File `pubspec.yaml` và `main.dart`
+D. File `app-release.aab` và `app-release.apk`
+Cau 13: Trong `Confirm Icon Path` (Slide 9), các tệp tin hiển thị bằng chữ màu đỏ có cảnh báo ý nghĩa gì?
+A. Các tệp tin bị lỗi không thể tạo được
+B. Các tệp tin trùng tên đã tồn tại và sẽ bị ghi đè (`will overwrite existing files`)
+C. Các tệp tin bị xóa vĩnh viễn khỏi dự án
+D. Các tệp tin chỉ chạy trên Android cũ
+Cau 14: Sau khi hoàn tất tạo biểu tượng bằng `Image Asset` trong Android Studio (Slide 10–11), bước tiếp theo nên làm là gì?
+A. Đóng dự án Android (`File > Close Project`) và chạy lại ứng dụng để thấy biểu tượng mới
+B. Xóa thư mục `res/mipmap-xxxhdpi`
+C. Sửa thủ công mã nhị phân của tệp PNG
+D. Gỡ cài đặt Flutter SDK
+Cau 15: Ngoài cách dùng Android Studio (`Image Asset`), giải pháp thay thế bằng package Flutter nào được giới thiệu ở Slide 11 để đổi biểu tượng ứng dụng?
+A. `flutter_native_splash`
+B. `flutter_launcher_icons`
+C. `image_picker`
+D. `app_icon_maker`
+Cau 16: Để đổi tên hiển thị của ứng dụng Android trên màn hình thiết bị (Slide 12), ta chỉnh sửa thuộc tính nào trong tập tin `AndroidManifest.xml`?
+A. `android:name`
+B. `android:label`
+C. `android:title`
+D. `android:appName`
+Cau 17: Thuộc tính `android:label="Fooderlich"` nằm bên trong thẻ XML nào của tập tin `AndroidManifest.xml` (Slide 12)?
+A. `<manifest>`
+B. `<application>`
+C. `<uses-permission>`
+D. `<intent-filter>`
+Cau 18: Mặc định trong dự án Flutter (Android API level >= 21), cấu hình màn hình khởi động (splash screen) nằm ở tập tin nào (Slide 13)?
+A. `res/mipmap/splash.xml`
+B. `res/drawable-v21/launch_background.xml`
+C. `lib/splash_screen.dart`
+D. `android/app/splash.yaml`
+Cau 19: Trong tập tin `launch_background.xml` (Slide 13), thẻ gốc XML nào được dùng để xếp chồng màu nền và ảnh biểu tượng khởi động?
+A. `<linear-layout>`
+B. `<layer-list>`
+C. `<frame-list>`
+D. `<splash-config>`
+Cau 20: Trong đoạn mã `launch_background.xml` ở Slide 13: `<bitmap android:gravity="center" android:src="@drawable/splash" />`, thuộc tính `android:gravity="center"` và `android:src="@drawable/splash"` có ý nghĩa gì?
+A. Căn ảnh `splash.png` (trong thư mục `drawable`) vào chính giữa màn hình khởi động
+B. Kéo giãn ảnh méo ra toàn màn hình
+C. Đặt ảnh ở góc dưới bên phải
+D. Xoay ảnh 90 độ theo chiều kim đồng hồ
+Cau 21: Ngoài cách chỉnh sửa trực tiếp `launch_background.xml`, package Flutter nào được giới thiệu ở Slide 13 để tạo màn hình khởi động (splash screen)?
+A. `flutter_launcher_icons`
+B. `flutter_native_splash`
+C. `flutter_animate`
+D. `cached_network_image`
+Cau 22: Hai tùy chọn định dạng tập tin cho bản dựng phát hành (release build) của ứng dụng Android là gì (Slide 14–15)? (Chọn 2 đáp án)
+A. App bundle (`.aab`)
+B. APK (`.apk`)
+C. IPA (`.ipa`)
+D. EXE (`.exe`)
+Cau 23: Định dạng build phát hành nào được Google Play Store khuyến nghị sử dụng (Slide 14)?
+A. APK
+B. App bundle (`.aab`)
+C. ZIP
+D. JAR
+Cau 24: Lệnh Flutter CLI nào được dùng để tạo bản build phát hành dạng App bundle (Slide 14)?
+A. `flutter create appbundle`
+B. `flutter build appbundle`
+C. `flutter compile aab`
+D. `flutter release bundle`
+Cau 25: Sau khi chạy lệnh `flutter build appbundle`, tập tin đầu ra được lưu tại đường dẫn nào trong thư mục dự án (Slide 14)?
+A. `[project]/build/app/outputs/bundle/release/app-release.aab`
+B. `[project]/build/app/outputs/apk/release/app-release.aab`
+C. `[project]/android/app/release/app.aab`
+D. `[project]/dist/app-release.aab`
+Cau 26: Mặc định, tập tin App bundle và APK tạo bởi Flutter hỗ trợ những kiến trúc CPU nào của thiết bị Android (Slide 14–15)?
+A. Chỉ ARM 64-bit
+B. ARM 32-bit, ARM 64-bit và x86 64-bit
+C. Chỉ x86 32-bit và x86 64-bit
+D. Chỉ ARM 32-bit và RISC-V
+Cau 27: Để kiểm tra thử một tập tin App bundle (`.aab`) trực tiếp trên thiết bị Android trước khi tải lên Google Play Store, ta dùng công cụ nào (Slide 14)?
+A. `apktool`
+B. `bundletool`
+C. `flutter_doctor`
+D. `adb_bundle`
+Cau 28: Lệnh Flutter CLI nào được nêu ở Slide 15 để tạo các tập tin APK tách riêng theo từng kiến trúc CPU (ABI)?
+A. `flutter build apk --all`
+B. `flutter build apk --split-per-abi`
+C. `flutter build apk --per-cpu`
+D. `flutter release apk --split`
+Cau 29: Sau khi chạy lệnh `flutter build apk --split-per-abi`, các tập tin APK đầu ra nằm tại đường dẫn nào (Slide 15)?
+A. `[project]/build/app/outputs/apk/release/app-*-release.apk`
+B. `[project]/build/app/outputs/bundle/release/app-*-release.apk`
+C. `[project]/android/apk/app-release.apk`
+D. `[project]/lib/outputs/app.apk`
+Cau 30: Để cài đặt nhanh bản build lên thiết bị Android đang kết nối với máy tính từ thư mục dự án, Slide 15 giới thiệu lệnh nào?
+A. `flutter deploy`
+B. `flutter install`
+C. `flutter push`
+D. `flutter upload`
+Cau 31: Lợi ích của việc dùng cờ `--split-per-abi` khi chạy `flutter build apk` là gì?
+A. Tạo ra từng tệp APK riêng gọn nhẹ cho mỗi kiến trúc CPU (ARM 32-bit, ARM 64-bit, x86 64-bit) thay vì gộp chung tất cả vào một tệp APK nặng
+B. Tự động đăng tải tệp APK lên Google Play Store
+C. Bỏ qua bước biên dịch AOT
+D. Chỉ tạo APK chạy được trên máy ảo
+Cau 32: Để phát hành ứng dụng Android lên Google Play Store, nhà phát triển cần đăng ký tài khoản trên hệ thống nào (Slide 16)?
+A. Google Cloud Console
+B. Google Play Console
+C. Firebase Console
+D. Android Studio Console
+Cau 33: Phí đăng ký tài khoản nhà phát triển trên Google Play Console và yêu cầu đi kèm là gì (Slide 16)?
+A. Miễn phí hoàn toàn, không cần xác minh
+B. Phí đăng ký $25 và cần xác nhận danh tính (CCCD/Hộ chiếu...)
+C. Phí đăng ký $99 mỗi năm
+D. Phí đăng ký $100 mỗi tháng
+Cau 34: Trong quy trình ký số và phát hành ứng dụng lên Google Play Store (Slide 16), hai loại khóa chính được sử dụng là gì? (Chọn 2 đáp án)
+A. Khóa upload (`Upload key`) do nhà phát triển tạo và giữ để ký bản build khi tải lên
+B. Khóa ký ứng dụng (`App signing key`) do Google quản lý trong `Play App Signing` để ký bản phân phối tới người dùng
+C. Khóa API (`API key`) của `jsonplaceholder`
+D. Khóa `GlobalKey` của Flutter
+Cau 35: Theo sơ đồ `Play App Signing` ở Slide 16, thứ tự luồng phát hành ứng dụng từ nhà phát triển đến người dùng diễn ra như thế nào?
+A. Developer ký bằng `Upload key` -> tải lên Google -> Google ký lại bằng `App signing key` -> phân phối đến User
+B. Developer ký bằng `App signing key` -> gửi thẳng cho User không qua Google
+C. Google tạo `Upload key` gửi cho User -> User tự biên dịch ứng dụng
+D. Developer tải mã nguồn Dart chưa biên dịch lên Google Play Console
+Cau 36: Dịch vụ nào trên Google Play Console quản lý khóa ký ứng dụng (`App signing key`) và thực hiện ký bản phân phối cho người dùng (Slide 16)?
+A. Google Play Protect
+B. Play App Signing
+C. Play Store Signer
+D. Android Keystore Cloud
+Cau 37: Khi sử dụng `Configure Image Asset` (Slide 6), kích thước ảnh nguồn được dùng làm ví dụ (`IconArtwork_1024x1024.png`) có độ phân giải bao nhiêu?
+A. 64x64
+B. 256x256
+C. 1024x1024
+D. 4096x4096
+Cau 38: Trong `Confirm Icon Path` (Slide 9), ảnh biểu tượng dành riêng cho trang giới thiệu trên Google Play Store (`ic_launcher-playstore.png`) có kích thước bao nhiêu pixel?
+A. 128x128
+B. 256x256
+C. 512x512
+D. 1024x1024
+Cau 39: Trong `launch_background.xml` (Slide 13), dòng `<item android:drawable="@android:color/black" />` có tác dụng gì?
+A. Đặt màu nền của màn hình khởi động (splash screen) là màu đen
+B. Ẩn ảnh `splash.png`
+C. Đặt màu chữ trên `AppBar` là màu đen
+D. Chuyển toàn bộ ứng dụng sang chế độ tối (Dark Mode)
+Cau 40: Tập tin `launch_background.xml` nằm trong thư mục `res/drawable-v21/` áp dụng cho các thiết bị Android có phiên bản API level nào (Slide 13)?
+A. API level < 21
+B. API level >= 21
+C. Chỉ duy nhất API level 21
+D. Chỉ API level >= 34
+Cau 41: Trong `Configure Image Asset` (Slide 6–8), hai tùy chọn `Show safe zone` và `Show grid` ở khu vực `Preview` giúp ích gì cho lập trình viên?
+A. Hiển thị khung vòng tròn vùng an toàn và lưới căn chỉnh để dễ cân đối kích thước biểu tượng
+B. Tự động xuất ra tệp APK
+C. Thay đổi độ phân giải màn hình thiết bị thật
+D. Tự động tạo tên ứng dụng
+Cau 42: Khi chỉnh sửa thuộc tính `android:label` trong `AndroidManifest.xml` (Slide 12), ta cần làm gì để thấy tên ứng dụng mới cập nhật trên thiết bị?
+A. Chỉ cần nhấn Hot Reload (`r`)
+B. Phải build lại (chạy lại bản build mới) ứng dụng
+C. Không cần làm gì, tên tự đổi ngay khi lưu file
+D. Phải chạy lại lệnh `flutter create`
+Cau 43: Trong `Configure Image Asset` (Slide 7–8), thuộc tính `Trim` (`Yes`/`No`) và thanh trượt `Resize` thuộc nhóm cài đặt nào?
+A. `Source Asset`
+B. `Scaling`
+C. `Options`
+D. `Preview`
+Cau 44: Trong `Configure Image Asset` (Slide 6), ngoài `Image` (tập tin ảnh), mục `Asset Type` còn hỗ trợ tạo biểu tượng từ hai nguồn nào khác? (Chọn 2 đáp án)
+A. `Clip Art`
+B. `Text`
+C. `Video`
+D. `Audio`
+Cau 45: Tại sao Google Play Store khuyến nghị định dạng App bundle (`.aab`) thay vì APK truyền thống?
+A. Vì Google Play có thể dựa trên App bundle để tạo và phân phối các gói APK tối ưu nhỏ gọn nhất tương ứng với đúng cấu hình phần cứng/màn hình của từng thiết bị người dùng
+B. Vì tệp `.aab` có thể chạy trực tiếp trên iOS
+C. Vì tệp `.aab` không cần ký số khi tải lên
+D. Vì tệp `.aab` chỉ chạy trên một kiến trúc CPU duy nhất
+Cau 46: Hai công việc tùy biến giao diện khởi đầu cơ bản trước khi phát hành ứng dụng Android được hướng dẫn ở đầu Chương 8 (Slide 3–13) bao gồm những mục nào? (Chọn 2 đáp án)
+A. Đổi biểu tượng ứng dụng (`ic_launcher`) và đổi tên ứng dụng (`android:label`)
+B. Thêm/tùy biến màn hình khởi động (splash screen trong `launch_background.xml`)
+C. Viết lại trình biên dịch AOT của Dart
+D. Thiết kế lại hệ điều hành Android
+Cau 47: Trong quy trình ký số với `Play App Signing` (Slide 16), nếu nhà phát triển vô tình làm mất `Upload key`, ưu điểm của cơ chế tách riêng `Upload key` và `App signing key` là gì?
+A. Google vẫn giữ an toàn `App signing key` gốc của ứng dụng nên nhà phát triển có thể yêu cầu đặt lại `Upload key` mới mà không mất quyền cập nhật ứng dụng trên Play Store
+B. Ứng dụng vẫn có thể tải lên mà không cần khóa nào nữa
+C. Người dùng tự tạo khóa thay cho nhà phát triển
+D. Không có ưu điểm gì so với chỉ dùng một khóa
+Cau 48: Trong `AndroidManifest.xml`, hai thuộc tính `android:icon` và `android:label` có đặc điểm chung nào (Slide 3, 12)?
+A. Cả hai đều là thuộc tính của thẻ `<application>` trong `android/app/src/main/AndroidManifest.xml`
+B. Cả hai đều nằm trong `pubspec.yaml`
+C. Cả hai đều chỉ có hiệu lực trên iOS
+D. Cả hai đều bắt buộc phải viết bằng mã Kotlin
+Cau 49: Khi muốn chia sẻ nhanh bản cài đặt ứng dụng Android trực tiếp cho bạn bè cài thủ công (sideload, không qua Google Play Store), ta nên tạo định dạng build nào?
+A. App bundle (`.aab`)
+B. APK (`.apk`) bằng lệnh `flutter build apk --split-per-abi`
+C. Tệp `AndroidManifest.xml`
+D. Tệp `pubspec.lock`
+Cau 50: Theo Slide 16, ngoài việc đóng phí đăng ký $25 trên Google Play Console, nhà phát triển cần thực hiện thủ tục nào để hoàn tất đăng ký tài khoản?
+A. Xác nhận danh tính (sử dụng CCCD/Hộ chiếu...)
+B. Nộp mã nguồn mở toàn bộ dự án lên GitHub
+C. Cài đặt macOS và Xcode
+D. Mua ít nhất 10 thiết bị Android thật
+
+DAP AN
+1. B
+2. B
+3. A
+4. B
+5. A
+6. A
+7. B
+8. A
+9. B
+10. A
+11. B
+12. A,B
+13. B
+14. A
+15. B
+16. B
+17. B
+18. B
+19. B
+20. A
+21. B
+22. A,B
+23. B
+24. B
+25. A
+26. B
+27. B
+28. B
+29. A
+30. B
+31. A
+32. B
+33. B
+34. A,B
+35. A
+36. B
+37. C
+38. C
+39. A
+40. B
+41. A
+42. B
+43. B
+44. A,B
+45. A
+46. A,B
+47. A
+48. A
+49. B
+50. A

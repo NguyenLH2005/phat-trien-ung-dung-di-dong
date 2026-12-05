@@ -1,0 +1,302 @@
+Cau 1: Trong Slide 33, lệnh nào được dùng để tạo mới dự án `recipe_calculator` chỉ hỗ trợ hai nền tảng Android và iOS?
+A. flutter create recipe_calculator
+B. flutter create --platforms=android,ios recipe_calculator
+C. flutter init --mobile recipe_calculator
+D. flutter new android,ios recipe_calculator
+Cau 2: Bên trong lớp `_MyHomePageState extends State<MyHomePage>`, để truy xuất thuộc tính `title` được khai báo ở lớp `MyHomePage`, ta sử dụng cú pháp nào?
+A. this.title
+B. super.title
+C. widget.title
+D. state.title
+Cau 3: Trong `AppBar`, biểu thức `backgroundColor: Theme.of(context).colorScheme.inversePrimary` có tác dụng gì?
+A. Đặt màu nền `AppBar` thành màu trắng cố định
+B. Lấy màu `inversePrimary` từ bảng màu chủ đề (`colorScheme`) hiện tại của ứng dụng
+C. Xóa màu nền của `AppBar` thành trong suốt
+D. Đổi toàn bộ nền ứng dụng sang chế độ tối (Dark Mode)
+Cau 4: Ở phiên bản đầu tiên (Slide 35), lớp mô hình dữ liệu `Recipe` trong tập tin `lib/recipe.dart` chứa hai thuộc tính nào?
+A. id và price
+B. label và imageUrl
+C. title và description
+D. name và rating
+Cau 5: Trong lớp `Recipe`, danh sách dữ liệu ví dụ được khai báo là `static List<Recipe> samples = [...];`. Việc dùng từ khóa `static` mang lại thuận lợi gì?
+A. Cho phép truy cập trực tiếp `Recipe.samples` thông qua tên lớp mà không cần tạo một đối tượng `Recipe` mới
+B. Tự động lưu danh sách này vào bộ nhớ máy chủ
+C. Ngăn không cho `ListView` đọc danh sách này
+D. Tự động tải hình ảnh từ Internet
+Cau 6: Sau khi chép các hình ảnh vào thư mục `assets/` của dự án Flutter, ta phải khai báo thư mục `assets/` ở tập tin nào để ứng dụng có thể truy cập được?
+A. lib/main.dart
+B. pubspec.yaml
+C. analysis_options.yaml
+D. README.md
+Cau 7: Trong tập tin `pubspec.yaml` (Slide 37), khai báo `assets:` được đặt bên dưới mục gốc nào?
+A. dependencies:
+B. dev_dependencies:
+C. flutter:
+D. environment:
+Cau 8: Trong `pubspec.yaml`, thiết lập `uses-material-design: true` nằm cùng cấp với khai báo nào?
+A. assets:
+B. sdk: flutter
+C. version:
+D. cupertino_icons:
+Cau 9: Trong `pubspec.yaml`, mục `dev_dependencies:` dùng để khai báo các gói thư viện phục vụ mục đích gì (như `flutter_test`, `flutter_lints`)?
+A. Các gói chỉ dùng trong quá trình phát triển và kiểm thử
+B. Các hình ảnh và phông chữ của ứng dụng
+C. Các quyền truy cập phần cứng của Android
+D. Các phiên bản hệ điều hành hỗ trợ
+Cau 10: Widget `ListView` trong Flutter dùng để hiển thị thành phần giao diện nào?
+A. Một ô nhập liệu nhiều dòng
+B. Một danh sách có thể cuộn (scrollable) chứa các widget
+C. Một bảng tính có hàng và cột cố định không cuộn được
+D. Một hộp thoại thông báo nổi lên giữa màn hình
+Cau 11: Điểm khác biệt và ưu điểm nổi bật của `ListView.builder` là gì?
+A. Xây dựng toàn bộ hàng triệu phần tử cùng lúc ngay khi mở ứng dụng
+B. Xây dựng các phần tử danh sách theo yêu cầu (on demand) khi người dùng cuộn tới
+C. Chỉ hiển thị được các phần tử kiểu `Text`
+D. Không hỗ trợ cuộn theo chiều dọc
+Cau 12: Hai tham số quan trọng của `ListView.builder` được nhấn mạnh ở Slide 39 là gì? (Chọn 2 đáp án)
+A. itemCount
+B. itemBuilder
+C. children
+D. childCount
+Cau 13: Hàm callback truyền vào `itemBuilder` của `ListView.builder` nhận hai tham số nào?
+A. (int index, String label)
+B. (BuildContext context, int index)
+C. (Widget child, int count)
+D. (State state, int position)
+Cau 14: Trong ví dụ Recipe Calculator, tham số `itemCount` của `ListView.builder` được gán giá trị nào để hiển thị đủ các món ăn mẫu?
+A. Recipe.samples.size
+B. Recipe.samples.count
+C. Recipe.samples.length
+D. Recipe.length
+Cau 15: Vai trò của widget `Card` trong Flutter (Slide 41) là gì?
+A. Gom nhóm các thông tin liên quan với nhau thành một thẻ trực quan
+B. Vẽ thanh điều hướng ở dưới cùng màn hình
+C. Chuyển đổi dữ liệu JSON sang đối tượng Dart
+D. Tạo thanh trượt thay đổi giá trị số
+Cau 16: Hai thuộc tính `elevation` và `shape` của widget `Card` lần lượt quy định điều gì?
+A. Màu nền và cỡ chữ
+B. Độ cao (ảnh hưởng đến bóng đổ - shadow) và hình dạng của Card
+C. Chiều rộng và chiều cao cố định
+D. Tốc độ cuộn và hướng cuộn
+Cau 17: Trong phương thức `_buildRecipeCard` (Slide 40), biểu thức nào được truyền cho thuộc tính `shape` của `Card` để bo tròn bốn góc với bán kính `10.0`?
+A. CircleBorder(radius: 10.0)
+B. RoundedRectangleBorder(borderRadius: BorderRadius.circular(10.0))
+C. BorderRadius.all(10.0)
+D. BoxDecoration(radius: 10.0)
+Cau 18: Widget `Padding` trong Flutter có chức năng gì?
+A. Tạo khoảng đệm (khoảng cách lề bên trong) cho widget con của nó
+B. Tạo viền nét đứt xung quanh widget
+C. Phóng to kích thước hình ảnh gấp đôi
+D. Căn chỉnh chữ in đậm
+Cau 19: Những phát biểu nào sau đây là ĐÚNG về các hàm xây dựng của lớp `EdgeInsets` (Slide 41)? (Chọn 2 đáp án)
+A. `EdgeInsets.all` đặt cùng một giá trị offset cho cả bốn cạnh
+B. `EdgeInsets.symmetric` đặt giá trị offset đối xứng (trái/phải, trên/dưới)
+C. `EdgeInsets.all` chỉ đặt giá trị cho cạnh trên và cạnh dưới
+D. `EdgeInsets.symmetric` bắt buộc phải truyền cả 4 giá trị khác nhau
+Cau 20: Hàm xây dựng nào của `EdgeInsets` dùng để đặt giá trị khoảng đệm cho một hoặc một số cạnh cụ thể (ví dụ chỉ cạnh trái và cạnh trên)?
+A. EdgeInsets.all
+B. EdgeInsets.symmetric
+C. EdgeInsets.only
+D. EdgeInsets.zero
+Cau 21: Theo Slide 41, widget `SizedBox` dùng để làm gì?
+A. Tự động co giãn lấp đầy toàn bộ màn hình
+B. Tạo một khoảng không gian có kích thước cố định
+C. Hiển thị một hộp kiểm (checkbox)
+D. Gom nhóm các thông tin có bóng đổ
+Cau 22: Trong `_buildRecipeCard` (Slide 40), việc đặt `const SizedBox(height: 14.0)` giữa `Image.asset(...)` và `Text(...)` bên trong `Column` nhằm mục đích gì?
+A. Giới hạn chiều cao của ảnh xuống còn 14.0
+B. Tạo một khoảng trống dọc cao 14.0 giữa hình ảnh và tên công thức
+C. Đặt cỡ chữ của `Text` bằng 14.0
+D. Làm mờ đường viền giữa hai widget
+Cau 23: Hai cách hiển thị hình ảnh từ thư mục `assets` đã được sử dụng trong dự án Recipe Calculator (Slide 40 và Slide 48) là gì? (Chọn 2 đáp án)
+A. `Image.asset(recipe.imageUrl)`
+B. `Image(image: AssetImage(widget.recipe.imageUrl))`
+C. `Image.network(recipe.imageUrl)`
+D. `Image.memory(recipe.imageUrl)`
+Cau 24: Trong widget `Text` hiển thị tên món ăn trên `Card` (Slide 40), những thuộc tính nào của `TextStyle` được sử dụng? (Chọn 2 đáp án)
+A. fontSize và fontWeight
+B. fontFamily
+C. elevation
+D. borderRadius
+Cau 25: Thứ tự cây widget của một `RecipeCard` từ ngoài vào trong (Slide 40) là gì?
+A. Padding -> Card -> Column -> [Image, Text]
+B. Card -> Padding -> Column -> [Image, SizedBox, Text]
+C. Column -> Card -> Padding -> [Image, Text]
+D. Card -> Row -> Padding -> [Image, Text]
+Cau 26: Quan sát cây widget tổng thể của ứng dụng Recipe Calculator (Slide 43), hai widget `ListView` và `AppBar` là con trực tiếp của widget nào?
+A. MaterialApp
+B. MyHomePage
+C. Scaffold
+D. RecipeApp
+Cau 27: Để bọc nhanh lời gọi `_buildRecipeCard(...)` bên trong một widget mới như `GestureDetector` trên VS Code, ta dùng thao tác nào?
+A. Nhấp chuột phải -> Refactor... -> Wrap with widget...
+B. Nhấp chuột phải -> Format Document
+C. Nhấp chuột phải -> Extract Local Variable
+D. Nhấp chuột phải -> Inline Method
+Cau 28: Vai trò của widget `GestureDetector` trong Flutter (Slide 46) là gì?
+A. Quản lý danh sách các trang đã mở
+B. Nhận dạng các cử chỉ của người dùng (như chạm, vuốt...) và gọi hàm callback tương ứng
+C. Tự động xoay màn hình theo cảm biến điện thoại
+D. Thay đổi bảng màu của ứng dụng
+Cau 29: Trong widget `GestureDetector`, hai thuộc tính `onTap` và `child` lần lượt có ý nghĩa gì?
+A. `onTap` là vùng giao diện hiển thị; `child` là hàm xử lý khi chạm
+B. `onTap` định nghĩa callback sẽ được gọi khi widget được gõ nhẹ; `child` là vùng UI mà việc nhận dạng cử chỉ hoạt động
+C. `onTap` là số lần chạm tối đa; `child` là danh sách các nút bấm
+D. `onTap` là tên màn hình mới; `child` là thanh tiêu đề
+Cau 30: Widget `Navigator` trong Flutter quản lý các trang (màn hình) theo cấu trúc dữ liệu nào?
+A. Hàng đợi (Queue)
+B. Ngăn xếp (Stack)
+C. Cây nhị phân (Binary Tree)
+D. Bảng băm (Hash Table)
+Cau 31: Để đẩy một trang mới vào ngăn xếp màn hình (chuyển sang trang chi tiết), ta gọi phương thức nào của `Navigator`?
+A. Navigator.open(...)
+B. Navigator.push(...)
+C. Navigator.add(...)
+D. Navigator.goto(...)
+Cau 32: Trong ví dụ chuyển trang ở Slide 45–46, lớp nào được truyền vào `Navigator.push` để đẩy một trang theo phong cách Material vào ngăn xếp?
+A. MaterialApp
+B. MaterialPageRoute
+C. MaterialScaffold
+D. MaterialNavigator
+Cau 33: Tham số `builder` bên trong `MaterialPageRoute` có nhiệm vụ gì?
+A. Xây dựng thanh `AppBar` cho trang hiện tại
+B. Tạo và trả về widget của trang đích đến (ví dụ `RecipeDetailScreen`)
+C. Xóa trang cũ khỏi bộ nhớ
+D. Thiết lập hiệu ứng âm thanh khi chuyển trang
+Cau 34: Khi chuyển từ trang danh sách sang `RecipeDetailScreen` bằng `Navigator.push`, nút mũi tên quay lại (←) xuất hiện tự động trên `AppBar` (Slide 49) có tác dụng gì?
+A. Thoát hoàn toàn ứng dụng
+B. Đưa người dùng quay trở lại trang trước đó trong ngăn xếp `Navigator`
+C. Tải lại danh sách món ăn từ đầu
+D. Mở trang cài đặt hệ thống
+Cau 35: Trong khai báo `const RecipeDetailScreen({super.key, required this.recipe});` (Slide 47), từ khóa `required` có tác dụng gì?
+A. Cho phép truyền hoặc không truyền `recipe` đều được
+B. Bắt buộc nơi gọi phải truyền tham số có tên `recipe` khi khởi tạo `RecipeDetailScreen`
+C. Biến `recipe` thành biến toàn cục
+D. Chỉ cho phép `recipe` nhận giá trị `null`
+Cau 36: Trong `RecipeDetailScreen` (Slide 48), việc bọc ảnh trong `SizedBox(height: 300, width: double.infinity, child: Image(...))` có ý nghĩa gì?
+A. Ảnh cao 300 và chiều rộng mở rộng tối đa theo chiều rộng vùng cha
+B. Ảnh rộng 300 và chiều cao vô hạn
+C. Ảnh bị ẩn đi cho đến khi chạm vào
+D. Ảnh có kích thước vuông 300x300
+Cau 37: Thuộc tính `fit: BoxFit.cover` trong widget `Image` (Slide 48) giúp điều chỉnh hình ảnh như thế nào trong khung `SizedBox`?
+A. Kéo giãn méo ảnh cho vừa khung
+B. Phủ kín toàn bộ khung chứa trong khi vẫn giữ nguyên tỷ lệ khung hình (có thể cắt bớt phần tràn ra ngoài)
+C. Thu nhỏ ảnh về kích thước gốc 1:1 ở góc trên bên trái
+D. Lặp lại ảnh nhiều lần giống hình nền gạch
+Cau 38: Lớp `Ingredient` được thêm vào tập tin `recipe.dart` (Slide 50) bao gồm ba thuộc tính nào?
+A. `int id`, `String label`, `double price`
+B. `double quantity`, `String measure`, `String name`
+C. `int amount`, `String unit`, `String imageUrl`
+D. `double weight`, `String type`, `int calories`
+Cau 39: Khi cập nhật lớp `Recipe` ở Slide 51 để hỗ trợ tính toán nguyên liệu, hai thuộc tính mới nào được thêm vào? (Chọn 2 đáp án)
+A. `int servings`
+B. `List<Ingredient> ingredients`
+C. `double totalPrice`
+D. `String cookingTime`
+Cau 40: Trong `RecipeDetailScreen` (Slide 53), vì sao `ListView.builder` (hiển thị danh sách nguyên liệu) được bọc bên trong widget `Expanded` khi đặt làm con của `Column`?
+A. Để `ListView.builder` lấp đầy khoảng trống còn lại trong `Column`
+B. Để `ListView.builder` chuyển sang cuộn theo chiều ngang
+C. Để ẩn thanh cuộn của `ListView`
+D. Để tự động sắp xếp nguyên liệu theo thứ tự A-Z
+Cau 41: Theo Slide 54, widget `Expanded` dùng để bắt buộc widget con lấp đầy khoảng trống bên trong những widget bố cục nào?
+A. `Card`, `Padding` hoặc `SizedBox`
+B. `Column`, `Row` hoặc `Flex`
+C. `Scaffold`, `AppBar` hoặc `Center`
+D. `ListView`, `Slider` hoặc `Text`
+Cau 42: Theo Slide 54, widget `Expanded` tương đương với cách cấu hình nào của widget `Flexible`?
+A. `Flexible(fit: FlexFit.loose)`
+B. `Flexible(fit: FlexFit.tight)`
+C. `Flexible(fit: BoxFit.cover)`
+D. `Flexible(flex: 0)`
+Cau 43: Widget nào được thêm vào cuối `Column` trong `RecipeDetailScreen` (Slide 55) để người dùng kéo chọn hệ số khẩu phần ăn?
+A. ProgressBar
+B. Slider
+C. Stepper
+D. DropdownButton
+Cau 44: Trong cấu hình `Slider` ở Slide 55 (`min: 1, max: 10, divisions: 10`), các tham số này có ý nghĩa gì?
+A. Giá trị nhỏ nhất là 1, lớn nhất là 10, và thanh trượt được chia thành 10 phân đoạn rời rạc
+B. Thanh trượt tự động chạy từ 1 đến 10 trong 10 giây
+C. Chiều dài thanh trượt là 10 pixel
+D. Chỉ cho phép chọn số 1 hoặc số 10
+Cau 45: Trong `Slider`, thuộc tính `value` yêu cầu kiểu dữ liệu gì nên trong Slide 55 phải viết `value: _sliderVal.toDouble()`?
+A. int
+B. double
+C. String
+D. num?
+Cau 46: Bên trong callback `onChanged: (newValue)` của `Slider` (Slide 55), ta thực hiện thao tác nào để cập nhật lại giao diện khi người dùng kéo thanh trượt?
+A. Gán trực tiếp `_sliderVal = newValue;` mà không cần `setState`
+B. Gọi `setState(() { _sliderVal = newValue.round(); });`
+C. Gọi `Navigator.push` để mở lại trang hiện tại
+D. Gọi `createState()` để tạo lại widget
+Cau 47: Thuộc tính `label: '${_sliderVal * widget.recipe.servings} servings'` của `Slider` dùng để làm gì?
+A. Hiển thị nhãn thông báo số khẩu phần ăn tương ứng phía trên nút kéo khi người dùng tương tác với thanh trượt
+B. Đặt tiêu đề cho `AppBar`
+C. Đổi tên của món ăn trong `Recipe`
+D. Ghi chú chỉ dành cho lập trình viên, không hiện lên màn hình
+Cau 48: Hai thuộc tính nào của `Slider` (Slide 55) quy định màu sắc của phần thanh trượt đã chọn và phần chưa chọn? (Chọn 2 đáp án)
+A. activeColor
+B. inactiveColor
+C. backgroundColor
+D. foregroundColor
+Cau 49: Xét món `Spaghetti and Meatballs` có `servings = 4` và nguyên liệu gồm `1.0 box Spaghetti`, `4.0 Frozen Meatballs`, `0.5 jar sauce`. Khi kéo `Slider` đến giá trị `_sliderVal = 4` (Slide 56), nhãn trên thanh trượt và số lượng `Spaghetti` hiển thị là bao nhiêu?
+A. `4 servings` và `1.0 box Spaghetti`
+B. `16 servings` và `4.0 box Spaghetti`
+C. `8 servings` và `2.0 box Spaghetti`
+D. `12 servings` và `3.0 box Spaghetti`
+Cau 50: Để danh sách nguyên liệu tự động nhân theo hệ số khẩu phần `_sliderVal` khi kéo thanh trượt (Slide 56), đoạn chuỗi hiển thị trong `Text` được viết như thế nào?
+A. `'${ingredient.quantity + _sliderVal} ${ingredient.measure} ${ingredient.name}'`
+B. `'${ingredient.quantity * _sliderVal} ${ingredient.measure} ${ingredient.name}'`
+C. `'${ingredient.quantity / _sliderVal} ${ingredient.measure} ${ingredient.name}'`
+D. `'${widget.recipe.servings * _sliderVal} ${ingredient.measure} ${ingredient.name}'`
+
+DAP AN
+1. B
+2. C
+3. B
+4. B
+5. A
+6. B
+7. C
+8. A
+9. A
+10. B
+11. B
+12. A,B
+13. B
+14. C
+15. A
+16. B
+17. B
+18. A
+19. A,B
+20. C
+21. B
+22. B
+23. A,B
+24. A,B
+25. B
+26. C
+27. A
+28. B
+29. B
+30. B
+31. B
+32. B
+33. B
+34. B
+35. B
+36. A
+37. B
+38. B
+39. A,B
+40. A
+41. B
+42. B
+43. B
+44. A
+45. B
+46. B
+47. A
+48. A,B
+49. B
+50. B

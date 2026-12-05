@@ -1,0 +1,302 @@
+Cau 1: Theo nội dung Slide 4, các widget trong Flutter có thể được sử dụng cho những nhóm mục đích chính nào?
+A. Chỉ dùng để vẽ nút bấm và văn bản
+B. Cấu trúc trang/điều hướng, hiển thị thông tin, tạo bố cục/định vị trí, nhận dạng cử chỉ/hỗ trợ tương tác
+C. Chỉ dùng để kết nối cơ sở dữ liệu và gọi API
+D. Chỉ dùng để biên dịch mã Dart sang mã máy
+Cau 2: Trong `MaterialApp`, thuộc tính nào được đặt thành `false` để ẩn dải băng chữ "DEBUG" ở góc trên bên phải màn hình ứng dụng?
+A. showDebugBanner: false
+B. debugMode: false
+C. debugShowCheckedModeBanner: false
+D. hideDebugRibbon: true
+Cau 3: Hệ thống thiết kế giao diện (UI) mặc định của Android và iOS trong Flutter lần lượt là gì?
+A. Material và Cupertino
+B. Cupertino và Material
+C. Bootstrap và Fluent
+D. FlatUI và Aqua
+Cau 4: Để sử dụng các widget theo phong cách thiết kế của iOS trong Flutter, ta cần nhập thư viện nào?
+A. import 'package:flutter/ios.dart';
+B. import 'package:flutter/cupertino.dart';
+C. import 'package:flutter/apple.dart';
+D. import 'package:flutter/material.dart';
+Cau 5: Trong ứng dụng Material, để định nghĩa theme cho toàn bộ ứng dụng, ta cung cấp một đối tượng thuộc lớp nào cho `MaterialApp`?
+A. AppStyle
+B. ColorPalette
+C. ThemeData
+D. MaterialStyle
+Cau 6: Để truy xuất đối tượng `ThemeData` gần nhất trong cây widget bên trong phương thức `build`, ta dùng câu lệnh nào?
+A. Theme.get(context)
+B. Theme.of(context)
+C. Context.theme()
+D. MaterialApp.themeOf(context)
+Cau 7: Trong `ThemeData` theo đặc tả Material 3, thuộc tính `colorScheme` quản lý bao nhiêu màu và gồm ba nhóm màu chính nào?
+A. 10 màu; gồm đỏ, xanh lá, xanh dương
+B. 30 màu; gồm cấp 1 (primary), cấp 2 (secondary) và cấp 3 (tertiary)
+C. 15 màu; gồm sáng, tối và trung tính
+D. 50 màu; gồm nền, chữ và viền
+Cau 8: Phương thức nào của `ColorScheme` được dùng để tự động tạo và tùy chỉnh bảng màu dựa trên một màu gốc duy nhất?
+A. ColorScheme.fromBase(baseColor)
+B. ColorScheme.fromSeed(seedColor)
+C. ColorScheme.generate(mainColor)
+D. ColorScheme.byColor(color)
+Cau 9: Trong bảng màu (color swatch) của Material (Slide 8), mỗi màu có bao nhiêu sắc thái (shade) đậm nhạt và dải chỉ số là bao nhiêu?
+A. 5 sắc thái, từ 100 đến 500
+B. 10 sắc thái, từ 50 đến 900
+C. 12 sắc thái, từ 0 đến 1000
+D. 8 sắc thái, từ 10 đến 80
+Cau 10: Trong bảng màu Material, giá trị màu mặc định `Colors.blue` tương đương với sắc thái nào?
+A. Colors.blue[100]
+B. Colors.blue[200]
+C. Colors.blue[500]
+D. Colors.blue[900]
+Cau 11: Trong `ThemeData`, thuộc tính `textTheme` theo đặc tả Material 3 gồm bao nhiêu loại văn bản và chia làm mấy nhóm?
+A. 10 loại văn bản, chia làm 2 nhóm
+B. 15 loại văn bản, chia làm 5 nhóm (Display, Headline, Title, Label, Body)
+C. 9 loại văn bản, chia làm 3 nhóm (Header, Content, Footer)
+D. 20 loại văn bản, chia làm 4 nhóm
+Cau 12: Năm nhóm văn bản chính trong `TextTheme` của Material 3 (mỗi nhóm đều có 3 mức Large, Medium, Small) là gì?
+A. Display, Headline, Title, Label, Body
+B. Header, Subheader, Paragraph, Caption, Button
+C. ExtraLarge, Large, Medium, Small, Tiny
+D. Title, Subtitle, Content, Note, Footer
+Cau 13: Khi muốn tùy biến theme cho riêng một phần giao diện nhỏ mà vẫn kế thừa lại các thiết lập từ theme cha, ta dùng widget `Theme` kết hợp với phương thức nào?
+A. Theme.of(context).merge(...)
+B. Theme.of(context).copyWith(...)
+C. Theme.of(context).override(...)
+D. Theme.of(context).extend(...)
+Cau 14: Trong `MaterialApp`, những thuộc tính nào sau đây dùng để cấu hình chế độ sáng/tối (Light/Dark Mode) của ứng dụng (Slide 11)? (Chọn 2 đáp án)
+A. `themeMode` (ví dụ `ThemeMode.light` hoặc `ThemeMode.dark`)
+B. `theme` và `darkTheme`
+C. `isDarkMode`
+D. `nightPalette`
+Cau 15: Trong ứng dụng Yummy (Slide 15), cách nào trong `ThemeButton` giúp kiểm tra xem ứng dụng hiện đang dùng chế độ sáng hay tối?
+A. Theme.of(context).isLight
+B. Theme.of(context).brightness == Brightness.light
+C. Theme.of(context).themeMode == ThemeMode.light
+D. Brightness.of(context) == true
+Cau 16: Trong `ColorButton` (Slide 16), widget nào được sử dụng để hiển thị danh sách thả xuống (menu bật lên) cho phép người dùng chọn màu sắc?
+A. DropdownMenuButton
+B. PopupMenuButton
+C. ContextMenu
+D. SelectColorButton
+Cau 17: Trong `ColorButton` (Slide 16), để vô hiệu hóa (không cho chọn lại) màu đang được chọn trong danh sách `PopupMenuItem`, thuộc tính nào được thiết lập là `currentColor != colorSelected`?
+A. active
+B. clickable
+C. enabled
+D. selectable
+Cau 18: Trong `AppBar`, các nút thao tác nằm ở phía bên phải thanh tiêu đề (như `ThemeButton` và `ColorButton`) được đặt trong thuộc tính nào?
+A. leading
+B. actions
+C. trailing
+D. buttons
+Cau 19: Theo Slide 19, widget `Scaffold` của hệ thống thiết kế Material bao gồm những thành phần bố cục cơ bản nào sau đây? (Chọn 2 đáp án)
+A. AppBar, NavigationBar, FloatingActionButton
+B. Bottom Sheet, Drawer, SnackBar
+C. PopupMenu, RotatedBox, ClipOval
+D. AspectRatio, TextSpan, CircleAvatar
+Cau 20: Theo sơ đồ cấu trúc `AppBar` (Slide 20), bốn vùng thành phần chính của một `AppBar` là gì?
+A. header, body, footer, sidebar
+B. leading, title, actions, bottom (và flexibleSpace)
+C. left, center, right, top
+D. icon, label, button, tab
+Cau 21: Phần `bottom` của `AppBar` thường được sử dụng để chứa widget nào?
+A. Drawer
+B. TabBar
+C. FloatingActionButton
+D. SnackBar
+Cau 22: Theo khuyến nghị ở Slide 21, để giữ cho cây widget trong phương thức `build` ngắn gọn và dễ đọc, ta nên làm gì?
+A. Viết toàn bộ ứng dụng trong một hàm `build` duy nhất
+B. Đặt các widget tùy biến vào các phương thức `_buildXXX()` hoặc tạo lớp widget riêng
+C. Không sử dụng `Scaffold`
+D. Bỏ qua các widget bố cục như `Padding` và `Column`
+Cau 23: Trong `Scaffold`, thuộc tính nào dùng để đặt thanh điều hướng ở cạnh dưới màn hình (như `NavigationBar`)?
+A. bottomBar
+B. footerNavigation
+C. bottomNavigationBar
+D. tabBarBottom
+Cau 24: Trong widget `NavigationBar` (Slide 23), các tham số `selectedIndex`, `onDestinationSelected` và `destinations` lần lượt có chức năng gì?
+A. Chỉ số tab đang chọn, hàm callback khi người dùng chọn tab khác, danh sách các `NavigationDestination`
+B. Tổng số tab, hàm xóa tab, màu sắc của tab
+C. Tiêu đề tab, cỡ chữ tab, biểu tượng tab
+D. Vị trí cuộn, tốc độ chuyển trang, danh sách màn hình
+Cau 25: Để chuyển đổi hiển thị giữa danh sách các trang `pages` theo chỉ số `tab` mà vẫn giữ trạng thái của các trang không hiển thị (Slide 25), ta sử dụng widget nào cho `body` của `Scaffold`?
+A. Stack
+B. IndexedStack
+C. PageSwitcher
+D. TabContainer
+Cau 26: Những widget nào sau đây thuộc nhóm "Các widget tạo cấu trúc và điều hướng" (Slide 26)? (Chọn 2 đáp án)
+A. MaterialApp, Scaffold
+B. AppBar, NavigationBar, TabBar, Drawer
+C. CircleAvatar, RichText
+D. Checkbox, Radio, Slider
+Cau 27: Những widget nào sau đây thuộc nhóm "Các widget hiển thị thông tin" (Slide 26)? (Chọn 2 đáp án)
+A. Text, TextSpan, RichText
+B. Image, Icon, CircleAvatar, Chip
+C. ConstrainedBox, UnconstrainedBox
+D. GestureDetector, InkWell, Dismissable
+Cau 28: Những widget nào sau đây thuộc nhóm "Các widget tạo bố cục/định vị trí" (Slide 27)? (Chọn 2 đáp án)
+A. Center, Align, SizedBox, FractionallySizedBox
+B. Column, Row, Flex, Flexible, Expanded, Spacer, Stack, Positioned
+C. TextField, TextFormField, InputChip
+D. ElevatedButton, TextButton, IconButton
+Cau 29: Những widget nào sau đây thuộc nhóm "Các widget nhận dạng cử chỉ hỗ trợ tương tác" (Slide 28)? (Chọn 2 đáp án)
+A. GestureDetector, InkWell, Dismissable
+B. TextField, Checkbox, Radio, Slider, FilterChip
+C. Card, Padding, Container
+D. ClipRRect, ClipOval, RotatedBox
+Cau 30: Khi thư mục `assets/` có chứa các thư mục con như `categories/`, `restaurants/`, `profile_pics/`, `food/` (Slide 31), ta khai báo trong `pubspec.yaml` như thế nào?
+A. Chỉ cần khai báo duy nhất `- assets/` là tự động nhận toàn bộ thư mục con
+B. Phải khai báo rõ từng đường dẫn thư mục con (`assets/categories/`, `assets/restaurants/`, `assets/profile_pics/`, `assets/food/`)
+C. Không cần khai báo trong `pubspec.yaml` nếu ảnh là file `.png`
+D. Khai báo trong mục `dependencies:`
+Cau 31: Trong `CategoryCard` (Slide 32), thuộc tính `mainAxisSize: MainAxisSize.min` trên `Column` có tác dụng gì?
+A. Làm cho `Column` chiếm chiều cao tối đa của màn hình
+B. Làm cho `Column` thu gọn chiều cao vừa khít với nội dung các widget con bên trong
+C. Căn giữa các widget con theo chiều ngang
+D. Xếp các widget con theo hàng ngang
+Cau 32: Widget `ConstrainedBox(constraints: const BoxConstraints(maxWidth: 300), child: ...)` ở Slide 32 có tác dụng gì?
+A. Ép widget con luôn có chiều rộng đúng bằng 300
+B. Giới hạn chiều rộng tối đa của widget con không vượt quá 300
+C. Xoay widget con một góc 300 độ
+D. Tạo khoảng đệm 300 pixel xung quanh widget con
+Cau 33: Hai widget cắt khung nhìn (clipping) được giới thiệu ở Slide 34 là `ClipRRect` và `ClipOval` dùng để làm gì?
+A. `ClipRRect` cắt widget con theo hình chữ nhật bo góc; `ClipOval` cắt widget con theo hình tròn/bầu dục
+B. `ClipRRect` xoay widget con; `ClipOval` phóng to widget con
+C. `ClipRRect` chỉ dùng cho chữ; `ClipOval` chỉ dùng cho nút bấm
+D. Cả hai đều dùng để ẩn hoàn toàn widget con
+Cau 34: Trong `CategoryCard` (Slide 32), `BorderRadius.vertical(top: Radius.circular(8.0))` bên trong `ClipRRect` sẽ bo tròn những góc nào của hình ảnh?
+A. Cả 4 góc
+B. Chỉ hai góc phía trên (trên-trái và trên-phải)
+C. Chỉ hai góc phía dưới
+D. Chỉ góc trên-trái
+Cau 35: Widget `ListTile` trong `CategoryCard` và `RestaurantLandscapeCard` hỗ trợ nhanh các thuộc tính nào sau đây? (Chọn 2 đáp án)
+A. `title` và `subtitle`
+B. `onTap` (xử lý sự kiện khi người dùng chạm vào)
+C. `quarterTurns`
+D. `aspectRatio`
+Cau 36: Phát biểu nào sau đây là ĐÚNG về widget `Stack` (Slide 36)? (Chọn 2 đáp án)
+A. Mỗi con trong `Stack` có thể là không được định vị trí (non-positioned) hoặc được định vị trí (bao trong `Positioned`)
+B. Kích thước của `Stack` dựa vào kích thước của các widget con non-positioned
+C. Giá trị mặc định của `alignment` là `Alignment.center`
+D. Giá trị mặc định của `fit` là `StackFit.expand`
+Cau 37: Trong widget `Stack`, giá trị mặc định của hai thuộc tính `alignment` và `fit` lần lượt là gì (Slide 36)?
+A. `AlignmentDirectional.topStart` và `StackFit.loose`
+B. `Alignment.center` và `StackFit.expand`
+C. `Alignment.bottomRight` và `StackFit.passthrough`
+D. `Alignment.topLeft` và `StackFit.tight`
+Cau 38: Đối với widget `Positioned` đặt bên trong `Stack` (Slide 37), quy tắc sử dụng các thuộc tính định vị theo trục đứng (`top`, `bottom`, `height`) và trục ngang (`left`, `right`, `width`) là gì?
+A. Bắt buộc phải truyền đồng thời cả 3 thuộc tính trên mỗi trục
+B. Chỉ tối đa hai thuộc tính được sử dụng đồng thời trên mỗi trục
+C. Chỉ được dùng `top` và `left`, không được dùng `bottom` và `right`
+D. Không thể dùng `Positioned` cho widget `Text`
+Cau 39: Widget `RotatedBox` (Slide 38) xoay widget con theo góc như thế nào thông qua tham số `quarterTurns`?
+A. Xoay theo độ tùy ý (từ 0 đến 360)
+B. Xoay theo một số nguyên lần góc phần tư vòng tròn (90 độ)
+C. Xoay theo radian (giá trị `double`)
+D. Chỉ có thể lật ngược 180 độ
+Cau 40: Trong `RotatedBox`, nếu truyền `quarterTurns: 1` (số nguyên dương) hoặc `quarterTurns: -1` (số nguyên âm) thì chiều xoay tương ứng là gì?
+A. Số nguyên dương xoay cùng chiều kim đồng hồ; số nguyên âm xoay ngược chiều kim đồng hồ
+B. Số nguyên dương xoay ngược chiều kim đồng hồ; số nguyên âm xoay cùng chiều kim đồng hồ
+C. Cả hai đều xoay cùng chiều kim đồng hồ
+D. Số nguyên âm gây lỗi biên dịch
+Cau 41: Trong `PostCard` (Slide 41), widget nào được dùng để hiển thị ảnh đại diện người dùng hình tròn với bán kính `radius: 25`?
+A. RoundImage
+B. CircleAvatar
+C. OvalPicture
+D. AvatarBox
+Cau 42: Trong `PostCard` (Slide 41), thuộc tính `maxLines: 2` và `overflow: TextOverflow.ellipsis` của widget `Text` có tác dụng gì?
+A. Tự động thu nhỏ cỡ chữ để vừa 2 dòng
+B. Giới hạn tối đa 2 dòng văn bản và hiển thị dấu ba chấm (`...`) nếu nội dung bị tràn
+C. Cho phép cuộn ngang dòng chữ khi quá dài
+D. Tự động cắt bỏ các ký tự đầu tiên của chuỗi
+Cau 43: Xét trục chính (Main Axis) và trục cắt (Cross Axis) của `Column` và `Row` (Slide 43), phát biểu nào sau đây là ĐÚNG?
+A. Với `Column`: Main Axis là trục dọc, Cross Axis là trục ngang; với `Row`: Main Axis là trục ngang, Cross Axis là trục dọc
+B. Với `Column`: Main Axis là trục ngang, Cross Axis là trục dọc; với `Row`: Main Axis là trục dọc, Cross Axis là trục ngang
+C. Cả `Column` và `Row` đều có Main Axis là trục dọc
+D. Cả `Column` và `Row` đều có Cross Axis là trục ngang
+Cau 44: Trong `MainAxisAlignment` của `Column` và `Row` (Slide 44, 46), sự khác biệt giữa `.spaceBetween`, `.spaceAround` và `.spaceEvenly` là gì?
+A. `.spaceBetween` đặt khoảng trống đều giữa các con và không có khoảng trống ở hai đầu; `.spaceEvenly` chia tất cả khoảng trống (kể cả hai đầu) bằng nhau; `.spaceAround` có khoảng trống ở hai đầu bằng một nửa khoảng trống giữa các con
+B. Cả ba giá trị đều cho kết quả hiển thị giống hệt nhau
+C. `.spaceBetween` dồn tất cả widget con vào chính giữa
+D. `.spaceEvenly` chỉ áp dụng cho `Row`, không áp dụng cho `Column`
+Cau 45: Trong `CrossAxisAlignment` của `Column` và `Row` (Slide 45, 47), giá trị `.stretch` có tác dụng gì?
+A. Đẩy các widget con sát về phía cuối trục cắt
+B. Căn giữa các widget con theo trục cắt
+C. Kéo giãn các widget con lấp đầy toàn bộ kích thước theo trục cắt
+D. Thu nhỏ các widget con về kích thước bằng 0
+Cau 46: Trong `PostCard` (Slide 41), tại sao `Column` chứa nội dung bài viết được bọc trong `Expanded` bên trong `Row`?
+A. Để `Column` chiếm phần chiều rộng còn lại của `Row` bên cạnh `CircleAvatar`, giúp văn bản dài tự động xuống dòng thay vì bị tràn màn hình
+B. Để `Column` có thể cuộn được
+C. Để `Column` nằm chồng lên trên `CircleAvatar`
+D. Để `CircleAvatar` giãn rộng hết màn hình
+Cau 47: Widget nào trong `RestaurantLandscapeCard` (Slide 50) đảm bảo hình ảnh nhà hàng luôn giữ tỷ lệ chiều rộng trên chiều cao là `2 / 1`?
+A. SizedBox
+B. AspectRatio
+C. ConstrainedBox
+D. FractionallySizedBox
+Cau 48: Trong `lib/constants.dart` (Slide 11), `enum ColorSelection` trong Dart hiện đại (enhanced enum) có thể chứa thêm thành phần nào ngoài danh sách giá trị liệt kê?
+A. Các thuộc tính `final` (như `label`, `color`) và hàm xây dựng `const`
+B. Không thể chứa bất kỳ thuộc tính hay hàm xây dựng nào
+C. Chỉ có thể chứa biến `static` có thể thay đổi
+D. Có thể kế thừa từ lớp `StatelessWidget`
+Cau 49: Trong lớp `Restaurant` (Slide 49), phương thức `getRatingAndDistance()` sử dụng `rating.toStringAsFixed(1)` để làm gì?
+A. Làm tròn `rating` thành số nguyên
+B. Chuyển số thực `rating` sang chuỗi với đúng 1 chữ số sau dấu thập phân
+C. Cộng thêm 1 vào giá trị `rating`
+D. Kiểm tra `rating` có lớn hơn 1 không
+Cau 50: Trong `RestaurantLandscapeCard` (Slide 50), sự kiện `onTap` được gán trực tiếp trên widget nào để in ra `'Tap on ${restaurant.name}'`?
+A. Card
+B. ListTile
+C. AspectRatio
+D. ClipRRect
+
+DAP AN
+1. B
+2. C
+3. A
+4. B
+5. C
+6. B
+7. B
+8. B
+9. B
+10. C
+11. B
+12. A
+13. B
+14. A,B
+15. B
+16. B
+17. C
+18. B
+19. A,B
+20. B
+21. B
+22. B
+23. C
+24. A
+25. B
+26. A,B
+27. A,B
+28. A,B
+29. A,B
+30. B
+31. B
+32. B
+33. A
+34. B
+35. A,B
+36. A,B
+37. A
+38. B
+39. B
+40. A
+41. B
+42. B
+43. A
+44. A
+45. C
+46. A
+47. B
+48. A
+49. B
+50. B

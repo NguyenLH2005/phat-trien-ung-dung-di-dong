@@ -1,0 +1,302 @@
+Cau 1: Ba cấu trúc collection chính trong Dart được giới thiệu trong tài liệu là gì?
+A. Array, Stack, Queue
+B. List/Array, Set, Map
+C. Vector, Tuple, Dictionary
+D. LinkedList, Tree, Graph
+Cau 2: Những cách khai báo nào sau đây tạo ra một `List` rỗng chứa các phần tử kiểu `String` trong Dart? (Chọn 2 đáp án)
+A. List<String> snacks = [];
+B. var snacks = <String>[];
+C. var snacks = <String>{};
+D. List<String> snacks = ();
+Cau 3: Trong một `List` có tên `desserts`, phương thức nào trả về chỉ số (vị trí) của phần tử `'pie'`?
+A. desserts.find('pie')
+B. desserts.indexOf('pie')
+C. desserts.search('pie')
+D. desserts.position('pie')
+Cau 4: Để thêm một phần tử mới `'brownies'` vào cuối danh sách `desserts`, ta dùng phương thức nào?
+A. desserts.push('brownies')
+B. desserts.append('brownies')
+C. desserts.add('brownies')
+D. desserts.insertLast('brownies')
+Cau 5: Xét khai báo `final desserts = ['cookies', 'cupcakes', 'donuts', 'pie'];`. Thao tác nào sau đây là HỢP LỆ? (Chọn 2 đáp án)
+A. desserts = [];
+B. desserts.remove('cookies');
+C. desserts.add('ice cream');
+D. desserts = ['cake', 'ice cream'];
+Cau 6: Tại sao với khai báo `final desserts = ['cookies', 'cupcakes'];`, ta vẫn có thể gọi `desserts.add('ice cream')`?
+A. Vì `final` chỉ ngăn không cho gán lại biến `desserts` sang một danh sách khác, không ngăn sửa nội dung bên trong danh sách
+B. Vì kiểu `List` trong Dart không bao giờ bất biến
+C. Vì `add()` tạo ra một biến mới cùng tên
+D. Vì `final` không có tác dụng với Collection
+Cau 7: Để tạo một `List` bất biến sâu (deeply immutable - không thể thêm, xóa hay sửa phần tử bên trong), ta dùng những cách nào sau đây? (Chọn 2 đáp án)
+A. Dùng từ khóa `const` (ví dụ `const desserts = [...]` hoặc `final desserts = const [...]`)
+B. Dùng hàm xây dựng `List.unmodifiable(...)`
+C. Chỉ dùng từ khóa `final` là đủ
+D. Dùng từ khóa `static`
+Cau 8: Sự khác biệt giữa `const [...]` và `List.unmodifiable(...)` khi tạo danh sách bất biến sâu là gì?
+A. `const` dùng cho hằng số tại thời điểm biên dịch (compile-time), còn `List.unmodifiable()` dùng được cho hằng số tại thời điểm thực thi (runtime)
+B. `List.unmodifiable()` vẫn cho phép dùng phương thức `add()`
+C. `const` chỉ chứa được kiểu `int`, còn `List.unmodifiable()` chứa được mọi kiểu
+D. Không có sự khác biệt nào
+Cau 9: Cho `const drinks = ['water', 'milk', 'juice', 'soda'];`. Giá trị của `drinks.first` và `drinks.last` lần lượt là gì?
+A. 'water' và 'soda'
+B. 0 và 3
+C. 'milk' và 'juice'
+D. 'water' và 4
+Cau 10: Thuộc tính nào của `List` trả về `true` nếu danh sách có ít nhất một phần tử?
+A. hasItems
+B. isNotEmpty
+C. notNull
+D. isFull
+Cau 11: Trong câu lệnh `desserts.forEach(print);`, việc truyền trực tiếp tên hàm `print` mà không viết hàm vô danh bao ngoài được gọi là gì?
+A. Callback hell
+B. Tear-off
+C. Lambda expression
+D. Closure
+Cau 12: Toán tử `...` (ví dụ `const desserts = ['donuts', ...pastries, ...candy];`) được gọi là gì?
+A. Toán tử phạm vi (Range operator)
+B. Toán tử làm phẳng (Spread operator)
+C. Toán tử nghỉ (Rest operator)
+D. Toán tử kế thừa (Extend operator)
+Cau 13: Khi muốn chèn các phần tử của một `List<String>? coffees` (có thể `null`) vào danh sách khác mà không gây lỗi nếu `coffees` là `null`, ta dùng toán tử nào?
+A. ...!
+B. ...?
+C. ??...
+D. ?...
+Cau 14: Cho `final List<dynamic> list1 = ['cookies', 'donuts', 'pie'];`. Những cách nào sau đây chuyển đổi `list1` thành `List<String>`? (Chọn 2 đáp án)
+A. final List<String> list2 = [...list1];
+B. final List<String> list3 = list1.cast<String>();
+C. final List<String> list4 = list1.toString();
+D. final List<String> list5 = list1 as List<String>;
+Cau 15: Trong khai báo `const candy = ['Junior Mints', 'Twizzlers', if (!peanutAllergy) 'Reeses'];`, tính năng đưa lệnh `if` vào bên trong danh sách được gọi là gì?
+A. Conditional spread
+B. Collection if
+C. Inline filter
+D. List ternary
+Cau 16: Cho `const deserts = ['gobi', 'sahara', 'arctic'];` và `var bigDeserts = ['ARABIAN', for (var desert in deserts) desert.toUpperCase()];`. Danh sách `bigDeserts` chứa những phần tử nào?
+A. ['GOBI', 'SAHARA', 'ARCTIC']
+B. ['ARABIAN', 'GOBI', 'SAHARA', 'ARCTIC']
+C. ['ARABIAN', 'gobi', 'sahara', 'arctic']
+D. Lỗi biên dịch vì không thể đặt vòng lặp `for` trong dấu `[]`
+Cau 17: Đặc điểm cơ bản của cấu trúc `Set` trong Dart là gì?
+A. Lưu trữ các phần tử theo cặp key-value
+B. Là tập hợp các phần tử duy nhất (không trùng lặp), dựa trên `Object.==` và `Object.hashCode`
+C. Cho phép lưu nhiều phần tử trùng nhau và truy cập bằng chỉ số `[0]`
+D. Tự động sắp xếp các phần tử theo thứ tự giảm dần
+Cau 18: Kết quả khi in `final anotherSet = {1, 2, 3, 1}; print(anotherSet);` là gì?
+A. {1, 2, 3, 1}
+B. {1, 2, 3}
+C. [1, 2, 3]
+D. Lỗi biên dịch vì phần tử `1` bị trùng
+Cau 19: Cách nào sau đây tạo ra một `Set<int>` rỗng? (Chọn 2 đáp án)
+A. final Set<int> someSet = {};
+B. final someSet = <int>{};
+C. final someSet = {};
+D. final someSet = <int>[];
+Cau 20: Để kiểm tra xem giá trị `42` có tồn tại trong `anotherSet` hay không, ta dùng phương thức nào?
+A. anotherSet.has(42)
+B. anotherSet.exists(42)
+C. anotherSet.contains(42)
+D. anotherSet.includes(42)
+Cau 21: Phương thức nào dùng để thêm đồng thời nhiều phần tử từ một danh sách (ví dụ `[1, 2, 3, 4]`) vào một `Set`?
+A. add()
+B. addAll()
+C. pushAll()
+D. append()
+Cau 22: Cho `final setA = {8, 2, 3, 1, 4};` và `final setB = {1, 6, 5, 4};`. Kết quả của `setA.intersection(setB)` là gì?
+A. {8, 2, 3, 1, 4, 6, 5}
+B. {1, 4}
+C. {8, 2, 3}
+D. {6, 5}
+Cau 23: Với `setA = {8, 2, 3, 1, 4}` và `setB = {1, 6, 5, 4}`, phương thức `setA.union(setB)` trả về kết quả nào?
+A. {1, 4}
+B. {8, 2, 3, 1, 4, 6, 5}
+C. {8, 2, 3, 6, 5}
+D. {8, 2, 3, 1, 4, 1, 6, 5, 4}
+Cau 24: Cấu trúc `Set` trong Dart có hỗ trợ các tính năng nào sau đây giống như `List`? (Chọn 2 đáp án)
+A. collection if và collection for
+B. for-in, forEach và spread operator (`...`)
+C. Truy xuất phần tử trực tiếp qua chỉ số `set[0]`
+D. Lưu trữ các phần tử trùng lặp liên tiếp
+Cau 25: Cấu trúc `Map` trong Dart lưu trữ dữ liệu dưới dạng nào?
+A. Danh sách các phần tử có thứ tự theo chỉ số số nguyên
+B. Tập các phần tử duy nhất không có khóa
+C. Các cặp khóa - giá trị (key-value)
+D. Ngăn xếp vào sau ra trước (LIFO)
+Cau 26: Nếu viết `final emptySomething = {};` mà không chỉ định kiểu dữ liệu, Dart sẽ suy luận `emptySomething` có kiểu là gì?
+A. Set<dynamic>
+B. Map<dynamic, dynamic>
+C. List<dynamic>
+D. Object
+Cau 27: Những cách nào sau đây tạo ra một `Map` rỗng có key là `String` và value là `int`? (Chọn 2 đáp án)
+A. final Map<String, int> emptyMap = {};
+B. final emptyMap = <String, int>{};
+C. final emptyMap = Map<String, int>[];
+D. final emptyMap = <String: int>{};
+Cau 28: Trong Dart, khi truy xuất một key không tồn tại trong `Map` (ví dụ `inventory['unknown']`), kết quả trả về là gì?
+A. Ném ra lỗi `KeyNotFoundException`
+B. Trả về `null`
+C. Trả về `0`
+D. Trả về chuỗi rỗng `""`
+Cau 29: Cho `final inventory = {'cakes': 20, 'pies': 14};` và `final numberOfCakes = inventory['cakes'];`. Kiểu dữ liệu được suy luận của `numberOfCakes` là gì?
+A. int
+B. int?
+C. dynamic
+D. Object
+Cau 30: Để xóa cặp khóa-giá trị có khóa `'cookies'` khỏi `Map` có tên `inventory`, ta dùng lệnh nào?
+A. inventory.delete('cookies');
+B. inventory.remove('cookies');
+C. inventory.pop('cookies');
+D. inventory.erase('cookies');
+Cau 31: Trong `Map`, cặp câu lệnh `inventory['brownies'] = 3;` (khi chưa có `'brownies'`) và `inventory['cakes'] = 1;` (khi đã có `'cakes'`) lần lượt thực hiện hành động gì?
+A. Thêm mới phần tử và cập nhật giá trị phần tử
+B. Báo lỗi ở cả hai dòng
+C. Cả hai đều tạo khóa mới trùng tên
+D. Cập nhật phần tử và xóa phần tử
+Cau 32: Để kiểm tra xem một khóa hoặc một giá trị có tồn tại trong `Map` `inventory` hay không, ta dùng hai phương thức nào? (Chọn 2 đáp án)
+A. inventory.containsKey(...)
+B. inventory.containsValue(...)
+C. inventory.hasKey(...)
+D. inventory.findValue(...)
+Cau 33: Hai thuộc tính nào của `Map` trả về lần lượt danh sách tất cả các khóa và tất cả các giá trị?
+A. `names` và `items`
+B. `keys` và `values`
+C. `indices` và `elements`
+D. `first` và `last`
+Cau 34: Khi duyệt qua một `Map` bằng vòng lặp `for (final entry in inventory.entries)`, làm thế nào để lấy khóa và giá trị của từng phần tử?
+A. `entry[0]` và `entry[1]`
+B. `entry.key` và `entry.value`
+C. `entry.first` và `entry.last`
+D. `entry.name` và `entry.data`
+Cau 35: Cách nào sau đây dùng phương thức `forEach` để lặp qua tất cả cặp key-value trong `Map` `inventory`?
+A. inventory.forEach((entry) => print(entry));
+B. inventory.forEach((key, value) => print('$key -> $value'));
+C. inventory.forEach((item) => print(item.key));
+D. inventory.forEach(print);
+Cau 36: Phương thức bậc cao (higher-order method) trên collection được định nghĩa như thế nào?
+A. Phương thức chỉ chạy trên các collection lồng nhau
+B. Phương thức nhận vào một hàm làm tham số và/hoặc trả về một hàm khác
+C. Phương thức có độ phức tạp thời gian O(1)
+D. Phương thức chỉ tồn tại trong lớp cha `Object`
+Cau 37: Phương thức `map()` trên collection (như `numbers.map((number) => number * number)`) trả về kiểu dữ liệu gì?
+A. Luôn trả về một `List`
+B. Trả về một `Iterable`
+C. Trả về một `Map`
+D. Trả về `void`
+Cau 38: Cho `const numbers = [1, 2, 3, 4]; final squares = numbers.map((number) => number * number);`. Giá trị của `squares.toList()` là gì?
+A. [1, 2, 3, 4]
+B. [2, 4, 6, 8]
+C. [1, 4, 9, 16]
+D. [16, 9, 4, 1]
+Cau 39: Phương thức `where()` trên `List` và `Set` dùng để làm gì?
+A. Tìm vị trí đầu tiên của một phần tử
+B. Lọc và trả về các phần tử mà tại đó hàm điều kiện truyền vào trả về `true`
+C. Biến đổi từng phần tử sang một kiểu dữ liệu mới
+D. Sắp xếp các phần tử theo điều kiện
+Cau 40: Cho `squares = [1, 4, 9, 16]` và `final evens = squares.where((square) => square.isEven);`. Giá trị của `evens.toList()` là gì?
+A. [1, 9]
+B. [4, 16]
+C. [2, 4]
+D. [false, true, false, true]
+Cau 41: Hai phương thức bậc cao nào dùng để kết hợp tất cả các phần tử của `List` hoặc `Set` thành một phần tử đơn duy nhất? (Chọn 2 đáp án)
+A. reduce
+B. fold
+C. where
+D. map
+Cau 42: Tại sao phương thức `fold()` được đánh giá có độ tin cậy cao hơn `reduce()`?
+A. Vì `fold()` chạy nhanh hơn gấp đôi
+B. Vì `fold()` nhận một giá trị khởi tạo ban đầu (init value) nên không gặp lỗi khi tập phần tử là rỗng
+C. Vì `fold()` có thể dùng trên `Map` còn `reduce()` thì không
+D. Vì `fold()` không cần truyền hàm xử lý
+Cau 43: Xét đoạn mã `final total = amounts.fold(0, (int sum, element) => sum + element);`. Tham số `0` đầu tiên có ý nghĩa gì?
+A. Chỉ số bắt đầu duyệt trong danh sách
+B. Giá trị khởi tạo ban đầu cho biến tích lũy `sum`
+C. Số lượng phần tử tối đa cần cộng
+D. Giá trị trả về nếu có lỗi chia cho 0
+Cau 44: Cho `final desserts = ['cookies', 'pie', 'donuts', 'brownies'];`. Sau khi gọi `desserts.sort();`, thứ tự các phần tử trong `desserts` là gì?
+A. ['pie', 'donuts', 'cookies', 'brownies']
+B. ['brownies', 'cookies', 'donuts', 'pie']
+C. ['pie', 'cookies', 'donuts', 'brownies']
+D. Không thay đổi vì `sort()` trả về danh sách mới
+Cau 45: Thuộc tính `desserts.reversed` trả về kết quả như thế nào?
+A. Đảo ngược trực tiếp danh sách `desserts` tại chỗ và trả về `void`
+B. Trả về một `Iterable` chứa các phần tử theo thứ tự đảo ngược
+C. Xóa phần tử đầu và cuối của danh sách
+D. Sắp xếp danh sách theo độ dài chuỗi giảm dần
+Cau 46: Lệnh `desserts.sort((d1, d2) => d1.length.compareTo(d2.length));` sắp xếp danh sách `desserts` theo tiêu chí nào?
+A. Theo thứ tự bảng chữ cái A-Z
+B. Theo thứ tự bảng chữ cái Z-A
+C. Theo độ dài chuỗi tăng dần
+D. Theo độ dài chuỗi giảm dần
+Cau 47: Cho `const desserts = ['cake', 'pie', 'donuts', 'brownies'];` và đoạn mã `desserts.where((d) => d.length > 5).map((d) => d.toUpperCase())`. Kết quả thu được là gì?
+A. ('CAKE', 'PIE')
+B. ('DONUTS', 'BROWNIES')
+C. ('BROWNIES')
+D. ('CAKE', 'DONUTS', 'BROWNIES')
+Cau 48: Trong `Set`, việc xác định hai phần tử có trùng lặp nhau hay không dựa trên hai thành phần nào của lớp `Object`? (Chọn 2 đáp án)
+A. Object.==
+B. Object.hashCode
+C. Object.toString()
+D. Object.runtimeType
+Cau 49: Phương thức `map()` có thể được áp dụng trên những loại collection nào được nêu trong slide?
+A. Chỉ List
+B. Chỉ List và Set
+C. List, Set và Map
+D. Chỉ Map
+Cau 50: Để chuyển một `List<dynamic> list1` thành `List<String>` bằng phương thức `map()`, cách viết nào sau đây là đúng?
+A. list1.map((e) => e as String)
+B. list1.map((e) => e as String).toList()
+C. list1.map<String>()
+D. list1.toList<String>()
+
+DAP AN
+1. B
+2. A,B
+3. B
+4. C
+5. B,C
+6. A
+7. A,B
+8. A
+9. A
+10. B
+11. B
+12. B
+13. B
+14. A,B
+15. B
+16. B
+17. B
+18. B
+19. A,B
+20. C
+21. B
+22. B
+23. B
+24. A,B
+25. C
+26. B
+27. A,B
+28. B
+29. B
+30. B
+31. A
+32. A,B
+33. B
+34. B
+35. B
+36. B
+37. B
+38. C
+39. B
+40. B
+41. A,B
+42. B
+43. B
+44. B
+45. B
+46. C
+47. B
+48. A,B
+49. C
+50. B

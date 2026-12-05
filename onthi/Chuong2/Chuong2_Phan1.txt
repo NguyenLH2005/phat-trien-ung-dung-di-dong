@@ -1,0 +1,302 @@
+Cau 1: Flutter là gì?
+A. Một ngôn ngữ lập trình mới thay thế cho Java
+B. Bộ công cụ phát triển phần mềm (SDK) từ Google cho việc phát triển ứng dụng đa nền tảng (cross-platform)
+C. Một hệ quản trị cơ sở dữ liệu dành cho thiết bị di động
+D. Một trình duyệt web mã nguồn mở của Google
+Cau 2: Phiên bản Flutter 3.x hỗ trợ phát triển ứng dụng cho những nhóm nền tảng nào?
+A. Chỉ Android và iOS
+B. Chỉ Di động và Web
+C. Di động (Android/iOS), Web, Desktop (Windows, MacOS, Linux) và Nhúng
+D. Chỉ Desktop và Nhúng
+Cau 3: Theo sơ đồ giới thiệu Flutter (Slide 3), những đặc điểm nổi bật nào sau đây thuộc về Flutter? (Chọn 2 đáp án)
+A. Multiplatform và Hot Reload
+B. Open Source, Dart Language và Widgets
+C. Closed Source và JavaScript Engine
+D. Chỉ hỗ trợ lập trình kéo thả không cần code
+Cau 4: Những trường hợp nào sau đây KHÔNG nên sử dụng Flutter? (Chọn 2 đáp án)
+A. Xây dựng game đồ họa nặng, ứng dụng xử lý âm thanh phức tạp
+B. Các ứng dụng có nhiều yêu cầu tính năng phần cứng hoặc tính năng native đặc biệt
+C. Ứng dụng thương mại điện tử và đặt xe
+D. Ứng dụng hiển thị danh sách và biểu mẫu nhập liệu thông thường
+Cau 5: Những nền tảng nào sau đây được nêu là Flutter chưa hỗ trợ chính thức?
+A. Windows và Linux
+B. Android và iOS
+C. watchOS và tvOS
+D. Web và MacOS
+Cau 6: Những ứng dụng thực tế nào sau đây được nêu là viết bằng Flutter? (Chọn 2 đáp án)
+A. Google Pay, Google Classroom, NotebookLM
+B. Grab, My Viettel, Xanh SM, eTax Mobile
+C. Adobe Photoshop, AutoCAD
+D. Microsoft Excel, Visual Studio
+Cau 7: Kiến trúc của Flutter bao gồm ba lớp (layer) chính nào?
+A. UI, Controller, Database
+B. Framework, Engine, Embedder
+C. View, Presenter, Model
+D. Dart, Java, Swift
+Cau 8: Trong kiến trúc của Flutter, lớp Framework được viết bằng ngôn ngữ nào?
+A. C++
+B. Java
+C. Dart
+D. Kotlin
+Cau 9: Trong kiến trúc Flutter, vai trò của các Plugins là gì?
+A. Biên dịch mã Dart sang mã máy
+B. Cung cấp các tính năng mức cao như định vị (geolocation), truy cập máy ảnh, thanh toán trong ứng dụng
+C. Thay thế hoàn toàn lớp Engine C++
+D. Quản lý giao diện Material và Cupertino
+Cau 10: Lớp Engine trong kiến trúc Flutter được viết bằng ngôn ngữ nào và cung cấp chức năng nền tảng gì?
+A. Viết bằng Dart, cung cấp các widget nút bấm và văn bản
+B. Viết bằng C++, chứa các thư viện lõi hỗ trợ primitives, rasterization, I/O, Dart runtime và plugin architecture
+C. Viết bằng JavaScript, giúp chạy ứng dụng trên trình duyệt
+D. Viết bằng Swift/Kotlin, dùng để vẽ nút quay lại
+Cau 11: Lớp Embedder trong kiến trúc Flutter có nhiệm vụ gì?
+A. Chứa các thư viện hoạt ảnh (animation) và cử chỉ (gestures)
+B. Khác biệt cho từng nền tảng, xử lý đóng gói mã lệnh thành ứng dụng hoặc mô-đun nhúng
+C. Lưu trữ dữ liệu người dùng vào cơ sở dữ liệu
+D. Thực hiện Hot Reload trong quá trình phát triển
+Cau 12: Thứ tự các lớp con bên trong Flutter Framework từ trên xuống dưới (mức cao đến mức thấp) là gì?
+A. Foundation -> Rendering -> Widgets -> UI Theme
+B. UI Theme -> Widgets -> Rendering -> Foundation
+C. Widgets -> UI Theme -> Foundation -> Rendering
+D. Rendering -> Foundation -> UI Theme -> Widgets
+Cau 13: Hai bộ giao diện (UI Theme) được tích hợp sẵn ở tầng trên cùng của Flutter Framework là gì? (Chọn 2 đáp án)
+A. Cupertino
+B. Material
+C. Bootstrap
+D. Tailwind
+Cau 14: Lớp con Foundation nằm ở tầng dưới cùng của Flutter Framework bao gồm những thành phần nào?
+A. Styling, Text, Controls
+B. Cupertino, Material
+C. Painting, Animation, Gestures
+D. Geolocation, Camera, Payments
+Cau 15: Để xây dựng ứng dụng Flutter cho hệ điều hành iOS, máy tính phát triển bắt buộc phải chạy hệ điều hành nào?
+A. Windows 11
+B. Linux (Ubuntu)
+C. MacOS
+D. Bất kỳ hệ điều hành nào cũng biên dịch được trực tiếp cho iOS
+Cau 16: Theo hướng dẫn cài đặt trong slide, dung lượng đĩa trống cần chuẩn bị để cài đặt các công cụ phần mềm phát triển Flutter vào khoảng bao nhiêu?
+A. ~ 2 GiB
+B. ~ 5 GiB
+C. ~ 20 GiB
+D. ~ 100 GiB
+Cau 17: Hai IDE phổ biến được khuyến nghị sử dụng để lập trình Flutter trong tài liệu là gì? (Chọn 2 đáp án)
+A. Visual Studio Code
+B. Android Studio
+C. Dev-C++
+D. Notepad++
+Cau 18: Khi thiết lập thiết bị giả lập Android (Android Emulator - AVD) trong Android Studio, hai khuyến nghị quan trọng nào được nêu ra? (Chọn 2 đáp án)
+A. Nên chọn system image kiến trúc `x86` hoặc `x86_64`
+B. Ở mục Emulated Performance, chọn `Hardware - GLES 2.0` để bật tăng tốc phần cứng
+C. Bắt buộc tắt VM acceleration trên máy tính
+D. Chỉ được chọn system image kiến trúc ARM32
+Cau 19: Sau khi cài đặt các công cụ cần thiết cho Flutter, ta dùng lệnh nào trên dòng lệnh để kiểm tra tình trạng cài đặt môi trường?
+A. flutter check
+B. flutter verify
+C. flutter doctor
+D. flutter status
+Cau 20: Khi muốn xem toàn bộ thông tin chi tiết của quá trình kiểm tra môi trường Flutter, ta chạy lệnh nào?
+A. flutter doctor --all
+B. flutter doctor -v
+C. flutter doctor -detail
+D. flutter check -v
+Cau 21: Phím tắt để mở Command Palette trong Visual Studio Code là gì?
+A. Ctrl+Shift+E
+B. Ctrl+Shift+P
+C. Ctrl+Shift+F
+D. Ctrl+Shift+X
+Cau 22: Trong Command Palette của Visual Studio Code, ta chọn lệnh nào để tạo một dự án Flutter mới?
+A. Flutter: Create App
+B. Flutter: New Project
+C. Flutter: Init Workspace
+D. Flutter: Start Project
+Cau 23: Lệnh dùng để tạo mới một dự án Flutter thông qua Terminal/Command Prompt là gì?
+A. flutter new <project_name>
+B. flutter init <project_name>
+C. flutter create <project_name>
+D. flutter make <project_name>
+Cau 24: Để tạo một dự án Flutter chỉ định rõ hai nền tảng được hỗ trợ là Android và iOS, ta dùng lệnh nào?
+A. flutter create --only=android,ios <project_name>
+B. flutter create --platforms=android,ios <project_name>
+C. flutter create --os=android,ios <project_name>
+D. flutter create --target=android,ios <project_name>
+Cau 25: Khi tạo dự án Flutter bằng Terminal, tham số nào dùng để chỉ định tên tổ chức và giá trị mặc định của nó là gì?
+A. `--company`, mặc định là `com.flutter`
+B. `--org`, mặc định là `com.example`
+C. `--domain`, mặc định là `org.google`
+D. `--id`, mặc định là `app.demo`
+Cau 26: Trong cấu trúc một dự án Flutter, lập trình viên chủ yếu làm việc trong thư mục và tập tin nào? (Chọn 2 đáp án)
+A. Thư mục `lib/`
+B. Tập tin `pubspec.yaml`
+C. Thư mục `.dart_tool/`
+D. Tập tin `.metadata`
+Cau 27: Tập tin mã nguồn chính chứa hàm `main()` mặc định của một dự án Flutter mới nằm tại đường dẫn nào?
+A. src/main.dart
+B. lib/main.dart
+C. android/main.dart
+D. app/index.dart
+Cau 28: Để một thiết bị di động thật khi kết nối với máy tính có thể hiển thị trong danh sách thiết bị chạy ứng dụng trên VS Code, thiết bị đó phải bật chế độ nào?
+A. Airplane Mode
+B. Power Saving Mode
+C. Developer Options
+D. Safe Mode
+Cau 29: Trong VS Code, tổ hợp phím tắt cho hai tùy chọn `Start Debugging` và `Run Without Debugging` lần lượt là gì?
+A. F5 và Ctrl+F5
+B. F9 và Ctrl+F9
+C. Shift+F5 và Ctrl+Shift+F5
+D. Alt+F5 và Ctrl+Alt+F5
+Cau 30: Trong VS Code, tổ hợp phím tắt nào dùng để dừng chạy ứng dụng (`Stop Debugging`) và khởi động lại (`Restart Debugging`)?
+A. F5 và F6
+B. Shift+F5 và Ctrl+Shift+F5
+C. Ctrl+C và Ctrl+R
+D. Esc và Ctrl+Esc
+Cau 31: Phát biểu nào sau đây là ĐÚNG khi so sánh giữa Hot Reload và Hot Restart trong Flutter? (Chọn 2 đáp án)
+A. Hot Reload cập nhật các thay đổi giao diện/mã nguồn gần như ngay lập tức và KHÔNG làm mất trạng thái (state) hiện tại của ứng dụng
+B. Hot Restart khởi động lại ứng dụng và đặt lại (reset) toàn bộ trạng thái về giá trị ban đầu
+C. Hot Reload luôn đặt lại biến đếm (counter) về 0
+D. Hot Restart chỉ chạy được trên thiết bị thật, không chạy được trên máy ảo
+Cau 32: Nếu khởi chạy ứng dụng Flutter bằng dòng lệnh `flutter run`, ta nhấn phím nào trong terminal để thực hiện Hot Reload?
+A. h
+B. r
+C. s
+D. q
+Cau 33: Trên thanh công cụ điều khiển debug của VS Code (Slide 23), biểu tượng tia sét màu vàng và mũi tên xoay tròn màu xanh lần lượt đại diện cho chức năng nào?
+A. Run và Stop
+B. Hot Reload và Hot Restart
+C. Step Over và Step Into
+D. Pause và Mở DevTools
+Cau 34: Dòng lệnh `import 'package:flutter/material.dart';` ở đầu file `main.dart` có tác dụng gì?
+A. Nhập thư viện xử lý cơ sở dữ liệu
+B. Khai báo sử dụng thư viện giao diện Material của Flutter
+C. Nhập thư viện giao diện Cupertino của iOS
+D. Khai báo điểm bắt đầu chương trình
+Cau 35: Trong hàm `void main()`, hàm nào của Flutter được gọi để khởi chạy ứng dụng với widget gốc (ví dụ `MyApp`)?
+A. startApp(const MyApp());
+B. launchApp(const MyApp());
+C. runApp(const MyApp());
+D. initApp(const MyApp());
+Cau 36: Nguyên tắc cốt lõi khi xây dựng giao diện trong Flutter là gì?
+A. Mọi thành phần giao diện đều là widget, và bản thân ứng dụng Flutter cũng là một widget
+B. Giao diện được viết bằng XML riêng biệt với mã logic Dart
+C. Chỉ các nút bấm mới được gọi là widget
+D. Mỗi màn hình chỉ được chứa tối đa một widget duy nhất
+Cau 37: Mỗi widget (`StatelessWidget` hoặc lớp `State` của `StatefulWidget`) bắt buộc phải định nghĩa phương thức nào để khai báo cách tạo giao diện cho widget đó?
+A. render()
+B. create()
+C. build(BuildContext context)
+D. draw()
+Cau 38: Ba tham số cơ bản thường được truyền khi tạo widget `MaterialApp` được nêu trong Slide 25 là gì?
+A. id, name, route
+B. title, theme, home
+C. header, body, footer
+D. width, height, color
+Cau 39: Trong `MaterialApp`, tham số `home` có ý nghĩa gì?
+A. Tên hiển thị của ứng dụng trên trình quản lý tác vụ
+B. Bộ màu sắc và kiểu chữ chung cho ứng dụng
+C. Trang chủ (màn hình đầu tiên) hiển thị khi mở ứng dụng
+D. Đường dẫn lưu trữ dữ liệu cục bộ
+Cau 40: Widget `Scaffold` trong thư viện Material dùng để làm gì?
+A. Tạo danh sách cuộn vô hạn
+B. Cung cấp khung sườn bố cục cơ bản cho một màn hình ứng dụng Material (gồm `appBar`, `body`, `floatingActionButton`...)
+C. Nhận dạng thao tác chạm của người dùng
+D. Quản lý việc chuyển đổi giữa các màn hình
+Cau 41: Vai trò của widget `Center` trong Flutter là gì?
+A. Căn giữa đoạn chữ bên trong `Text` nhưng không ảnh hưởng vị trí của widget con
+B. Đặt widget con (`child`) của nó nằm ở vị trí chính giữa vùng không gian cha
+C. Chia màn hình thành hai cột bằng nhau
+D. Tạo thanh tiêu đề ở giữa màn hình
+Cau 42: Trong ví dụ `AppBar(title: Text(title), elevation: 4.0)`, thuộc tính `elevation` có tác dụng gì?
+A. Chỉnh cỡ chữ của tiêu đề
+B. Quy định độ cao (tạo hiệu ứng bóng đổ) của thanh `AppBar`
+C. Đặt chiều rộng tối đa của `AppBar`
+D. Canh lề trái cho tiêu đề
+Cau 43: Theo sơ đồ cây widget của ứng dụng Hello Flutter ở Slide 27, thứ tự lồng nhau từ ngoài vào trong là gì?
+A. MaterialApp -> MyApp -> Scaffold -> MyHomePage -> Center
+B. MyApp -> MaterialApp -> MyHomePage -> Scaffold -> (AppBar và Center)
+C. MyApp -> Scaffold -> MaterialApp -> Center -> MyHomePage
+D. Scaffold -> MyApp -> MaterialApp -> AppBar -> Center
+Cau 44: Trong ứng dụng đếm số (Counter), nếu `MyHomePage` kế thừa `StatelessWidget` và ta tăng biến `_counter++` khi nhấn nút `+`, tại sao số hiển thị trên màn hình KHÔNG thay đổi?
+A. Vì nút `FloatingActionButton` không hỗ trợ sự kiện `onPressed`
+B. Vì `StatelessWidget` là widget không có trạng thái, không thể thay đổi trạng thái và vẽ lại giao diện một khi đã được tạo ra
+C. Vì biến `_counter` bắt đầu bằng dấu gạch dưới `_`
+D. Vì thiếu dấu chấm phẩy trong hàm `build`
+Cau 45: Trong VS Code, thao tác nhanh để chuyển đổi một lớp `StatelessWidget` sang `StatefulWidget` là gì?
+A. Nhấp chuột phải vào tên lớp -> Refactor... -> Convert to StatefulWidget
+B. Xóa lớp cũ và chạy lại lệnh `flutter create`
+C. Nhấn phím Ctrl+S hai lần
+D. Đổi tên file thành `stateful.dart`
+Cau 46: Lớp kế thừa `StatefulWidget` bắt buộc phải ghi đè phương thức nào để liên kết với lớp trạng thái (`State`) của nó?
+A. initState()
+B. setState()
+C. createState()
+D. buildState()
+Cau 47: Trong lớp `State` của một `StatefulWidget`, để báo cho Flutter biết trạng thái đã thay đổi và cần gọi lại `build()` cập nhật giao diện, ta đặt câu lệnh cập nhật biến vào bên trong phương thức nào?
+A. updateUI(() { ... })
+B. refresh(() { ... })
+C. setState(() { ... })
+D. reload(() { ... })
+Cau 48: Hai widget bố cục `Column` và `Row` sắp xếp danh sách các widget con (`children`) theo hướng nào?
+A. `Column` xếp theo chiều ngang, `Row` xếp theo chiều dọc
+B. `Column` xếp theo chiều dọc, `Row` xếp theo chiều ngang
+C. Cả hai đều xếp chồng lên nhau theo trục Z
+D. Cả hai đều chỉ chứa được đúng 1 widget con (`child`)
+Cau 49: Trong ví dụ Counter mở rộng (Slide 31), thuộc tính `mainAxisAlignment: MainAxisAlignment.spaceAround` trên widget `Row` dùng để làm gì?
+A. Căn sát các nút bấm về bên trái màn hình
+B. Phân bố khoảng trống đều xung quanh các widget con theo trục chính nằm ngang
+C. Xếp các nút bấm theo chiều dọc
+D. Ẩn các nút bấm khi vượt quá chiều rộng màn hình
+Cau 50: Những widget nút bấm nào được sử dụng trong ví dụ ứng dụng Counter (Slide 28 và Slide 31)? (Chọn 2 đáp án)
+A. FloatingActionButton
+B. ElevatedButton
+C. RadioButton
+D. ToggleSwitch
+
+DAP AN
+1. B
+2. C
+3. A,B
+4. A,B
+5. C
+6. A,B
+7. B
+8. C
+9. B
+10. B
+11. B
+12. B
+13. A,B
+14. C
+15. C
+16. C
+17. A,B
+18. A,B
+19. C
+20. B
+21. B
+22. B
+23. C
+24. B
+25. B
+26. A,B
+27. B
+28. C
+29. A
+30. B
+31. A,B
+32. B
+33. B
+34. B
+35. C
+36. A
+37. C
+38. B
+39. C
+40. B
+41. B
+42. B
+43. B
+44. B
+45. A
+46. C
+47. C
+48. B
+49. B
+50. A,B

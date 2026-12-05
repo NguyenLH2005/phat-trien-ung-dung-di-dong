@@ -1,0 +1,302 @@
+Cau 1: Vùng lưu trữ dữ liệu đơn giản dạng khóa-giá trị được quản lý bởi hệ điều hành trên Android và iOS/macOS lần lượt có tên là gì (Slide 26)?
+A. `SQLite` và `CoreData`
+B. `SharedPreferences` và `NSUserDefault`
+C. `LocalStorage` và `SessionStorage`
+D. `KeyChain` và `FileStore`
+Cau 2: Gói thư viện nào được dùng trong Flutter để đọc và ghi dữ liệu vào vùng lưu trữ khóa-giá trị chia sẻ của hệ thống (Slide 26)?
+A. `local_storage`
+B. `shared_preferences`
+C. `key_value_store`
+D. `user_defaults`
+Cau 3: Tại sao Slide 26 lưu ý KHÔNG nên dùng `shared_preferences` để lưu trữ những thông tin quan trọng?
+A. Vì việc ghi thông tin lên đĩa là không được đảm bảo hoàn toàn (và không dùng để lưu dữ liệu nhạy cảm/quan trọng)
+B. Vì `shared_preferences` chỉ lưu được tối đa 1 khóa duy nhất
+C. Vì dữ liệu sẽ tự xóa sau 10 giây
+D. Vì `shared_preferences` chỉ hoạt động khi có kết nối Internet
+Cau 4: Năm kiểu dữ liệu nguyên thủy/cơ bản nào được gói `shared_preferences` hỗ trợ lưu trữ trực tiếp (Slide 26–27)?
+A. `int`, `double`, `bool`, `String` và `List<String>`
+B. `int`, `num`, `DateTime`, `Map` và `Set`
+C. `String`, `Object`, `Color`, `List<int>` và `Future`
+D. Chỉ `String` và `int`
+Cau 5: Để lấy thể hiện (instance) của `SharedPreferences` trước khi đọc hoặc ghi dữ liệu (Slide 27), ta dùng câu lệnh nào?
+A. `final prefs = SharedPreferences();`
+B. `final prefs = await SharedPreferences.getInstance();`
+C. `final prefs = SharedPreferences.open();`
+D. `final prefs = await SharedPreferences.create();`
+Cau 6: Những phương thức ghi dữ liệu nào sau đây là ĐÚNG cú pháp của gói `shared_preferences` (Slide 27)? (Chọn 2 đáp án)
+A. `await prefs.setInt('counter', 10);` và `await prefs.setBool('repeat', true);`
+B. `await prefs.setDouble('decimal', 1.5);` và `await prefs.setStringList('items', <String>['Earth', 'Moon']);`
+C. `await prefs.write('counter', 10);`
+D. `await prefs.putMap('user', {'name': 'A'});`
+Cau 7: Khi đọc một khóa không tồn tại trong `SharedPreferences` (ví dụ `prefs.getInt('counter')`) (Slide 28), kết quả trả về là gì?
+A. `0`
+B. `null`
+C. Ném ra ngoại lệ `KeyNotFoundException`
+D. Chuỗi rỗng `''`
+Cau 8: Để xóa dữ liệu gắn với khóa `'counter'` trong `SharedPreferences` (Slide 28), ta gọi phương thức nào?
+A. `await prefs.delete('counter');`
+B. `await prefs.remove('counter');`
+C. `await prefs.clearKey('counter');`
+D. `await prefs.erase('counter');`
+Cau 9: Trong ví dụ lớp `AppSettings extends ChangeNotifier` (Slide 29), câu lệnh `_isDarkMode = _storage.getBool(prefDarkMode) ?? false;` có ý nghĩa gì?
+A. Đọc trạng thái chế độ tối từ `SharedPreferences`; nếu chưa từng lưu (trả về `null`) thì mặc định là `false` (chế độ sáng)
+B. Luôn đặt chế độ tối là `false` mỗi lần mở ứng dụng
+C. Nếu đã lưu thì xóa đi và đặt lại thành `false`
+D. Báo lỗi nếu khóa `prefDarkMode` chưa tồn tại
+Cau 10: Trong phương thức `toggleTheme()` của `AppSettings` (Slide 29), ba hành động nào được thực hiện khi người dùng bấm đổi chế độ sáng/tối?
+A. Đảo giá trị `_isDarkMode = !_isDarkMode`, gọi `notifyListeners()` để cập nhật UI, và gọi `_storage.setBool(prefDarkMode, _isDarkMode)` để lưu lại
+B. Chỉ lưu xuống `SharedPreferences` mà không gọi `notifyListeners()`
+C. Khởi động lại hàm `main()`
+D. Xóa khóa `prefDarkMode` khỏi `SharedPreferences`
+Cau 11: Trong hàm `void main() async` (Slide 30, 45), tại sao phải gọi `WidgetsFlutterBinding.ensureInitialized();` TRƯỚC khi gọi `await SharedPreferences.getInstance()` hoặc `await groceryManager.loadGroceryItems()`?
+A. Để đảm bảo khung liên kết (binding) giữa Flutter engine và nền tảng native đã được khởi tạo trước khi gọi các plugin bất đồng bộ trước `runApp()`
+B. Để xóa dữ liệu cũ trong `SharedPreferences`
+C. Để bật chế độ Dark Mode mặc định
+D. Để biên dịch trước các widget thành mã máy
+Cau 12: Trong Slide 31, trên `AppBar` của `GroceryList`, tại sao thuộc tính `icon:` của `IconButton` dùng `context.watch<AppSettings>().isDarkMode` còn trong `onPressed:` lại dùng `context.read<AppSettings>().toggleTheme()`?
+A. `icon:` cần lắng nghe thay đổi của `AppSettings` để tự đổi biểu tượng mặt trời/mặt trăng khi rebuild; còn `onPressed:` chỉ gọi phương thức thực thi sự kiện, không cần lắng nghe
+B. `context.read` chỉ dùng được trong `AppBar`, `context.watch` chỉ dùng được trong `body`
+C. Hai lời gọi này có tác dụng giống hệt nhau
+D. `context.watch` dùng để ghi dữ liệu, `context.read` dùng để vẽ giao diện
+Cau 13: Khi nào ứng dụng nên sử dụng một cơ sở dữ liệu (như SQLite) thay vì tập tin cục bộ hay `SharedPreferences` (Slide 33)? (Chọn 2 đáp án)
+A. Khi ứng dụng cần lưu trữ và truy xuất lượng lớn dữ liệu có cấu trúc
+B. Khi cần sử dụng như một bộ trữ đệm (cache) cục bộ cho dữ liệu tải từ xa
+C. Khi chỉ cần lưu duy nhất một cờ `bool isDarkMode`
+D. Khi ứng dụng không cần lưu bất kỳ dữ liệu nào sau khi tắt
+Cau 14: SQLite là loại cơ sở dữ liệu gì và gói thư viện nào được dùng để làm việc với SQLite trong Flutter (Slide 33)?
+A. CSDL hướng tài liệu (NoSQL), dùng gói `mongo_dart`
+B. Hệ CSDL quan hệ (relational database) nhỏ gọn thích hợp cho thiết bị di động, dùng gói `sqflite`
+C. CSDL đồ thị (Graph DB), dùng gói `neo4j_flutter`
+D. Kho khóa-giá trị trên RAM, dùng gói `shared_preferences`
+Cau 15: Trong `pubspec.yaml` (Slide 34), ngoài gói `sqflite`, gói tiện ích nào thường được khai báo đi kèm để ghép đường dẫn tập tin CSDL an toàn đa nền tảng (hàm `join`)?
+A. `url_launcher`
+B. `path`
+C. `http`
+D. `intl`
+Cau 16: Trong lớp `GroceryService` (Slide 34–35), hai dòng mã `static final GroceryService instance = GroceryService._sharedInstance();` và `GroceryService._sharedInstance();` cài đặt mẫu thiết kế (design pattern) nào?
+A. Factory Pattern
+B. Singleton Pattern (đảm bảo chỉ có duy nhất một thể hiện `GroceryService` trong toàn ứng dụng)
+C. Observer Pattern
+D. Adapter Pattern
+Cau 17: Trong `GroceryService` (Slide 34–35), getter `Future<Database> get _database async` hoạt động theo cơ chế nào?
+A. Mỗi lần truy vấn đều tạo lại một tập tin `grocery.db` mới tinh
+B. Nếu `_groceryDatabase != null` thì trả về thể hiện đã mở; ngược lại gọi `_initDatabase('grocery.db')` để mở CSDL rồi lưu lại để tái sử dụng (lazy initialization)
+C. Luôn đóng CSDL ngay trước khi trả về
+D. Trả về `null` nếu bảng chưa có dòng dữ liệu nào
+Cau 18: Hai hàm của gói `sqflite` và `path` được dùng trong `_initDatabase(String fileName)` (Slide 34–35) để xác định đường dẫn đầy đủ đến tập tin CSDL là gì?
+A. `getDatabasesPath()` và `join(databasePath, fileName)`
+B. `getAppFolder()` và `concat(databasePath, fileName)`
+C. `findDatabase()` và `mergePath(databasePath, fileName)`
+D. `openFolder()` và `path.add(fileName)`
+Cau 19: Trong hàm `openDatabase(filePath, version: 1, onCreate: _createGroceryItemsTable)` (Slide 35), callback `onCreate` được thực thi khi nào?
+A. Mỗi lần ứng dụng khởi động lại
+B. Chỉ một lần khi tập tin cơ sở dữ liệu được tạo lần đầu tiên (dùng để chạy lệnh `CREATE TABLE`)
+C. Mỗi khi có một dòng mới được chèn bằng `insert()`
+D. Khi đóng cơ sở dữ liệu bằng `close()`
+Cau 20: Trong câu lệnh SQL tạo bảng `grocery_items` ở Slide 35, các cột dữ liệu của bảng được định nghĩa với những kiểu SQLite nào?
+A. `TEXT` và `INTEGER` (cụ thể: `id`, `name`, `date` là `TEXT`; `importance`, `color`, `quantity`, `isComplete` là `INTEGER`)
+B. `VARCHAR`, `BOOLEAN`, `DATETIME`, `COLOR`
+C. Chỉ duy nhất kiểu `TEXT` cho mọi cột
+D. `JSON` và `BLOB`
+Cau 21: Vì SQLite không có kiểu `bool`, `Color`, `DateTime` hay `enum` gốc, phương thức `toJson()` của `GroceryItem` (Slide 38) đã chuyển đổi 4 kiểu dữ liệu này như thế nào để lưu vào bảng `grocery_items`? (Chọn 2 đáp án)
+A. `importance.index` (lưu thành `INTEGER`), `color.value` (lưu thành `INTEGER`)
+B. `date.toIso8601String()` (lưu thành `TEXT`), `isComplete ? 1 : 0` (lưu thành `INTEGER`)
+C. Lưu trực tiếp đối tượng `DateTime` và `bool` không cần chuyển đổi
+D. Chuyển tất cả thành kiểu số thực `REAL`
+Cau 22: Trong `GroceryService.close()` (Slide 35), khi đóng kết nối cơ sở dữ liệu, hai lệnh nào được thực hiện nếu `_groceryDatabase != null`?
+A. `_groceryDatabase!.close();` và `_groceryDatabase = null;`
+B. `_groceryDatabase!.delete();` và `_groceryDatabase = null;`
+C. `_groceryDatabase!.clear();` và `notifyListeners();`
+D. Chỉ gán `_groceryDatabase = null;` mà không cần gọi `close()`
+Cau 23: Trong `GroceryService.getGroceryItems()` (Slide 36), câu lệnh `groceryDatabase.query('grocery_items', orderBy: 'date DESC')` thực hiện việc gì?
+A. Đọc tất cả các bản ghi trong bảng `grocery_items` và sắp xếp theo cột `date` giảm dần (mới nhất lên đầu)
+B. Xóa các bản ghi có `date` cũ nhất
+C. Chỉ đếm số lượng bản ghi trong bảng
+D. Sắp xếp theo tên `name` tăng dần
+Cau 24: Trong `getGroceryItems()` (Slide 36), kiểu dữ liệu mà `groceryDatabase.query(...)` trả về là `List>`. Câu lệnh nào chuyển danh sách này thành `List<GroceryItem>`?
+A. `result.map((e) => GroceryItem.fromJson(e)).toList()`
+B. `result as List<GroceryItem>`
+C. `jsonDecode(result)`
+D. `result.cast<GroceryItem>()`
+Cau 25: Để thực thi một câu lệnh truy vấn SQL thô (`SELECT * FROM Test`) trong `sqflite` (Slide 37), ta dùng phương thức nào của đối tượng `Database`?
+A. `database.queryRaw(...)`
+B. `database.rawQuery(...)`
+C. `database.selectSql(...)`
+D. `database.execSelect(...)`
+Cau 26: Trong Slide 37, phương thức tiện ích nào của lớp `Sqflite` được dùng để trích xuất trực tiếp giá trị số nguyên đầu tiên từ kết quả câu truy vấn `SELECT COUNT(*) FROM Test`?
+A. `Sqflite.getInt(...)`
+B. `Sqflite.firstIntValue(...)`
+C. `Sqflite.countOf(...)`
+D. `Sqflite.parseCount(...)`
+Cau 27: Để thêm một `GroceryItem` mới vào bảng `'grocery_items'` trong `sqflite` (Slide 38), ta gọi phương thức nào?
+A. `await groceryDatabase.add('grocery_items', item.toJson());`
+B. `await groceryDatabase.insert('grocery_items', item.toJson());`
+C. `await groceryDatabase.push('grocery_items', item.toJson());`
+D. `await groceryDatabase.create('grocery_items', item.toJson());`
+Cau 28: Khi dùng `database.rawInsert` để chèn dữ liệu bằng SQL thô (Slide 39), vì sao nên dùng dấu hỏi chấm `?` kết hợp danh sách tham số (như `'INSERT INTO Test(name, value, num) VALUES(?, ?, ?)', ['another name', 12345678, 3.1416]`)?
+A. Truyền tham số an toàn (parameterized query), tránh lỗi cú pháp ký tự đặc biệt và phòng chống tấn công SQL Injection
+B. Vì SQLite không cho phép truyền chuỗi trực tiếp trong SQL
+C. Để tự động mã hóa dữ liệu sang Base64
+D. Vì dấu `?` có nghĩa là giá trị luôn là `null`
+Cau 29: Trong `GroceryService.updateGroceryItem(GroceryItem item)` (Slide 40), hai tham số `where: 'id = ?'` và `whereArgs: [item.id]` dùng để làm gì?
+A. Chỉ cập nhật đúng bản ghi có cột `id` khớp với `item.id` thay vì cập nhật nhầm toàn bộ bảng
+B. Tạo thêm một cột `id` mới trong bảng
+C. Sắp xếp các dòng theo `id` trước khi cập nhật
+D. Xóa các dòng có `id` khác `item.id`
+Cau 30: Giá trị kiểu `int` mà hai phương thức `groceryDatabase.update(...)` và `groceryDatabase.delete(...)` (Slide 40, 42) trả về biểu thị điều gì?
+A. Mã trạng thái HTTP (200 hoặc 404)
+B. Số lượng dòng (bản ghi) bị ảnh hưởng (được cập nhật hoặc bị xóa) trong bảng
+C. Tổng số cột của bảng
+D. Kích thước tính bằng byte của tập tin CSDL
+Cau 31: Các phương thức SQL thô tương ứng với bốn thao tác CRUD (Đọc, Thêm, Cập nhật, Xóa) trong `sqflite` (Slide 37, 39, 41, 43) lần lượt là gì?
+A. `rawSelect`, `rawAdd`, `rawEdit`, `rawRemove`
+B. `rawQuery`, `rawInsert`, `rawUpdate`, `rawDelete`
+C. `sqlRead`, `sqlWrite`, `sqlModify`, `sqlDrop`
+D. `execQuery`, `execInsert`, `execUpdate`, `execDelete`
+Cau 32: Trong `sqflite`, câu lệnh `await db.execute('''CREATE TABLE ...''')` (Slide 35) thường dùng cho loại câu lệnh SQL nào?
+A. Các câu lệnh SQL không cần trả về tập kết quả (như `CREATE TABLE`, `DROP TABLE`...)
+B. Chỉ dùng cho câu lệnh `SELECT`
+C. Chỉ dùng để lấy số dòng bằng `COUNT(*)`
+D. Chỉ dùng để đóng kết nối CSDL
+Cau 33: Trong `GroceryManager` khi tích hợp với `GroceryService` (Slide 44), phương thức `loadGroceryItems()` làm những việc gì theo đúng thứ tự?
+A. Gọi `await _groceryService.getGroceryItems()`, xóa danh sách cũ `_groceryItems.clear()`, thêm dữ liệu mới `_groceryItems.addAll(items)` và gọi `notifyListeners()`
+B. Chỉ gọi `notifyListeners()` mà không đọc từ CSDL
+C. Xóa bảng trong SQLite rồi tạo lại
+D. Gọi `SharedPreferences.getInstance()`
+Cau 34: Trong `GroceryManager.addItem(GroceryItem item)` (Slide 44), sau khi gọi `_groceryService.addGroceryItem(item);`, câu lệnh `_groceryItems.insert(0, item);` khác gì với `_groceryItems.add(item);`?
+A. `insert(0, item)` chèn phần tử mới vào đầu danh sách (vị trí chỉ số 0, khớp với thứ tự sắp xếp `date DESC` mới nhất lên đầu), thay vì chèn vào cuối danh sách
+B. `insert(0, item)` ghi đè lên phần tử đầu tiên
+C. `insert(0, item)` chỉ lưu vào RAM chứ không lưu vào SQLite
+D. Không có sự khác biệt nào
+Cau 35: Trong `GroceryManager` (Slide 44), khi người dùng đánh dấu hoàn thành một mục (`completeItem(int index, bool change)`), phương thức nào của `_groceryService` được gọi để lưu thay đổi xuống SQLite?
+A. `_groceryService.addGroceryItem(item)`
+B. `_groceryService.updateGroceryItem(item)`
+C. `_groceryService.deleteGroceryItem(item)`
+D. `_groceryService.getGroceryItems()`
+Cau 36: Trong hàm `main()` ở Slide 45, vì sao hai đối tượng `groceryManager` và `appSettings` được cung cấp vào `MultiProvider` bằng hàm xây dựng `ChangeNotifierProvider.value(value: ...)` thay vì `ChangeNotifierProvider(create: ...)`?
+A. Vì hai đối tượng `groceryManager` và `appSettings` đã được khởi tạo (và tải sẵn dữ liệu bất đồng bộ) từ trước khi gọi `runApp()`, nên dùng `.value` để tái sử dụng các đối tượng có sẵn đó
+B. Vì `MultiProvider` không hỗ trợ tham số `create:`
+C. Vì `ChangeNotifierProvider.value` tự động mã hóa dữ liệu SQLite
+D. Vì `appSettings` không kế thừa `ChangeNotifier`
+Cau 37: Trong `GroceryManager` (Slide 44), thuộc tính `final _groceryService = GroceryService.instance;` truy cập vào `GroceryService` thông qua thành phần nào?
+A. Hàm xây dựng mặc định `GroceryService()`
+B. Biến tĩnh singleton `instance` của lớp `GroceryService`
+C. `Provider.of<GroceryService>(context)`
+D. `GetIt.instance<GroceryService>()`
+Cau 38: Trong Slide 42, phương thức `deleteGroceryItem(GroceryItem item)` xóa bản ghi trong bảng `'grocery_items'` bằng câu lệnh nào?
+A. `groceryDatabase.delete('grocery_items', where: 'id = ?', whereArgs: [item.id])`
+B. `groceryDatabase.remove('grocery_items', item.id)`
+C. `groceryDatabase.delete('grocery_items')`
+D. `groceryDatabase.rawQuery('DELETE grocery_items')`
+Cau 39: Điều gì sẽ xảy ra nếu ta gọi `groceryDatabase.delete('grocery_items')` mà KHÔNG truyền tham số `where`?
+A. Báo lỗi biên dịch
+B. Xóa toàn bộ tất cả các dòng dữ liệu trong bảng `'grocery_items'`
+C. Chỉ xóa dòng đầu tiên
+D. Không xóa dòng nào cả
+Cau 40: Trong Slide 28, kiểu trả về của `prefs.getStringList('items')` là gì?
+A. `List<String>`
+B. `List<String>?`
+C. `Set<String>?`
+D. `String?`
+Cau 41: Khi khai báo bảng `grocery_items` trong SQLite (Slide 35), cột `id TEXT PRIMARY KEY NOT NULL` có ý nghĩa gì?
+A. Cột `id` có kiểu văn bản, đóng vai trò khóa chính (duy nhất cho từng bản ghi) và không được phép nhận giá trị `NULL`
+B. Cột `id` tự động tăng từ 1, 2, 3...
+C. Cột `id` có thể trùng lặp giữa nhiều bản ghi
+D. Cột `id` chỉ chứa được đúng 1 ký tự
+Cau 42: Trong ví dụ `SharedPreferences` (Slide 27–28), phương thức `prefs.remove('counter')` trả về một `Future<bool>`. Giá trị `true` cho biết điều gì?
+A. Khóa `'counter'` đã được xóa thành công khỏi bộ nhớ `SharedPreferences`
+B. Khóa `'counter'` vẫn còn tồn tại
+C. Toàn bộ các khóa khác cũng đã bị xóa
+D. Ứng dụng cần khởi động lại mới có hiệu lực
+Cau 43: Trong `GroceryManager.deleteItem(int index)` (Slide 44), thứ tự hai câu lệnh `_groceryService.deleteGroceryItem(_groceryItems[index]);` và `_groceryItems.removeAt(index);` có quan trọng không? Tại sao?
+A. Không quan trọng, có thể đảo ngược tùy ý
+B. Rất quan trọng: phải lấy đối tượng `_groceryItems[index]` để xóa trong CSDL trước (hoặc lưu vào biến tạm), rồi mới gọi `_groceryItems.removeAt(index)`, nếu đảo ngược sẽ xóa nhầm phần tử kế tiếp hoặc gây lỗi vượt chỉ số
+C. Chỉ cần gọi `_groceryItems.removeAt(index)` là SQLite tự động xóa theo
+D. Phải gọi `notifyListeners()` trước khi xóa
+Cau 44: Trong `rawUpdate` ở Slide 41: `'UPDATE Test SET name = ?, value = ? WHERE name = ?', ['updated name', '9876', 'some name']`, giá trị `'some name'` trong mảng tham số sẽ thay thế cho dấu `?` nào?
+A. Dấu `?` thứ nhất (`name = ?`)
+B. Dấu `?` thứ hai (`value = ?`)
+C. Dấu `?` thứ ba (`WHERE name = ?`)
+D. Cả ba dấu `?`
+Cau 45: Trong Slide 30, ứng dụng `GroceryList` kết hợp `SharedPreferences` và `Provider` để đổi theme. Trong hàm `build` của `GroceryList`, dòng `themeMode: settings.isDarkMode ? ThemeMode.dark : ThemeMode.light,` lấy biến `settings` bằng cách nào?
+A. `final settings = context.read<AppSettings>();`
+B. `final settings = context.watch<AppSettings>();`
+C. `final settings = AppSettings();`
+D. `final settings = SharedPreferences.getInstance();`
+Cau 46: Tại sao trong `GroceryList` (Slide 30) phải dùng `context.watch<AppSettings>()` chứ không dùng `context.read<AppSettings>()`?
+A. Để `GroceryList` tự động `build` lại `MaterialApp` với `themeMode` mới ngay khi người dùng bấm nút `toggleTheme()`
+B. Vì `MaterialApp` không cho phép dùng `context.read`
+C. Vì `context.watch` tự động ghi dữ liệu xuống `SharedPreferences`
+D. Vì `AppSettings` là một `Future`
+Cau 47: Trong `sqflite`, tham số `version: 1` trong hàm `openDatabase(filePath, version: 1, onCreate: ...)` (Slide 35) phục vụ mục đích gì?
+A. Quản lý phiên bản lược đồ (schema version) của cơ sở dữ liệu (hỗ trợ việc nâng cấp/hạ cấp cấu trúc bảng sau này)
+B. Quy định số lượng bảng tối đa được tạo là 1
+C. Quy định phiên bản Flutter SDK tối thiểu
+D. Quy định dung lượng tối đa của CSDL là 1 MB
+Cau 48: Những phương thức đọc dữ liệu nào sau đây thuộc về lớp `SharedPreferences` (Slide 28)? (Chọn 2 đáp án)
+A. `getInt`, `getBool`, `getDouble`
+B. `getString`, `getStringList`
+C. `getJson`, `getObject`
+D. `getDatabase`, `getTable`
+Cau 49: Trong hàm `main()` (Slide 45), câu lệnh `await groceryManager.loadGroceryItems();` được đặt trước `runApp(...)` nhằm mục đích gì?
+A. Tải xong toàn bộ danh sách mua hàng từ SQLite vào `groceryManager` trước khi dựng giao diện, để khi màn hình hiện lên đã có sẵn dữ liệu
+B. Xóa hết dữ liệu cũ trước khi mở app
+C. Tạo kết nối đến `jsonplaceholder.typicode.com`
+D. Bật chế độ gỡ lỗi cho `sqflite`
+Cau 50: So sánh tổng quan giữa `SharedPreferences` và `SQLite (sqflite)` trong lưu trữ cục bộ Flutter (Slide 3, 26, 33), phát biểu nào sau đây là ĐÚNG? (Chọn 2 đáp án)
+A. `SharedPreferences` phù hợp cho dữ liệu nhỏ, đơn giản dạng khóa-giá trị (như cài đặt chế độ sáng/tối)
+B. `SQLite (sqflite)` phù hợp cho lượng dữ liệu lớn, có cấu trúc quan hệ và cần truy vấn/sắp xếp/lọc bằng SQL
+C. `SharedPreferences` hỗ trợ câu lệnh `SELECT ... ORDER BY ...`
+D. `SQLite` chỉ lưu được duy nhất 5 kiểu dữ liệu giống `SharedPreferences`
+
+DAP AN
+1. B
+2. B
+3. A
+4. A
+5. B
+6. A,B
+7. B
+8. B
+9. A
+10. A
+11. A
+12. A
+13. A,B
+14. B
+15. B
+16. B
+17. B
+18. A
+19. B
+20. A
+21. A,B
+22. A
+23. A
+24. A
+25. B
+26. B
+27. B
+28. A
+29. A
+30. B
+31. B
+32. A
+33. A
+34. A
+35. B
+36. A
+37. B
+38. A
+39. B
+40. B
+41. A
+42. A
+43. B
+44. C
+45. B
+46. A
+47. A
+48. A,B
+49. A
+50. A,B

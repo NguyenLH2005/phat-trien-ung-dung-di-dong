@@ -1,0 +1,302 @@
+Cau 1: Ngôn ngữ lập trình Dart được phát triển bởi công ty nào và có cú pháp tương tự ngôn ngữ nào?
+A. Microsoft, tương tự Python
+B. Google, tương tự C
+C. Meta, tương tự JavaScript
+D. Apple, tương tự Swift
+Cau 2: Ngôn ngữ Dart có thể được sử dụng để phát triển các loại ứng dụng nào?
+A. Chỉ ứng dụng di động
+B. Chỉ ứng dụng web và máy chủ
+C. Ứng dụng web, máy chủ, desktop và di động
+D. Chỉ ứng dụng desktop và thiết bị nhúng
+Cau 3: Trong kiến trúc biên dịch của Dart, Dart Web và Dart Native lần lượt biên dịch mã nguồn sang dạng nào?
+A. JavaScript và mã máy (machine code)
+B. Bytecode và JavaScript
+C. Mã máy (machine code) và WebAssembly
+D. C++ và Java
+Cau 4: Dart Native hỗ trợ biên dịch mã nguồn sang mã máy cho những kiến trúc phần cứng nào sau đây?
+A. Chỉ ARM64 và x86_64
+B. ARM32, ARM64 và x86_64
+C. Chỉ ARM32 và ARM64
+D. ARM32, MIPS và RISC-V
+Cau 5: Dart Native hỗ trợ hai loại trình biên dịch nào? (Chọn 2 đáp án)
+A. Just-in-Time (JIT)
+B. Ahead-Of-Time (AOT)
+C. Interpreter-Only (IO)
+D. Transpiler-to-C (TTC)
+Cau 6: Chuỗi công cụ phát triển (Development toolchain) sử dụng trình biên dịch JIT trong Dart mang lại những ưu điểm nào? (Chọn 2 đáp án)
+A. Biên dịch tăng dần nhanh (Fast incremental compilation)
+B. Kích thước runtime nhỏ gọn nhất
+C. Hỗ trợ Stateful hot reload
+D. Tạo ra mã native tối ưu nhất cho triển khai thực tế
+Cau 7: Chuỗi công cụ triển khai (Production toolchain) sử dụng trình biên dịch AOT trong Dart có những ưu điểm nào? (Chọn 2 đáp án)
+A. Hỗ trợ Stateful hot reload
+B. Đầu ra mã native nhanh nhất (Fastest native output)
+C. Runtime nhỏ gọn nhất (Smallest runtime)
+D. Không cần biên dịch trước khi chạy
+Cau 8: Phát biểu nào sau đây là ĐÚNG về việc cài đặt môi trường làm việc cục bộ cho Dart?
+A. Luôn phải cài đặt riêng Dart SDK ngay cả khi đã cài Flutter SDK
+B. Nếu đã cài Flutter SDK thì KHÔNG cần cài đặt Dart SDK
+C. Dart chỉ có thể chạy trực tuyến trên trình duyệt, không thể cài cục bộ
+D. Bắt buộc phải cài đặt Android Studio mới chạy được Dart
+Cau 9: Công cụ trực tuyến chính thức giúp viết và chạy thử mã Dart trên trình duyệt mà không cần cài đặt là gì?
+A. DartStudio
+B. DartCode
+C. DartPad
+D. DartCloud
+Cau 10: Trong dòng lệnh của Dart SDK, lệnh nào dùng để phân tích tĩnh mã nguồn Dart trong một thư mục?
+A. dart check
+B. dart analyze
+C. dart test
+D. dart verify
+Cau 11: Trong Dart SDK, lệnh nào dùng để định dạng lại mã nguồn Dart theo đúng chuẩn?
+A. dart style
+B. dart lint
+C. dart format
+D. dart fix
+Cau 12: Lệnh `dart migrate` trong Dart SDK có chức năng gì?
+A. Di chuyển dự án sang thư mục mới
+B. Chuyển đổi dự án sang hỗ trợ null safety
+C. Nâng cấp phiên bản Flutter SDK
+D. Biên dịch mã Dart sang JavaScript
+Cau 13: Lệnh nào trong Dart SDK dùng để tạo tài liệu API dạng HTML từ các ghi chú tài liệu trong mã nguồn?
+A. dart doc
+B. dart html
+C. dart help
+D. dart info
+Cau 14: Để làm việc với các gói thư viện (packages) trong Dart qua dòng lệnh, ta sử dụng lệnh nào?
+A. dart pkg
+B. dart get
+C. dart pub
+D. dart install
+Cau 15: Những lệnh nào sau đây có sẵn trong tiện ích dòng lệnh Dart SDK? (Chọn 2 đáp án)
+A. dart fix (áp dụng sửa lỗi tự động cho mã nguồn)
+B. dart devtools (mở công cụ DevTools)
+C. dart build-apk (đóng gói file APK)
+D. dart deploy (triển khai trực tiếp lên server)
+Cau 16: Mỗi chương trình Dart bắt buộc phải có hàm nào để bắt đầu thực thi?
+A. start()
+B. init()
+C. run()
+D. main()
+Cau 17: Lệnh nào dùng để biên dịch tệp `hello.dart` thành một tập tin thực thi độc lập `hello.exe`?
+A. dart run exe hello.dart -o hello.exe
+B. dart compile exe hello.dart -o hello.exe
+C. dart build hello.dart -o hello.exe
+D. dart make exe hello.dart -o hello.exe
+Cau 18: Sau khi biên dịch tệp `hello.dart` bằng lệnh `dart compile aot-snapshot hello.dart`, ta dùng công cụ nào để thực thi môđun AOT đó?
+A. dart run
+B. dart vm
+C. dartaotruntime
+D. dart execute
+Cau 19: Môđun JIT được biên dịch từ lệnh `dart compile jit-snapshot hello.dart` được thực thi bằng lệnh nào?
+A. dart run
+B. dartaotruntime
+C. dart jit
+D. dart exec
+Cau 20: Lệnh nào dùng để biên dịch tệp mã nguồn `hello.dart` sang JavaScript?
+A. dart compile web hello.dart
+B. dart compile js hello.dart
+C. dart to-js hello.dart
+D. dart transpile js hello.dart
+Cau 21: Các cú pháp ghi chú (comment) nào sau đây được hỗ trợ trong Dart? (Chọn 2 đáp án)
+A. Ghi chú một dòng bằng //
+B. Ghi chú một dòng bằng #
+C. Ghi chú nhiều dòng bằng /* */
+D. Ghi chú nhiều dòng bằng <!-- -->
+Cau 22: Trong các kiểu dữ liệu cơ bản của Dart, kiểu `num` bao gồm hai kiểu dữ liệu con nào? (Chọn 2 đáp án)
+A. int
+B. float
+C. double
+D. decimal
+Cau 23: Quy ước đặt tên biến nào được khuyến nghị sử dụng trong Dart?
+A. snake_case
+B. UpperCamelCase
+C. lowerCamelCase
+D. kebab-case
+Cau 24: Từ khóa nào trong Dart dùng để khai báo biến với tính năng suy luận kiểu (type inference) mà không cần chỉ định kiểu tường minh?
+A. let
+B. var
+C. auto
+D. infer
+Cau 25: Sự khác biệt chính giữa từ khóa `const` và `final` khi khai báo hằng số trong Dart là gì?
+A. const dùng cho số, final dùng cho chuỗi
+B. const là hằng số tại thời điểm biên dịch, final là hằng số tại thời điểm thực thi
+C. const có thể gán lại giá trị một lần, final thì không
+D. final là hằng số tại thời điểm biên dịch, const là hằng số tại thời điểm thực thi
+Cau 26: Vì sao câu lệnh `final hoursSinceMidnight = DateTime.now().hour;` phải sử dụng `final` thay vì `const`?
+A. Vì kiểu trả về của `.hour` là `dynamic`
+B. Vì `DateTime.now().hour` chỉ được xác định giá trị tại thời điểm thực thi (runtime)
+C. Vì `const` không dùng được cho kiểu số nguyên `int`
+D. Vì `final` có hiệu năng biên dịch cao hơn `const`
+Cau 27: Điều gì xảy ra khi biên dịch đoạn mã sau: `var someNumber = 10; someNumber = 3.14159;`?
+A. Chạy bình thường, `someNumber` tự động chuyển sang kiểu `double`
+B. Chạy bình thường, giá trị `3.14159` bị làm tròn thành `3`
+C. Báo lỗi vì `someNumber` đã được suy luận là kiểu `int` và không thể đổi kiểu sang `double`
+D. Báo lỗi vì không dùng từ khóa `final`
+Cau 28: Từ khóa nào cho phép khai báo biến kiểu động trong Dart, có thể gán lại các giá trị thuộc nhiều kiểu dữ liệu khác nhau?
+A. var
+B. object
+C. dynamic
+D. any
+Cau 29: Xét đoạn mã: `const hourlyRate = 19.5; const hoursWorked = 10; const totalCost = hourlyRate * hoursWorked;`. Biến `totalCost` sẽ có kiểu dữ liệu là gì?
+A. int
+B. double
+C. num
+D. dynamic
+Cau 30: Với khai báo `num someNumber = 3;`, cách nào sau đây chuyển đổi `someNumber` sang kiểu `double` mà KHÔNG gây lỗi?
+A. final someDouble = someNumber as double;
+B. final someDouble = (double)someNumber;
+C. final someDouble = someNumber.toDouble();
+D. final someDouble = double(someNumber);
+Cau 31: Điều gì xảy ra khi thực thi đoạn mã `num someNumber = 3; final someDouble = someNumber as double;`?
+A. `someDouble` nhận giá trị `3.0`
+B. `someDouble` nhận giá trị `3`
+C. Gây lỗi vì `someNumber` đang giữ giá trị `int`, không thể ép kiểu trực tiếp bằng `as double`
+D. `someDouble` nhận giá trị `null`
+Cau 32: Những cách khai báo nào sau đây đảm bảo biến chắc chắn có kiểu `double`? (Chọn 2 đáp án)
+A. const wantADouble = 3;
+B. const double actuallyDouble = 3;
+C. const wantADouble = 3.0;
+D. var wantADouble = 3;
+Cau 33: Lớp nào trong Dart được dùng để xây dựng và ghép nối chuỗi thông qua phương thức `write()` và chuyển về chuỗi bằng `toString()`?
+A. StringBuilder
+B. StringBuffer
+C. StringWriter
+D. StringConcat
+Cau 34: Để nội suy (interpolation) một biểu thức như `oneThird.toStringAsFixed(3)` vào bên trong một chuỗi Dart, ta dùng cú pháp nào?
+A. $oneThird.toStringAsFixed(3)
+B. ${oneThird.toStringAsFixed(3)}
+C. #{oneThird.toStringAsFixed(3)}
+D. @(oneThird.toStringAsFixed(3))
+Cau 35: Cú pháp nào dùng để định nghĩa một chuỗi chứa nhiều dòng (multi-line string) trong Dart?
+A. Đặt trong cặp dấu nháy đơn `'...'`
+B. Đặt trong cặp ba dấu nháy đơn `'''...'''` hoặc ba dấu nháy kép `"""..."""`
+C. Đặt trong cặp dấu huyền `` `...` ``
+D. Đặt trong cặp dấu ngoặc vuông `[...]`
+Cau 36: Trong Dart, tiền tố `r` đặt trước chuỗi (ví dụ: `r'My name \n is $name.'`) có tác dụng gì?
+A. Tạo chuỗi chỉ đọc (read-only)
+B. Tạo chuỗi thô (raw string), không xử lý các ký tự thoát như `\n` và không nội suy biến
+C. Đảo ngược chuỗi (reverse string)
+D. Tự động xóa khoảng trắng thừa trong chuỗi
+Cau 37: Cú pháp đúng của toán tử điều kiện ba ngôi trong Dart là gì?
+A. (condition) : valueIfTrue ? valueIfFalse;
+B. (condition) ? valueIfTrue : valueIfFalse;
+C. if (condition) ? valueIfTrue : valueIfFalse;
+D. (condition) -> valueIfTrue : valueIfFalse;
+Cau 38: Trong câu lệnh `switch` của Dart, khi muốn hai nhánh `case 'cloudy'` và `case 'rainy'` thực thi chung một khối lệnh, ta viết như thế nào?
+A. case 'cloudy' || 'rainy':
+B. case 'cloudy', 'rainy':
+C. Đặt `case 'cloudy':` ngay phía trên `case 'rainy':` mà không có câu lệnh nào ở giữa
+D. Dùng từ khóa `continue` giữa hai nhánh `case`
+Cau 39: Cho kiểu liệt kê `enum Weather { sunny, snowy, cloudy, rainy }`. Cách truy cập hợp lệ một giá trị của enum này trong Dart là gì?
+A. Weather::cloudy
+B. Weather.cloudy
+C. Weather['cloudy']
+D. enum.cloudy
+Cau 40: Ngoài các vòng lặp `for`, `while`, `do-while` tương tự C, Dart hỗ trợ cấu trúc vòng lặp nào để duyệt trực tiếp các phần tử trong một tập hợp?
+A. foreach-in
+B. for-of
+C. for-in
+D. loop-in
+Cau 41: Với `const myNumbers = [1, 2, 3];`, những cách viết nào sau đây là hợp lệ khi dùng `forEach` để in từng phần tử? (Chọn 2 đáp án)
+A. myNumbers.forEach((number) => print(number));
+B. myNumbers.forEach((number) { print(number); });
+C. myNumbers.forEach(var number in print);
+D. myNumbers.forEach => print(number);
+Cau 42: Trong định nghĩa hàm `String compliment(int number) { return '$number is a very nice number.'; }`, từ khóa `String` ở đầu dòng biểu thị thành phần nào?
+A. Tên hàm (Function name)
+B. Kiểu tham số (Parameter type)
+C. Kiểu trả về (Return type)
+D. Giá trị trả về (Return value)
+Cau 43: Trong Dart, để khai báo tham số vị trí tùy chọn (optional positional parameter) trong hàm, ta đặt tham số trong cặp dấu nào?
+A. ()
+B. []
+C. {}
+D. <>
+Cau 44: Cho hàm `bool withinTolerance(int value, [int min = 0, int max = 10]) { return min <= value && value <= max; }`. Kết quả khi gọi `withinTolerance(5)` và `withinTolerance(15)` lần lượt là gì?
+A. true và false
+B. false và true
+C. true và true
+D. Lỗi biên dịch vì thiếu tham số `min` và `max`
+Cau 45: Để khai báo tham số có tên (named parameter) trong hàm Dart, ta đặt các tham số đó trong cặp dấu nào?
+A. ()
+B. []
+C. {}
+D. <>
+Cau 46: Phát biểu nào sau đây là ĐÚNG về tham số có tên (named parameter) trong Dart? (Chọn 2 đáp án)
+A. Mặc định là tham số tùy chọn
+B. Bắt buộc phải truyền theo đúng thứ tự đã khai báo
+C. Khi gọi hàm có thể truyền các tham số có tên theo bất kỳ thứ tự nào
+D. Không thể gán giá trị mặc định cho tham số có tên
+Cau 47: Từ khóa nào được dùng để chỉ định một tham số có tên (named parameter) là bắt buộc phải truyền khi gọi hàm?
+A. mandatory
+B. must
+C. required
+D. final
+Cau 48: Khái niệm "hàm trong Dart là công dân hạng nhất (first-class citizen)" thể hiện qua những đặc điểm nào? (Chọn 2 đáp án)
+A. Có thể gán hàm vào một biến
+B. Có thể truyền hàm như tham số cho hàm khác hoặc trả về hàm từ hàm khác
+C. Mọi hàm đều bắt buộc phải có kiểu trả về khác `void`
+D. Hàm không thể được định nghĩa bên trong một hàm khác
+Cau 49: Khái niệm nào chỉ một hàm đi kèm với giá trị của các biến nằm trong phạm vi (scope) mà nó được định nghĩa (như hàm `incrementCounter` giữ lại biến `counter` bên trong `countingFunction`)?
+A. Hàm đệ quy (Recursion)
+B. Bao đóng (Closure)
+C. Hàm thuần túy (Pure function)
+D. Quá tải hàm (Overloading)
+Cau 50: Khi thân hàm chỉ có một dòng lệnh biểu thức duy nhất, ta có thể viết rút gọn bằng ký pháp mũi tên (arrow syntax) nào sau đây?
+A. final multiply = (int a, int b) -> a * b;
+B. final multiply = (int a, int b) => a * b;
+C. final multiply = (int a, int b) :: a * b;
+D. final multiply = (int a, int b) => { return a * b; };
+
+DAP AN
+1. B
+2. C
+3. A
+4. B
+5. A,B
+6. A,C
+7. B,C
+8. B
+9. C
+10. B
+11. C
+12. B
+13. A
+14. C
+15. A,B
+16. D
+17. B
+18. C
+19. A
+20. B
+21. A,C
+22. A,C
+23. C
+24. B
+25. B
+26. B
+27. C
+28. C
+29. B
+30. C
+31. C
+32. B,C
+33. B
+34. B
+35. B
+36. B
+37. B
+38. C
+39. B
+40. C
+41. A,B
+42. C
+43. B
+44. A
+45. C
+46. A,C
+47. C
+48. A,B
+49. B
+50. B

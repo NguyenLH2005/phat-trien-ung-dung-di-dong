@@ -1,0 +1,302 @@
+Cau 1: Trong hệ thống phân cấp lớp của Dart, mọi lớp đều mặc định kế thừa từ lớp gốc nào?
+A. Base
+B. Root
+C. Object
+D. Dynamic
+Cau 2: Từ khóa nào được dùng để khai báo lớp `Student` thừa kế từ lớp `Person`?
+A. inherits
+B. extends
+C. implements
+D. super
+Cau 3: Trong Dart 2.17, cú pháp tham số `super` nào sau đây cho phép viết gọn hàm xây dựng của lớp con `Student` chuyển tiếp tham số lên lớp cha `Person`?
+A. Student(super.givenName, super.surname);
+B. Student(this.givenName, this.surname) : super();
+C. Student(givenName, surname) => super;
+D. Student.super(givenName, surname);
+Cau 4: Cho sơ đồ thừa kế: `Object -> Person -> Student -> SchoolBandMember` và `Student -> StudentAthlete`. Với `final jessie = SchoolBandMember('Jessie', 'Jones');`, các biểu thức nào sau đây trả về `true`? (Chọn 2 đáp án)
+A. jessie is Person
+B. jessie is! StudentAthlete
+C. jessie is StudentAthlete
+D. jessie is! Object
+Cau 5: Trong lớp `StudentAthlete`, biểu thức `grades.every((grade) => grade != Grade.F)` trả về `true` khi nào?
+A. Khi có ít nhất một môn khác điểm F
+B. Khi tất cả các điểm trong `grades` đều khác `Grade.F`
+C. Khi tất cả các điểm đều là `Grade.F`
+D. Khi danh sách `grades` có ít nhất 1 điểm A
+Cau 6: Theo nguyên lý thiết kế trong slide, vì sao nên ưu tiên sử dụng quan hệ hợp thành (composition) thay vì quan hệ thừa kế (inheritance)? (Chọn 2 đáp án)
+A. Các lớp trong thừa kế có mối quan hệ chặt chẽ với nhau, gây khó khăn cho việc thay đổi
+B. Hợp thành giải quyết linh hoạt trường hợp một đối tượng đóng nhiều vai trò cùng lúc (như `Student` có `List<Role>? roles`)
+C. Dart không hỗ trợ kế thừa nhiều cấp
+D. Hợp thành luôn chạy nhanh hơn thừa kế 10 lần
+Cau 7: Từ khóa nào dùng để định nghĩa một lớp trừu tượng trong Dart?
+A. interface
+B. virtual
+C. abstract
+D. base
+Cau 8: Điều gì xảy ra khi thực thi câu lệnh `final animal = Animal();` nếu `Animal` là một `abstract class` không có factory constructor?
+A. Tạo ra một đối tượng `Animal` rỗng
+B. Báo lỗi biên dịch vì không thể khởi tạo trực tiếp thể hiện từ lớp trừu tượng
+C. Tự động tạo đối tượng của lớp con đầu tiên
+D. Trả về giá trị `null`
+Cau 9: Trong `abstract class Animal`, các phương thức `void eat();` và `void move();` không có phần thân `{}` được gọi là phương thức trừu tượng. Khi lớp `Platypus extends Animal`, điều gì là bắt buộc?
+A. Phải cài đặt (override) lại cả hai phương thức `eat()` và `move()`
+B. Không cần cài đặt lại nếu không sử dụng
+C. Chỉ cần cài đặt một trong hai phương thức
+D. Phải khai báo `Platypus` là `static`
+Cau 10: Trong Dart, để cài đặt giao diện (interface), ngôn ngữ sử dụng cấu trúc nào và từ khóa nào ở lớp cài đặt?
+A. `interface class` và `extends`
+B. `abstract class` và `implements`
+C. `protocol` và `uses`
+D. `mixin` và `with`
+Cau 11: Sự khác biệt cốt lõi giữa `class SomeClass extends AnotherClass` và `class SomeClass implements AnotherClass` là gì? (Chọn 2 đáp án)
+A. Dùng `extends`, `SomeClass` có thể truy xuất và tái sử dụng các logic, biến có sẵn trong `AnotherClass`
+B. Dùng `implements`, `SomeClass` bắt buộc phải cài đặt lại tất cả các phương thức và thuộc tính của `AnotherClass`
+C. Dùng `extends`, `SomeClass` phải cài đặt lại toàn bộ phương thức kể cả phương thức đã có thân
+D. Dùng `implements`, `SomeClass` tự động thừa hưởng toàn bộ giá trị biến của `AnotherClass`
+Cau 12: Xét giao diện `abstract class DataRepository { factory DataRepository() => FakeWebServer(); double? fetchTemperature(String city); }`. Việc thêm factory constructor vào `abstract class` giúp ích gì?
+A. Cho phép gọi `final repository = DataRepository();` mà vẫn trả về một đối tượng cụ thể (`FakeWebServer`) cài đặt giao diện đó
+B. Biến `DataRepository` thành lớp thường
+C. Bỏ qua việc cài đặt `fetchTemperature`
+D. Cho phép tạo đối tượng mà không cần lớp `FakeWebServer`
+Cau 13: Tính năng nào trong Dart cho phép tái sử dụng mã nguồn giữa nhiều lớp mà không cần dùng đến quan hệ thừa kế cha-con?
+A. Enum
+B. Mixin
+C. Getter
+D. Initializer list
+Cau 14: Hai từ khóa dùng để định nghĩa và áp dụng một mixin vào lớp trong Dart lần lượt là gì?
+A. `mixin` và `with`
+B. `trait` và `uses`
+C. `abstract` và `implements`
+D. `extension` và `on`
+Cau 15: Trong khai báo `class Robin extends Bird with EggLayer, Flyer {}`, lớp `Robin` đang sử dụng điều gì?
+A. Đa thừa kế từ 3 lớp
+B. Kế thừa lớp `Bird` và kết hợp hai mixin `EggLayer`, `Flyer`
+C. Cài đặt 2 giao diện và 1 mixin
+D. Mở rộng 2 phương thức từ lớp `Bird`
+Cau 16: Tính năng phương thức mở rộng (extension method) trong Dart dùng để làm gì?
+A. Tạo lớp con kế thừa từ lớp có sẵn
+B. Thêm chức năng (phương thức, getter...) vào các lớp sẵn có (như `String`) mà không cần sửa đổi mã nguồn lớp đó
+C. Ghi đè các toán tử của lớp `Object`
+D. Tăng tốc độ biên dịch AOT
+Cau 17: Cú pháp đúng để định nghĩa một extension method thêm getter `encoded` cho lớp `String` trong Dart là gì?
+A. extend String { String get encoded => ... }
+B. extension on String { String get encoded => ... }
+C. class String extension { String get encoded => ... }
+D. mixin on String { String get encoded => ... }
+Cau 18: Trong ví dụ `extension on String` mã hóa chuỗi `'abc'` thành `'bcd'`, thuộc tính nào của `String` được duyệt qua để lấy mã Unicode (code point) của từng ký tự?
+A. chars
+B. bytes
+C. runes
+D. codes
+Cau 19: Phân biệt đúng giữa song song (parallelism) và cạnh tranh (concurrency) là gì? (Chọn 2 đáp án)
+A. Song song (parallelism): nhiều tác vụ chạy tại cùng một thời điểm trên nhiều bộ xử lý/core CPU
+B. Cạnh tranh (concurrency): nhiều tác vụ chạy luân phiên trên cùng một CPU đơn
+C. Song song chỉ chạy trên một CPU đơn
+D. Cạnh tranh bắt buộc phải có từ 2 core CPU trở lên
+Cau 20: Về mô hình luồng thực thi, phát biểu nào sau đây là ĐÚNG về Dart? (Chọn 2 đáp án)
+A. Dart là một ngôn ngữ đơn luồng (single-threaded)
+B. Luồng thực thi của Dart chạy trong một `isolate` và mỗi `isolate` có vùng nhớ được cấp phát riêng
+C. Dart mặc định chia sẻ trực tiếp bộ nhớ giữa tất cả các luồng như Java
+D. Mỗi chương trình Dart không thể chạy bất đồng bộ
+Cau 21: Flutter cần cập nhật giao diện người dùng (UI) ở tần số 60 lần/giây (60 fps). Thời gian dành để cập nhật UI cho mỗi khung hình (frame) là khoảng bao nhiêu?
+A. 100ms
+B. 60ms
+C. 16ms
+D. 1ms
+Cau 22: Sự khác biệt giữa mã lệnh đồng bộ (synchronous) và bất đồng bộ (asynchronous) là gì?
+A. Mã đồng bộ thực thi từng chỉ thị theo thứ tự nối tiếp; mã bất đồng bộ cho phép lập lịch biểu một số tác vụ để thực thi trong tương lai
+B. Mã bất đồng bộ luôn chạy trên nhiều CPU cùng lúc
+C. Mã đồng bộ không thể gọi hàm khác
+D. Mã bất đồng bộ không thể trả về giá trị
+Cau 23: Cơ chế nào được Dart sử dụng để quản lý và thực thi các tác vụ đã được trì hoãn trước đó trong lập trình bất đồng bộ?
+A. Thread pool
+B. Vòng lặp sự kiện (Event loop)
+C. Garbage collector
+D. Call stack only
+Cau 24: Kiểu dữ liệu `Future<T>` trong Dart tương tự với kiểu dữ liệu nào trong JavaScript?
+A. Observable
+B. Promise
+C. AsyncTask
+D. Thread
+Cau 25: Một đối tượng kiểu `Future<T>` đại diện cho điều gì?
+A. Một chuỗi giá trị liên tục đến trong tương lai
+B. Kết quả của một tác vụ bất đồng bộ sẽ có trong tương lai
+C. Một biến cục bộ có thể mang giá trị `null`
+D. Một tiến trình hệ điều hành
+Cau 26: Ba trạng thái có thể có của một đối tượng kiểu `Future` là gì?
+A. Đang chạy, Tạm dừng, Đã hủy
+B. Chưa hoàn thành, Hoàn thành với một giá trị, Hoàn thành với một lỗi
+C. Khởi tạo, Đang chờ, Kết thúc
+D. Null, Valid, Invalid
+Cau 27: Hai cách chính để lấy kết quả từ một đối tượng `Future` đã hoàn thành trong Dart là gì? (Chọn 2 đáp án)
+A. Dùng callback (như `.then()`, `.catchError()`)
+B. Dùng từ khóa `async` - `await`
+C. Dùng toán tử `..`
+D. Dùng từ khóa `yield`
+Cau 28: Khi sử dụng `async`-`await` để làm việc với `Future`, ta xử lý lỗi (ngoại lệ) bằng cấu trúc nào?
+A. if-else
+B. try-catch
+C. switch-case
+D. assert
+Cau 29: Trong một dự án Dart, tập tin nào khai báo danh sách các gói phụ thuộc (dependencies) và lệnh nào dùng để tải các gói đó về?
+A. `package.json` và `dart install`
+B. `pubspec.yaml` và `dart pub get`
+C. `build.gradle` và `dart sync`
+D. `dart.config` và `dart fetch`
+Cau 30: Sự khác biệt chính giữa `Future<T>` và `Stream<T>` trong Dart là gì?
+A. `Future<T>` đại diện cho một giá trị đơn trong tương lai, còn `Stream<T>` đại diện cho nhiều giá trị sẽ đến trong tương lai
+B. `Stream<T>` chỉ chạy đồng bộ
+C. `Future<T>` dùng để đọc file lớn tốt hơn `Stream<T>`
+D. `Stream<T>` không hỗ trợ xử lý lỗi
+Cau 31: Khi cần đọc một tập tin có kích thước rất lớn, tại sao nên dùng `Stream` với phương thức `openRead()`?
+A. Vì `openRead()` tải toàn bộ tập tin vào RAM cùng một lúc
+B. Vì `openRead()` đọc tập tin theo từng phân khúc (chunk), tránh làm tràn bộ nhớ
+C. Vì `openRead()` tự động nén tập tin trước khi đọc
+D. Vì `Future` không thể đọc tập tin văn bản
+Cau 32: Để xử lý lỗi khi làm việc với `Stream`, Dart hỗ trợ những cách nào được đề cập trong slide? (Chọn 2 đáp án)
+A. Dùng callback (ví dụ `onError`)
+B. Dùng khối lệnh `try-catch` (với `await for`)
+C. Dùng toán tử `??`
+D. Dùng từ khóa `late`
+Cau 33: Khi không còn cần nhận dữ liệu từ một `Stream` nữa, ta nên làm gì để tránh rò rỉ tài nguyên?
+A. Xóa biến `Stream` thành `null`
+B. Hủy lắng nghe (cancel subscription) stream đó
+C. Khởi động lại ứng dụng
+D. Gọi hàm `main()` lần nữa
+Cau 34: Những thao tác nào sau đây có thể thực hiện với `Stream<T>` trong Dart? (Chọn 2 đáp án)
+A. Biến đổi stream (transform)
+B. Tạo một stream phát sinh sự kiện định kỳ theo thời gian
+C. Truy xuất trực tiếp phần tử thứ 5 bằng `stream[5]`
+D. Ép kiểu trực tiếp `Stream<int>` thành `int` bằng `as int`
+Cau 35: Để thực thi các mã lệnh thực sự song song (trên nhiều nhân CPU) trong Dart, ta sử dụng cơ chế nào?
+A. Event loop đơn lẻ
+B. Tạo thêm các `Isolate` mới
+C. Dùng từ khóa `async`
+D. Dùng `Future.delayed`
+Cau 36: Điểm khác biệt lớn nhất giữa `Isolate` trong Dart so với `Thread` thông thường (như trong Java/C++) là gì?
+A. Các `Isolate` không chia sẻ bộ nhớ với nhau
+B. Các `Isolate` chia sẻ chung một vùng nhớ heap duy nhất
+C. `Isolate` không thể chạy song song trên CPU đa nhân
+D. `Isolate` không thể giao tiếp với nhau
+Cau 37: Các `Isolate` trong Dart giao tiếp và trao đổi dữ liệu với nhau bằng cơ chế nào?
+A. Biến toàn cục (Global variables)
+B. Truyền thông điệp (Message passing)
+C. Bộ nhớ dùng chung (Shared memory)
+D. Ghi trực tiếp vào thanh ghi CPU
+Cau 38: Việc truyền thông điệp giữa các `Isolate` diễn ra thông qua hai thành phần nào? (Chọn 2 đáp án)
+A. Cổng gửi (SendPort)
+B. Cổng nhận (ReceivePort)
+C. Cổng mạng (SocketPort)
+D. Cổng bộ nhớ (MemoryPort)
+Cau 39: Khi một `Isolate` con hoàn thành tác vụ tính toán nặng và muốn trả kết quả về cho `Isolate` chính, nó sử dụng đối tượng nào?
+A. Cổng gửi (SendPort)
+B. Biến `static`
+C. Hàm `print()`
+D. `StringBuffer`
+Cau 40: Trong quy trình chạy mã song song với `Isolate`, hai bước cơ bản ở `Isolate` chính là gì?
+A. Tạo `Isolate` và lắng nghe thông điệp từ cổng nhận
+B. Khóa bộ nhớ (mutex lock) và đọc biến toàn cục
+C. Dừng event loop và gọi hàm đồng bộ
+D. Biên dịch lại mã nguồn sang JavaScript
+Cau 41: Trong lớp trừu tượng `Animal`, thuộc tính `$runtimeType` bên trong `toString()` trả về giá trị gì khi gọi trên đối tượng `Platypus`?
+A. Luôn trả về `"Animal"`
+B. Trả về tên kiểu thực tế của đối tượng tại thời điểm chạy (là `Platypus`)
+C. Trả về `"Object"`
+D. Trả về địa chỉ ô nhớ của đối tượng
+Cau 42: Trong ví dụ về `extends` và `implements` với `class AnotherClass { int myField = 42; void myMethod() => print(myField); }`, nếu `class SomeClass extends AnotherClass {}` thì `SomeClass().myField` có giá trị là bao nhiêu?
+A. 0
+B. 42
+C. null
+D. Lỗi biên dịch
+Cau 43: Tiếp tục câu trên, nếu viết `class SomeClass implements AnotherClass {}` mà không viết gì bên trong thân lớp `SomeClass`, điều gì xảy ra?
+A. `SomeClass` tự động có `myField = 42`
+B. Báo lỗi biên dịch vì `SomeClass` chưa cài đặt lại `myField` và `myMethod()`
+C. `SomeClass` tự động trở thành lớp trừu tượng
+D. `myField` mặc định bằng `0`
+Cau 44: Trong Dart, một lớp thông thường có thể được sử dụng như một mixin không?
+A. Không bao giờ
+B. Có, các lớp có thể được sử dụng như một mixin (theo nội dung slide 96)
+C. Chỉ các lớp `abstract` mới dùng được như mixin
+D. Chỉ lớp `Object` mới dùng được như mixin
+Cau 45: Trong lớp `extension on String`, phương thức hỗ trợ `_code(int step)` bắt đầu bằng dấu gạch dưới `_` có ý nghĩa gì?
+A. Là phương thức công khai dùng chung toàn dự án
+B. Là phương thức private chỉ dùng nội bộ trong tập tin/thư viện chứa extension đó
+C. Là phương thức bất đồng bộ
+D. Là hàm xây dựng của extension
+Cau 46: Tại sao việc thực thi một tác vụ tính toán quá nặng (tốn hơn 16ms) đồng bộ trên luồng chính của Flutter lại gây vấn đề?
+A. Làm gián đoạn việc cập nhật UI 60 khung hình/giây, gây giật/khựng giao diện
+B. Làm tắt nguồn thiết bị
+C. Xóa sạch dữ liệu trong `pubspec.yaml`
+D. Chuyển ứng dụng từ AOT sang JIT
+Cau 47: Trong `Future<T>`, nếu tác vụ bất đồng bộ gặp sự cố (như mất kết nối mạng khi tải dữ liệu), `Future` sẽ chuyển sang trạng thái nào?
+A. Chưa hoàn thành mãi mãi
+B. Hoàn thành với một lỗi (Completed with an error)
+C. Hoàn thành với giá trị `0`
+D. Tự động khởi động lại ứng dụng
+Cau 48: Khi một hàm sử dụng từ khóa `await` bên trong thân hàm để chờ kết quả từ `Future`, hàm đó bắt buộc phải có từ khóa nào ở phần khai báo?
+A. sync
+B. async
+C. future
+D. isolate
+Cau 49: Trong ví dụ `extension on String`, khi `original = 'I like extensions!'`, gọi `secret = original.encoded` (dịch mã ký tự `+1`) rồi gọi `revealed = secret.decoded` (dịch mã ký tự `-1`) thì `revealed` có giá trị là gì?
+A. 'I like extensions!'
+B. 'J!mjlf!fyufotjpot"'
+C. ''
+D. Lỗi biên dịch
+Cau 50: Khái niệm nào sau đây thường được dùng như một từ đồng nghĩa với giao diện (interface) để miêu tả cách hai bên giao tiếp với nhau?
+A. Giao thức (Protocol)
+B. Bao đóng (Closure)
+C. Vòng lặp sự kiện (Event loop)
+D. Suy luận kiểu (Type inference)
+
+DAP AN
+1. C
+2. B
+3. A
+4. A,B
+5. B
+6. A,B
+7. C
+8. B
+9. A
+10. B
+11. A,B
+12. A
+13. B
+14. A
+15. B
+16. B
+17. B
+18. C
+19. A,B
+20. A,B
+21. C
+22. A
+23. B
+24. B
+25. B
+26. B
+27. A,B
+28. B
+29. B
+30. A
+31. B
+32. A,B
+33. B
+34. A,B
+35. B
+36. A
+37. B
+38. A,B
+39. A
+40. A
+41. B
+42. B
+43. B
+44. B
+45. B
+46. A
+47. B
+48. B
+49. A
+50. A

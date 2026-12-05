@@ -1,0 +1,302 @@
+Cau 1: Công thức $UI = f(state)$ ở Slide 53 thể hiện tư tưởng cốt lõi nào của Flutter?
+A. Giao diện người dùng (UI) là kết quả của một hàm (`build`) dựa trên trạng thái (`state`) hiện tại của ứng dụng
+B. Trạng thái được tính toán ngược từ giao diện người dùng
+C. Giao diện không bao giờ thay đổi khi trạng thái thay đổi
+D. Mỗi trạng thái chỉ được vẽ bằng một hàm toán học duy nhất
+Cau 2: Vì lý do hiệu năng, Flutter quản lý và xây dựng giao diện nhờ vào ba cấu trúc dạng cây nào cùng lúc?
+A. Cây DOM, Cây CSS, Cây Render
+B. Cây Widget, Cây Element, Cây RenderObject
+C. Cây State, Cây Context, Cây Layout
+D. Cây Dart, Cây Native, Cây GPU
+Cau 3: Trong ba cây của Flutter, vai trò chính của Cây Widget (Widget Tree) là gì? (Chọn 2 đáp án)
+A. Là API công khai của Flutter, chứa bản vẽ thiết kế và thông tin cấu hình cho UI
+B. Bất biến (immutable), chi phí tạo/hủy nhỏ; khi có thay đổi thì phải tạo mới
+C. Trực tiếp vẽ pixel lên màn hình và xử lý hit-testing
+D. Quản lý vòng đời của RenderObject
+Cau 4: Vai trò chính của Cây RenderObject (RenderObject Tree) trong Flutter là gì? (Chọn 2 đáp án)
+A. Chịu trách nhiệm tính kích thước, vẽ (paint), định bố cục cho widget con và xử lý tương tác người dùng (input, hit-testing)
+B. Có thể thay đổi cấu hình (mutable), chi phí khởi tạo lớn nên được tái sử dụng khi có thể
+C. Luôn bị hủy và tạo mới hoàn toàn sau mỗi lần gọi `setState`
+D. Chỉ dùng để lưu trữ tham số truyền vào constructor
+Cau 5: Vai trò chính của Cây Element (Element Tree) trong Flutter là gì?
+A. Quản lý vòng đời, lưu giữ tham chiếu đến cả Widget (cấu hình hiện thời) và RenderObject tương ứng
+B. Chỉ dùng để biên dịch mã Dart
+C. Thay thế hoàn toàn cho `StatelessWidget`
+D. Vẽ trực tiếp hình ảnh lên GPU
+Cau 6: Khi một đối tượng widget mới được tạo ra do trạng thái thay đổi, Flutter dựa vào điều kiện nào để quyết định cập nhật lại Element cũ (tái sử dụng RenderObject) thay vì tạo mới?
+A. Widget mới có cùng tên biến với widget cũ
+B. Widget mới có cùng kiểu (type) và cùng `key` với widget cũ
+C. Widget mới có cùng màu sắc với widget cũ
+D. Widget mới không có widget con nào
+Cau 7: Nhà phát triển có thể tương tác với đối tượng `Element` của một widget thông qua giao diện nào được truyền vào phương thức `build`?
+A. RenderContext
+B. BuildContext
+C. ElementHandle
+D. WidgetState
+Cau 8: Ba loại widget chính trong Flutter được phân loại ở Slide 61 là gì?
+A. ContainerWidget, LayoutWidget, ScrollWidget
+B. StatelessWidget, StatefulWidget, InheritedWidget
+C. MaterialWidget, CupertinoWidget, BasicWidget
+D. SyncWidget, AsyncWidget, StreamWidget
+Cau 9: Phát biểu nào sau đây là ĐÚNG về tính bất biến (immutability) của tất cả các loại widget (kể cả `StatefulWidget`)?
+A. Chỉ `StatelessWidget` là bất biến, còn `StatefulWidget` là khả biến (mutable)
+B. Tất cả các widget đều bất biến (immutable); đối với `StatefulWidget`, trạng thái thay đổi được lưu trong đối tượng `State` riêng và được quản lý bởi `Element` của widget
+C. Không có widget nào trong Flutter là bất biến
+D. `InheritedWidget` là loại widget duy nhất bất biến
+Cau 10: Phương thức `build(BuildContext context)` của một `StatelessWidget` được gọi lại trong những trường hợp nào sau đây? (Chọn 2 đáp án)
+A. Khi widget được chèn vào cây widget lần đầu tiên hoặc widget cha thay đổi cấu hình của nó
+B. Khi `InheritedWidget` mà widget phụ thuộc vào (như `Theme.of(context)`, `MediaQuery.of(context)`) thay đổi
+C. Khi gọi `setState()` trực tiếp bên trong `StatelessWidget`
+D. Tự động gọi lại sau mỗi 1 giây kể cả khi không có gì thay đổi
+Cau 11: Trong vòng đời của `StatefulWidget` (Slide 63–64), khi widget được tái tạo mới do thay đổi cấu hình, điều gì xảy ra với đối tượng `State` của nó?
+A. Đối tượng `State` luôn bị xóa và tạo lại từ đầu
+B. Trạng thái (`State`) được quản lý bởi `Element` (`BuildContext`) và được bảo tồn qua các lần widget được tái tạo
+C. Trạng thái được chuyển sang `StatelessWidget`
+D. Trạng thái được lưu tự động xuống ổ cứng
+Cau 12: Thứ tự gọi các phương thức vòng đời ban đầu khi một `StatefulWidget` được gắn vào cây lần đầu tiên (Slide 64) là gì?
+A. `build` -> `initState` -> `didChangeDependencies`
+B. `createState` -> `initState` -> `didChangeDependencies` -> `build`
+C. `initState` -> `createState` -> `build` -> `didChangeDependencies`
+D. `didChangeDependencies` -> `initState` -> `build`
+Cau 13: Thuộc tính `mounted` của lớp `State` có giá trị `true` khi nào và chuyển sang `false` khi nào (Slide 64)?
+A. `mounted = true` khi `BuildContext` được gán (trước `initState`); `mounted = false` sau khi `dispose` được gọi
+B. `mounted = true` chỉ khi đang chạy `build`; `mounted = false` sau khi `build` kết thúc
+C. `mounted = true` sau khi `deactivate`; `mounted = false` khi `initState`
+D. `mounted` luôn bằng `true` suốt vòng đời ứng dụng
+Cau 14: Phát biểu nào sau đây là ĐÚNG về phương thức `initState()` của `StatefulWidget` (Slide 65)? (Chọn 2 đáp án)
+A. Được gọi một lần duy nhất khi đối tượng `State` của widget được tạo, dùng để khởi tạo các trạng thái
+B. Tại thời điểm chạy `initState()`, `BuildContext` chưa sẵn dùng hoàn toàn (ví dụ chưa thể gọi trực tiếp `Theme.of(context)`)
+C. Được gọi lại mỗi khi `setState()` thực thi
+D. Không cần gọi `super.initState()` bên trong
+Cau 15: Trong ví dụ Slide 65, để sử dụng `context` an toàn ngay sau khi khung hình đầu tiên hoàn tất từ bên trong `initState()`, đoạn mã dùng cơ chế nào?
+A. `WidgetsBinding.instance.endOfFrame.then((_) { if (mounted) { ... } });`
+B. `Future.delayed(Duration.zero)` không cần kiểm tra `mounted`
+C. Gọi trực tiếp `build(context)` trong `initState()`
+D. Dùng `dispose()` để gọi `context`
+Cau 16: Phương thức `didChangeDependencies()` trong vòng đời `StatefulWidget` (Slide 66) có đặc điểm gì? (Chọn 2 đáp án)
+A. Được gọi ngay sau `initState()` và mỗi khi `InheritedWidget` phụ thuộc (như `Theme.of()`, `MediaQuery.of()`) thay đổi
+B. Có thể được gọi nhiều hơn một lần trong vòng đời widget
+C. Chỉ được gọi đúng một lần duy nhất
+D. Được gọi khi widget bị xóa khỏi cây
+Cau 17: Tại sao KHÔNG nên thực hiện các phép tính toán nặng hoặc phức tạp bên trong phương thức `build(BuildContext context)` (Slide 66)?
+A. Vì `build` không hỗ trợ vòng lặp `for`
+B. Vì `build` được gọi rất thường xuyên (ngay sau `didChangeDependencies` và mỗi khi gọi `setState`), nên cần thực thi nhanh để đảm bảo tốc độ khung hình mượt mà
+C. Vì `build` chạy trên luồng nền (Isolate phụ)
+D. Vì trình biên dịch Dart cấm tính toán số học trong `build`
+Cau 18: Khi gọi `setState()` trong `StatefulWidget`, cơ chế bên trong của Flutter diễn ra như thế nào (Slide 66, 72)?
+A. Framework đánh dấu `Element` của widget là `dirty` (`dirty = true`) và kích hoạt lại phương thức `build` để tái tạo cây widget con từ trên xuống
+B. Framework khởi động lại toàn bộ ứng dụng từ hàm `main()`
+C. Framework xóa toàn bộ `RenderObject` của toàn ứng dụng
+D. Framework tạm dừng vòng lặp sự kiện trong 16ms
+Cau 19: Phương thức `void didUpdateWidget(covariant T oldWidget)` được gọi khi nào (Slide 67)?
+A. Khi widget bị xóa vĩnh viễn khỏi cây
+B. Khi cấu hình của widget cha truyền xuống widget này thay đổi (cấu hình cũ được đưa vào tham số `oldWidget`)
+C. Chỉ khi người dùng xoay màn hình
+D. Trước khi `initState()` chạy
+Cau 20: Hai phương thức nào được gọi ở giai đoạn cuối khi một `StatefulWidget` bị gỡ bỏ khỏi cây widget (Slide 64, 67)?
+A. `pause()` và `stop()`
+B. `deactivate()` và `dispose()`
+C. `clear()` và `delete()`
+D. `unmount()` và `destroy()`
+Cau 21: Mục đích chính của phương thức `dispose()` trong `StatefulWidget` là gì?
+A. Khởi tạo các biến trạng thái ban đầu
+B. Dọn dẹp trạng thái, hủy lắng nghe stream/controller và giải phóng tài nguyên khi widget bị xóa bỏ khỏi cây
+C. Vẽ lại giao diện lần cuối cùng
+D. Cập nhật `ThemeData` cho ứng dụng
+Cau 22: Trong ví dụ chuyển `RestaurantLandscapeCard` sang `StatefulWidget` (Slide 70), khi nhấn vào `IconButton` yêu thích, `setState(() { _isFavorited = !_isFavorited; })` sẽ làm đổi biểu tượng giữa hai icon nào?
+A. `Icons.star` và `Icons.star_border`
+B. `Icons.favorite` và `Icons.favorite_border`
+C. `Icons.thumb_up` và `Icons.thumb_down`
+D. `Icons.check` và `Icons.close`
+Cau 23: Sau khi `RestaurantLandscapeCard` chạy lại `build()` do `_isFavorited` đổi từ `false` sang `true` (Slide 73), Flutter cập nhật màn hình như thế nào?
+A. So sánh cây mới và cây cũ theo kiểu và key -> cập nhật `Element` của `Icon` trỏ sang widget `Icon` mới -> `RenderObject` vẽ lại icon mới trên màn hình
+B. Tạo lại toàn bộ `Element` từ gốc `MaterialApp`
+C. Không cập nhật `Element`, chỉ sửa trực tiếp thuộc tính trong `Widget` cũ
+D. Xóa `RestaurantLandscapeCard` khỏi danh sách
+Cau 24: Để đạt tốc độ khung hình mượt mà 60 fps (hoặc 120 fps trên thiết bị hỗ trợ), mỗi frame ở mức 60 fps chỉ có xấp xỉ bao nhiêu thời gian để vẽ (Slide 74)?
+A. 60ms
+B. 32ms
+C. 16ms
+D. 100ms
+Cau 25: Những kỹ thuật nào sau đây giúp cải thiện hiệu năng khi làm việc với `StatefulWidget` (Slide 75)? (Chọn 2 đáp án)
+A. Đánh dấu các widget là `const` khi có thể, và ưu tiên định nghĩa widget dạng lớp thay vì hàm `buildXXX()`
+B. Tách nhỏ `StatefulWidget` để giới hạn phạm vi tái xây dựng, hoặc lưu widget không đổi trong thuộc tính `final`
+C. Gọi `setState()` ở widget gốc `MyApp` cho mọi thay đổi nhỏ
+D. Tránh sử dụng từ khóa `const` ở tất cả các widget
+Cau 26: Ngoài việc dùng `const` và tách nhỏ `StatefulWidget`, Slide 75 đề xuất dùng nhóm widget nào thay vì `setState` để chỉ cập nhật lại đúng những thành phần giao diện cần thiết?
+A. Các widget `*Builder` (như `FutureBuilder`, `StreamBuilder`, `ValueListenableBuilder`...)
+B. Các widget `*Clip`
+C. Các widget `*Route`
+D. Các widget `*App`
+Cau 27: Tại sao việc truyền dữ liệu bằng tham số qua nhiều tầng widget từ tổ tiên xuống widget con nằm sâu trong cây (Kịch bản 1 - Slide 76) lại bất tiện?
+A. Vì Dart chỉ cho phép truyền tối đa 2 tham số vào constructor
+B. Vì mã nguồn trở nên rườm rà khi các widget trung gian không cần dữ liệu đó vẫn phải nhận và truyền tiếp
+C. Vì Flutter không cho phép truyền tham số qua quá 3 cấp widget
+D. Vì làm ứng dụng không thể chạy trên iOS
+Cau 28: Widget nào trong Flutter cho phép các widget hậu duệ ở bất kỳ độ sâu nào trong cây có thể truy xuất trực tiếp dữ liệu từ widget tổ tiên mà không cần truyền qua từng cấp trung gian (Slide 76)?
+A. StatelessWidget
+B. StatefulWidget
+C. InheritedWidget
+D. PositionedWidget
+Cau 29: Theo Slide 76, trong thực tế nhà phát triển thường sử dụng `InheritedWidget` theo cách nào?
+A. Luôn tự viết tay lớp kế thừa `InheritedWidget` cho mọi biến
+B. Thường không sử dụng trực tiếp mà thông qua các gói wrapper ví dụ như gói `Provider`
+C. Chỉ sử dụng trong hàm `main()`
+D. Không bao giờ dùng đến cơ chế của `InheritedWidget`
+Cau 30: So với `Row` và `Column`, điểm khác biệt cơ bản của `ListView` là gì (Slide 79)?
+A. `ListView` chỉ hiển thị được tối đa 5 phần tử
+B. `ListView` là widget cuộn tuyến tính hỗ trợ cuộn theo chiều dọc hoặc chiều ngang, còn `Row`/`Column` không có tính năng cuộn
+C. `Row` và `Column` chỉ dùng được trong `GridView`
+D. `ListView` không thể chứa các widget con
+Cau 31: Ba phương thức xây dựng thường dùng của `ListView` được nêu ở Slide 80 là gì?
+A. `ListView()`, `ListView.builder()`, `ListView.separated()`
+B. `ListView.count()`, `ListView.extent()`, `ListView.grid()`
+C. `ListView.vertical()`, `ListView.horizontal()`, `ListView.stack()`
+D. `ListView.sync()`, `ListView.async()`, `ListView.lazy()`
+Cau 32: Khi nào chỉ nên dùng phương thức xây dựng mặc định `ListView(children: [...])` (Slide 80)?
+A. Khi danh sách có hàng chục nghìn phần tử
+B. Khi số lượng phần tử là nhỏ (vì tất cả các phần tử con đều được tạo sẵn dù không nằm trong khung nhìn)
+C. Khi muốn tạo đường ngăn cách tự động giữa các phần tử
+D. Khi dữ liệu được tải bất đồng bộ từ mạng
+Cau 33: Sự khác biệt giữa `ListView.builder()` và `ListView.separated()` là gì (Slide 80)?
+A. `ListView.builder()` tạo toàn bộ phần tử ngay lập tức, `ListView.separated()` tạo theo yêu cầu
+B. Cả hai đều tạo phần tử theo yêu cầu (on demand), nhưng `ListView.separated()` cho phép cung cấp thêm `separatorBuilder` để tạo widget ngăn cách giữa các phần tử
+C. `ListView.separated()` chỉ hỗ trợ cuộn ngang
+D. `ListView.builder()` không có tham số `itemCount`
+Cau 34: Trong `ListView`, hai tham số `scrollDirection` và `shrinkWrap` có chức năng gì (Slide 81)? (Chọn 2 đáp án)
+A. `scrollDirection` điều khiển trục cuộn (mặc định là trục đứng `Axis.vertical`)
+B. `shrinkWrap` định kích thước của `ListView` dựa trên nội dung các phần tử con thay vì cố gắng lấp đầy không gian của cha
+C. `scrollDirection` quy định tốc độ cuộn nhanh hay chậm
+D. `shrinkWrap` tự động thu nhỏ cỡ chữ bên trong danh sách
+Cau 35: Trên trang `Explore` của ứng dụng Yummy (Slide 82–83), ba khu vực (section) chính được sắp xếp theo chiều dọc bên trong `ListView` của `ExplorePage` là gì?
+A. `HeaderSection`, `MenuSection`, `FooterSection`
+B. `RestaurantSection`, `CategorySection`, `PostSection`
+C. `LoginSection`, `ProfileSection`, `OrderSection`
+D. `BannerSection`, `GridSection`, `CartSection`
+Cau 36: Trên trang `Explore` (Slide 83, 87–89), hướng cuộn của `RestaurantSection`, `CategorySection` và `PostSection` lần lượt như thế nào?
+A. `RestaurantSection` cuộn ngang, `CategorySection` cuộn ngang, `PostSection` hiển thị dọc (và tắt cuộn riêng)
+B. Cả ba đều cuộn ngang
+C. Cả ba đều cuộn dọc độc lập
+D. `RestaurantSection` cuộn dọc, `CategorySection` cuộn ngang, `PostSection` cuộn ngang
+Cau 37: Trong lớp `MockYummyService` (Slide 84), câu lệnh `await Future.delayed(const Duration(milliseconds: 1000));` có tác dụng gì?
+A. Tạm dừng toàn bộ giao diện ứng dụng trong 1 giây
+B. Giả lập thời gian chờ (trì hoãn 1 giây) giống như một yêu cầu gọi API bất đồng bộ thực tế
+C. Hủy yêu cầu tải dữ liệu sau 1 giây
+D. Lặp lại việc tải dữ liệu mỗi 1 giây
+Cau 38: Widget nào được dùng trong `ExplorePage` (Slide 85) để xây dựng giao diện dựa trên kết quả trả về từ một `Future<ExploreData>`?
+A. AsyncWidget
+B. FutureBuilder
+C. StreamBuilder
+D. DataLoader
+Cau 39: Hai tham số chính truyền vào phương thức xây dựng của `FutureBuilder` (Slide 86) là gì? (Chọn 2 đáp án)
+A. `future`: đối tượng `Future` sẽ trả về kết quả dữ liệu trong tương lai
+B. `builder`: hàm callback `(context, snapshot)` được gọi để tạo widget tương ứng với trạng thái của `Future`
+C. `onError`: hàm duy nhất để xử lý giao diện
+D. `initialWidget`: widget hiển thị sau khi tải xong
+Cau 40: Trong `builder` của `FutureBuilder` (Slide 85), làm thế nào để kiểm tra tác vụ bất đồng bộ đã hoàn thành?
+A. `snapshot.isFinished == true`
+B. `snapshot.connectionState == ConnectionState.done`
+C. `snapshot.status == Status.completed`
+D. `snapshot.future.isDone`
+Cau 41: Trong khi `Future` trong `FutureBuilder` chưa hoàn thành (đang tải dữ liệu), `ExplorePage` hiển thị widget nào ở giữa màn hình để báo hiệu tiến trình (Slide 85)?
+A. LoadingSpinner
+B. CircularProgressIndicator
+C. ProgressDialog
+D. ActivityBox
+Cau 42: Trong `ExplorePage` (Slide 85), câu lệnh `final restaurants = snapshot.data?.restaurants ?? [];` sử dụng hai toán tử null-safety nào và với mục đích gì?
+A. Dùng `?.` và `??` để truy cập an toàn `restaurants` từ `snapshot.data`, nếu là `null` thì dùng danh sách rỗng `[]` làm giá trị thay thế
+B. Dùng `?.` và `??` để ép kiểu sang `dynamic`
+C. Dùng để xóa toàn bộ dữ liệu cũ trong `snapshot.data`
+D. Dùng để báo lỗi ngay lập tức nếu `snapshot.data` bằng `null`
+Cau 43: Trong `RestaurantSection` và `CategorySection` (Slide 87–88), để `ListView.builder` cuộn theo chiều ngang, tham số `scrollDirection` được gán giá trị nào?
+A. `Axis.vertical`
+B. `Axis.horizontal`
+C. `ScrollAxis.leftToRight`
+D. `Direction.row`
+Cau 44: Trong `PostSection` (Slide 89), hai thuộc tính nào được truyền vào `ListView.separated` để ngăn không cho danh sách con này tự cuộn độc lập bên trong `ListView` cha của `ExplorePage`? (Chọn 2 đáp án)
+A. `primary: false`
+B. `physics: const NeverScrollableScrollPhysics()`
+C. `scrollable: false`
+D. `scrollLock: true`
+Cau 45: Trong `PostSection` (Slide 89), tham số `separatorBuilder` trả về `const SizedBox(height: 8);` nhằm mục đích gì?
+A. Tạo khoảng cách dọc 8 pixel giữa các `PostCard` liên tiếp
+B. Đặt chiều cao của mỗi `PostCard` bằng 8 pixel
+C. Vẽ một đường kẻ ngang màu đen dày 8 pixel
+D. Giới hạn tối đa 8 bài viết hiển thị
+Cau 46: Tại sao trong `RestaurantSection` (Slide 87), mỗi `RestaurantLandscapeCard` bên trong `ListView.builder` cuộn ngang lại được bọc bởi `SizedBox(width: 300, ...)`?
+A. Để xác định chiều rộng cụ thể là 300 cho mỗi thẻ nhà hàng trên trục cuộn ngang
+B. Để giới hạn chiều cao thẻ tối đa là 300
+C. Vì `ListView.builder` không chấp nhận widget `Card` làm con trực tiếp
+D. Để tự động ẩn thẻ khi màn hình nhỏ hơn 300
+Cau 47: Trong `Element Tree` của `CategoryCard` (Slide 60), loại `Element` tương ứng với `Card`, `Column`, `Stack`, `ListTile` và loại `RenderObject` tương ứng với `Column` lần lượt là gì?
+A. `StatelessElement` và `RenderFlex`
+B. `StatefulElement` và `RenderStack`
+C. `InheritedElement` và `RenderBox`
+D. `RenderElement` và `RenderColumn`
+Cau 48: Khi `setState` được gọi trên một `StatefulWidget`, phạm vi các widget bị gọi lại `build()` là gì (Slide 74)?
+A. Toàn bộ các widget từ gốc `MaterialApp` trở xuống
+B. `StatefulWidget` đang xét và các widget hậu duệ (con, cháu) của nó
+C. Chỉ các widget tổ tiên của nó
+D. Chỉ các widget anh em cùng cấp với nó
+Cau 49: Trong ví dụ `RestaurantLandscapeCard` (Slide 70), thuộc tính `fit: StackFit.expand` trên `Stack` có tác dụng gì đối với widget con non-positioned (`Image.asset`)?
+A. Thu nhỏ ảnh về góc trên-trái
+B. Ép widget con non-positioned giãn rộng lấp đầy toàn bộ kích thước của `Stack` (đang được `AspectRatio` giới hạn 2/1)
+C. Giữ nguyên kích thước gốc của tệp ảnh bất kể tràn khung
+D. Căn giữa ảnh mà không thay đổi kích thước
+Cau 50: Lớp `ExploreData` (Slide 84) đóng vai trò gì trong `MockYummyService`?
+A. Là widget vẽ toàn bộ trang `Explore`
+B. Là lớp chứa dữ liệu (data container) gom chung 3 danh sách: `restaurants`, `categories` và `friendPosts` để trả về trong một `Future` duy nhất
+C. Là lớp quản lý kết nối cơ sở dữ liệu SQLite
+D. Là lớp định nghĩa màu sắc cho trang `Explore`
+
+DAP AN
+1. A
+2. B
+3. A,B
+4. A,B
+5. A
+6. B
+7. B
+8. B
+9. B
+10. A,B
+11. B
+12. B
+13. A
+14. A,B
+15. A
+16. A,B
+17. B
+18. A
+19. B
+20. B
+21. B
+22. B
+23. A
+24. C
+25. A,B
+26. A
+27. B
+28. C
+29. B
+30. B
+31. A
+32. B
+33. B
+34. A,B
+35. B
+36. A
+37. B
+38. B
+39. A,B
+40. B
+41. B
+42. A
+43. B
+44. A,B
+45. A
+46. A
+47. A
+48. B
+49. B
+50. B

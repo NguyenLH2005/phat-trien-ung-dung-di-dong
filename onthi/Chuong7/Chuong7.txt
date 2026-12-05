@@ -1,0 +1,302 @@
+Cau 1: Trong hệ sinh thái Dart/Flutter, khái niệm nào được dùng để quản lý các thư viện và công cụ được chia sẻ?
+A. Module
+B. Package
+C. Bundle
+D. LibraryKit
+Cau 2: Trang web chính thức liệt kê công khai các gói thư viện (packages) sẵn dùng cho Dart và Flutter là gì?
+A. https://npmjs.com/
+B. https://pub.dev/
+C. https://flutterhub.dev/
+D. https://dartpkg.org/
+Cau 3: Nhãn (badge) nào trên trang `pub.dev` được dùng để đánh dấu các gói thư viện có chất lượng tốt?
+A. Dart Verified
+B. Flutter Favorite
+C. Top Rated
+D. Official Choice
+Cau 4: Ba lệnh cơ bản của công cụ quản lý gói `pub` trong Flutter để tải về, thêm mới và xóa một gói phụ thuộc lần lượt là gì?
+A. `flutter pub get`, `flutter pub add <package>`, `flutter pub remove <package>`
+B. `flutter pkg install`, `flutter pkg new`, `flutter pkg delete`
+C. `flutter pub download`, `flutter pub insert`, `flutter pub uninstall`
+D. `flutter get`, `flutter add`, `flutter rm`
+Cau 5: Công cụ quản lý gói `pub` dựa vào tập tin nào để liệt kê thông tin các gói phụ thuộc của dự án?
+A. `packages.json`
+B. `pubspec.yaml`
+C. `dependencies.xml`
+D. `build.gradle`
+Cau 6: Kho lưu trữ (repository) chính thức chứa các `packages` và `plugins` do đội ngũ phát triển chính của Flutter bảo trì nằm ở hai đường dẫn nào? (Chọn 2 đáp án)
+A. `https://github.com/flutter/packages`
+B. `https://github.com/flutter/plugins`
+C. `https://github.com/google/dart_modules`
+D. `https://github.com/flutter/native_kits`
+Cau 7: Sự khác biệt cốt lõi giữa một `plugin` và một `package` thuần Dart trong Flutter là gì?
+A. `plugin` là các gói thư viện có sử dụng đến các API hoặc tính năng đặc thù của ít nhất một nền tảng cụ thể (Android, iOS, Web...)
+B. `plugin` chỉ viết bằng Dart, không bao giờ chứa mã native
+C. `package` chỉ chạy được trên Android, còn `plugin` chỉ chạy trên iOS
+D. `plugin` không thể khai báo trong `pubspec.yaml`
+Cau 8: Trong các ví dụ minh họa ở Slide 5–7, gói nào là `package` và hai gói nào là `plugin`?
+A. `flutter_animate` là package; `image_picker` và `video_player` là plugin
+B. `image_picker` là package; `flutter_animate` và `video_player` là plugin
+C. Cả ba đều là package thuần Dart
+D. `video_player` là package; `flutter_animate` và `image_picker` là plugin
+Cau 9: Plugin `image_picker` cung cấp chức năng gì cho ứng dụng Flutter?
+A. Chỉnh sửa hiệu ứng màu cho video
+B. Chọn ảnh từ thư viện ảnh (Gallery) hoặc chụp ảnh trực tiếp từ máy ảnh (Camera) của thiết bị
+C. Tự động nén và lưu đệm ảnh từ Internet
+D. Vẽ biểu đồ thống kê dạng cột
+Cau 10: Ghép đúng chức năng của hai package `uuid` và `cached_network_image`:
+A. `uuid` dùng để sinh mã RFC4122 UUID; `cached_network_image` dùng để cache (trữ đệm) ảnh tải từ mạng
+B. `uuid` dùng để tạo định danh thiết bị; `cached_network_image` dùng để mở liên kết web
+C. `uuid` dùng để mã hóa mật khẩu; `cached_network_image` dùng để chụp ảnh từ camera
+D. `uuid` dùng để tạo màn hình splash; `cached_network_image` dùng để tạo biểu tượng ứng dụng
+Cau 11: Hai package nào được giới thiệu ở Slide 8 để tùy biến theme Material và cung cấp các hoạt ảnh/hiệu ứng xây dựng sẵn? (Chọn 2 đáp án)
+A. `flex_color_scheme`
+B. `animations`
+C. `url_launcher`
+D. `flame`
+Cau 12: Hai package nào được giới thiệu ở Slide 9 để tự động tạo màn hình khởi động (splash screen) và tạo biểu tượng khởi chạy ứng dụng (launcher icons)? (Chọn 2 đáp án)
+A. `flutter_native_splash`
+B. `flutter_launcher_icons`
+C. `flutter_local_notifications`
+D. `cached_network_image`
+Cau 13: Hai gói thư viện `google_ml_kit` và `flame` (Slide 9) lần lượt phục vụ mục đích gì?
+A. Bộ công cụ học máy Google ML cho Flutter và Game engine đơn giản cho Flutter
+B. Bản đồ Google Maps và hệ thống gửi thông báo đẩy
+C. Cơ sở dữ liệu ngoại tuyến và thư viện vẽ biểu đồ
+D. Quản lý trạng thái và định tuyến URL
+Cau 14: Plugin nào được dùng để mở một liên kết URL (ví dụ mở trình duyệt web, gửi email, gọi điện) từ ứng dụng Flutter?
+A. `http`
+B. `url_launcher`
+C. `go_router`
+D. `web_opener`
+Cau 15: Những thư viện widget giao diện nào sau đây được giới thiệu ở Slide 11? (Chọn 2 đáp án)
+A. `getwidget` và `forui`
+B. `fl_chart` và `convex_bottom_bar`
+C. `sqflite` và `shared_preferences`
+D. `google_ml_kit` và `uuid`
+Cau 16: Lệnh Flutter CLI nào dùng để tạo một `package` mới có tên `my_package`?
+A. `flutter new package my_package`
+B. `flutter create --template=package my_package`
+C. `flutter init --package my_package`
+D. `dart create --flutter-package my_package`
+Cau 17: Trong lệnh tạo plugin `flutter create --org dev.baobui --template=plugin --platforms=android,ios -a kotlin -i swift my_plugin`, hai cờ `-a kotlin` và `-i swift` có ý nghĩa gì?
+A. Chỉ định ngôn ngữ lập trình native cho Android là Kotlin và cho iOS là Swift
+B. Chỉ định tên tác giả Android và iOS
+C. Bỏ qua việc tạo thư mục Android và iOS
+D. Biên dịch mã Dart sang Kotlin và Swift
+Cau 18: Để sử dụng một package hoặc plugin cục bộ nằm trong thư mục `packages/my_plugin` của dự án, ta khai báo trong `pubspec.yaml` như thế nào?
+A. Dùng khóa `local: packages/my_plugin`
+B. Dùng khóa `path: packages/my_plugin` bên dưới tên gói `my_plugin:` trong mục `dependencies:`
+C. Dùng khóa `dir: packages/my_plugin` trong mục `assets:`
+D. Copy toàn bộ mã nguồn vào `lib/main.dart`
+Cau 19: Khi nào nhà phát triển cần tự viết mã lệnh tương tác với tính năng native (như dùng `MethodChannel`)?
+A. Khi không có sẵn plugin phù hợp hoặc các plugin hiện có không đáp ứng được nhu cầu đặc thù của ứng dụng
+B. Khi muốn thay đổi màu chữ của widget `Text`
+C. Bất cứ khi nào muốn dùng `ListView` hoặc `GridView`
+D. Khi muốn tải dữ liệu JSON từ REST API
+Cau 20: Theo sơ đồ kiến trúc giao tiếp nền tảng (Slide 13), Flutter app (client) giao tiếp với mã native trên Android host và iOS host thông qua thành phần nào?
+A. `MethodChannel` (bên Flutter và Android) và `FlutterMethodChannel` (bên iOS)
+B. `HttpChannel` và `SocketChannel`
+C. `WidgetChannel` và `RenderChannel`
+D. `IsolateChannel` và `StreamChannel`
+Cau 21: Theo sơ đồ Slide 13, thành phần trung gian chính trên iOS host và Android host kết nối giữa Flutter và các API nền tảng lần lượt là gì?
+A. `AppDelegate`/`FlutterViewController` (trên iOS) và `Activity`/`FlutterView` (trên Android)
+B. `MainActivity` (trên iOS) và `AppDelegate` (trên Android)
+C. `Scaffold` (trên iOS) và `MaterialApp` (trên Android)
+D. `EngineView` (trên iOS) và `DartHost` (trên Android)
+Cau 22: Trong mã nguồn Kotlin phía Android (`MainActivity.kt` - Slide 14), hàm nào được dùng để truy xuất các dịch vụ hệ thống như `VibratorManager` và `BatteryManager`?
+A. `getAndroidService()`
+B. `getSystemService()`
+C. `resolveService()`
+D. `findNativeService()`
+Cau 23: Trong ví dụ `MainActivity.kt` (Slide 14), hằng số nào của `BatteryManager` được truyền vào `getIntProperty(...)` để lấy phần trăm dung lượng pin hiện tại?
+A. `BatteryManager.BATTERY_LEVEL_PERCENT`
+B. `BatteryManager.BATTERY_PROPERTY_CAPACITY`
+C. `BatteryManager.BATTERY_STATUS_CURRENT`
+D. `BatteryManager.BATTERY_CAPACITY_MAX`
+Cau 24: Trong `MainActivity.kt` (Slide 15), lớp `MainActivity` kế thừa lớp nào và ghi đè phương thức nào để đăng ký `MethodChannel`?
+A. Kế thừa `FlutterActivity()`, ghi đè `configureFlutterEngine(flutterEngine: FlutterEngine)`
+B. Kế thừa `AndroidActivity()`, ghi đè `onStart()`
+C. Kế thừa `MethodActivity()`, ghi đè `build()`
+D. Kế thừa `AppCompatActivity()`, ghi đè `onResume()`
+Cau 25: Để thiết lập bộ lắng nghe và xử lý các lời gọi phương thức từ Flutter trên `MethodChannel` phía Android (Slide 15), ta gọi phương thức nào?
+A. `addMethodListener { ... }`
+B. `setMethodCallHandler { call, result -> ... }`
+C. `onMethodInvoke { ... }`
+D. `listenChannel { ... }`
+Cau 26: Trong `setMethodCallHandler { call, result -> ... }` phía Android (Slide 15), ba phương thức nào của đối tượng `result` được dùng để phản hồi về phía Flutter?
+A. `result.success(...)`, `result.error(...)`, `result.notImplemented()`
+B. `result.ok(...)`, `result.fail(...)`, `result.cancel()`
+C. `result.send(...)`, `result.throw(...)`, `result.close()`
+D. `result.return(...)`, `result.catch(...)`, `result.null()`
+Cau 27: Phía Android (Slide 15), để đọc tham số `duration` (kiểu `Int`) được truyền từ phía Flutter qua `MethodChannel`, ta viết như thế nào?
+A. `call.getParam("duration")`
+B. `call.argument<Int>("duration")`
+C. `call.data["duration"]`
+D. `result.argument<Int>("duration")`
+Cau 28: Phía ứng dụng Flutter (Dart - Slide 16), quy tắc bắt buộc về tên kênh (channel name) khi khởi tạo `MethodChannel('mobile.baobui.dev/battery')` là gì?
+A. Tên kênh phía Flutter và phía native (Android/iOS) phải khớp hoàn toàn giống hệt nhau
+B. Tên kênh phía Flutter phải viết hoa, phía native phải viết thường
+C. Tên kênh có thể đặt ngẫu nhiên khác nhau ở hai bên
+D. Tên kênh bắt buộc phải bắt đầu bằng `https://`
+Cau 29: Phía Flutter (Dart - Slide 16), phương thức nào của đối tượng `MethodChannel` được gọi bất đồng bộ (`await`) để kích hoạt một hàm phía native (như `'getBatteryLevel'` hoặc `'vibrate'`)?
+A. `callNative('getBatteryLevel')`
+B. `invokeMethod('getBatteryLevel')`
+C. `sendMethod('getBatteryLevel')`
+D. `execute('getBatteryLevel')`
+Cau 30: Khi gọi `platformBattery.invokeMethod(...)` phía Flutter (Slide 16), loại ngoại lệ nào cần được bắt trong khối `try - on ... catch` để xử lý lỗi trả về từ phía native (như `result.error(...)`)?
+A. `SocketException`
+B. `PlatformException`
+C. `MethodNotFoundException`
+D. `ChannelException`
+Cau 31: Phân biệt đúng giữa thông báo cục bộ (local notifications) và thông báo đẩy (push notifications) (Slide 17):
+A. Thông báo cục bộ được tạo và lập lịch bởi chính ứng dụng trên thiết bị; thông báo đẩy được tạo và gửi đến thiết bị từ một server bên ngoài (thường qua Firebase Cloud Messaging API)
+B. Thông báo cục bộ bắt buộc phải có kết nối Internet; thông báo đẩy chạy hoàn toàn ngoại tuyến
+C. Thông báo cục bộ chỉ chạy trên Android; thông báo đẩy chỉ chạy trên iOS
+D. Hai loại thông báo này hoàn toàn giống nhau về nguồn phát sinh
+Cau 32: Những plugin nào được giới thiệu ở Slide 17 để hỗ trợ thông báo cục bộ và thông báo đẩy trong Flutter? (Chọn 2 đáp án)
+A. `flutter_local_notifications` (thông báo cục bộ) và `firebase_messaging` (thông báo đẩy)
+B. `awesome_notifications` (hỗ trợ cả thông báo cục bộ và thông báo đẩy)
+C. `image_picker` và `video_player`
+D. `fl_chart` và `flex_color_scheme`
+Cau 33: Khi cấu hình Gradle (`android/app/build.gradle.kts`) để sử dụng `flutter_local_notifications` (Slide 18), hai thiết lập quan trọng nào được bật? (Chọn 2 đáp án)
+A. `isCoreLibraryDesugaringEnabled = true` (kèm phụ thuộc `coreLibraryDesugaring`)
+B. `multiDexEnabled = true`
+C. `minifyEnabled = false` (bắt buộc tắt)
+D. `useMaterial3 = false`
+Cau 34: Trong `AndroidManifest.xml` (Slide 19), quyền nào sau đây cần khai báo để ứng dụng Android (từ Android 13 trở lên) có thể hiển thị thông báo?
+A. `android.permission.POST_NOTIFICATIONS`
+B. `android.permission.CAMERA`
+C. `android.permission.ACCESS_FINE_LOCATION`
+D. `android.permission.READ_CONTACTS`
+Cau 35: Ngoài `POST_NOTIFICATIONS`, những quyền nào khác được khai báo trong `AndroidManifest.xml` (Slide 19) để hỗ trợ thông báo lập lịch, rung và khôi phục lịch sau khi khởi động lại thiết bị? (Chọn 2 đáp án)
+A. `RECEIVE_BOOT_COMPLETED` và `VIBRATE`
+B. `USE_EXACT_ALARM`
+C. `WRITE_EXTERNAL_STORAGE`
+D. `BLUETOOTH_CONNECT`
+Cau 36: Trong bước khởi tạo `flutter_local_notifications` (Slide 20), dòng `const AndroidInitializationSettings('app_icon');` yêu cầu tập tin biểu tượng `app_icon.png` phải được đặt trong thư mục nào?
+A. `assets/icons/`
+B. `android/app/src/main/res/drawable`
+C. `lib/drawable/`
+D. `android/app/src/main/assets`
+Cau 37: Khi khởi tạo `flutterLocalNotificationsPlugin.initialize(...)` (Slide 20), callback `onDidReceiveNotificationResponse` được kích hoạt khi nào?
+A. Khi người dùng chạm chọn vào thông báo hoặc một hành động (action) của thông báo
+B. Ngay khi ứng dụng vừa cài đặt xong
+C. Khi người dùng tắt nguồn điện thoại
+D. Khi quyền thông báo bị từ chối
+Cau 38: Trong Slide 20–21, đối tượng `StreamController<NotificationResponse>.broadcast()` (`selectNotificationStream`) được sử dụng nhằm mục đích gì?
+A. Đẩy thông tin phản hồi khi người dùng nhấn vào thông báo vào một broadcast stream để các widget trong cây có thể lắng nghe (`listen`) và điều hướng sang trang đích
+B. Lưu trữ lịch sử tất cả thông báo vào SQLite
+C. Gửi thông báo lên Firebase Cloud Messaging
+D. Tự động xóa thông báo sau 3 giây
+Cau 39: Trong đoạn mã lắng nghe `selectNotificationStream.stream.listen(...)` ở Slide 21, câu lệnh `if (!mounted) return;` trước khi gọi `Navigator.of(context).push(...)` nhằm mục đích gì?
+A. Đảm bảo widget vẫn đang gắn trên cây widget trước khi sử dụng `context` để điều hướng, tránh lỗi runtime
+B. Dừng việc lắng nghe stream ngay lần đầu tiên
+C. Chặn không cho mở `SecondPage`
+D. Đóng ứng dụng nếu không có kết nối mạng
+Cau 40: Để kiểm tra xem ứng dụng đã được cấp quyền hiển thị thông báo trên Android hay chưa (Slide 22), ta gọi phương thức nào thông qua `resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>()`?
+A. `hasNotificationPermission()`
+B. `areNotificationsEnabled()`
+C. `checkNotifications()`
+D. `isAllowedNotifications()`
+Cau 41: Để hiển thị hộp thoại yêu cầu người dùng cấp quyền thông báo trên Android (Slide 22), ta gọi phương thức nào của `AndroidFlutterLocalNotificationsPlugin`?
+A. `askPermission()`
+B. `requestNotificationsPermission()`
+C. `enableNotifications()`
+D. `grantNotificationAccess()`
+Cau 42: Khi hiển thị một thông báo đơn giản bằng `flutterLocalNotificationsPlugin.show(...)` (Slide 23), hai tham số đầu tiên bắt buộc của `AndroidNotificationDetails` là gì?
+A. `channel id` và `channel name`
+B. `title` và `body`
+C. `icon` và `color`
+D. `timeoutAfter` và `payload`
+Cau 43: Trong `flutterLocalNotificationsPlugin.show(id++, 'plain title', 'plain body', notificationDetails, payload: 'item x')` (Slide 23), tham số `payload` dùng để làm gì?
+A. Đính kèm một chuỗi dữ liệu bổ sung (ví dụ `'item x'`) vào thông báo để ứng dụng đọc lại khi người dùng chạm vào thông báo đó
+B. Đặt tiêu đề phụ của thông báo
+C. Đặt thời gian tự động ẩn thông báo
+D. Chỉ định tên âm thanh thông báo
+Cau 44: Để cấu hình một thông báo tự động biến mất (timeout) sau 3 giây trên Android (Slide 24), ta thiết lập thuộc tính nào trong `AndroidNotificationDetails`?
+A. `duration: 3`
+B. `timeoutAfter: 3000` (tính bằng mili-giây)
+C. `autoDismiss: 3`
+D. `expireSeconds: 3`
+Cau 45: Trong `MainActivity.kt` (Slide 15), tham số đầu tiên truyền vào hàm xây dựng `MethodChannel(flutterEngine.dartExecutor.binaryMessenger, _batteryChannel)` là gì?
+A. `flutterEngine.dartExecutor.binaryMessenger` (bộ truyền tải thông điệp nhị phân giữa Dart và Native)
+B. `context` của `MainActivity`
+C. `Intent` của hệ thống Android
+D. `BuildContext` của Flutter
+Cau 46: Trong ví dụ `MainActivity.kt` (Slide 15), nếu phía Flutter gọi một tên phương thức chưa được định nghĩa trong `if (call.method == ...)`, phía Android gọi hàm nào để báo lại?
+A. `result.error("404", ...)`
+B. `result.notImplemented()`
+C. `result.success(null)`
+D. `return false`
+Cau 47: Trong `AndroidManifest.xml` (Slide 19), việc khai báo `ScheduledNotificationBootReceiver` kèm `<intent-filter>` chứa `BOOT_COMPLETED` có tác dụng gì?
+A. Cho phép plugin khôi phục lại các thông báo đã được lập lịch sau khi thiết bị Android khởi động lại
+B. Tự động mở giao diện ứng dụng mỗi khi bật màn hình
+C. Gửi thông báo đẩy từ Firebase
+D. Tăng tốc độ khởi động của Android
+Cau 48: Trong `AndroidNotificationDetails` (Slide 23), hai thuộc tính `importance: Importance.max` và `priority: Priority.high` dùng để làm gì?
+A. Quy định mức độ quan trọng và độ ưu tiên hiển thị cao nhất cho thông báo trên Android (như hiện banner nổi lên trên màn hình)
+B. Đặt kích thước phông chữ lớn nhất
+C. Tăng âm lượng loa điện thoại lên 100%
+D. Ngăn người dùng vuốt xóa thông báo
+Cau 49: Khi muốn tạo một plugin Flutter chỉ hỗ trợ Android (Kotlin) và iOS (Swift) với định danh tổ chức `dev.baobui`, phần tham số nào trong lệnh `flutter create` quy định điều này (Slide 12)?
+A. `--org dev.baobui --template=plugin --platforms=android,ios -a kotlin -i swift`
+B. `--company dev.baobui --type=package --os=mobile`
+C. `--plugin dev.baobui --android=kotlin --ios=swift`
+D. `--template=app --native=kotlin,swift`
+Cau 50: Theo Slide 20, trước khi gọi `await flutterLocalNotificationsPlugin.initialize(...)` bên trong `Future<void> main() async`, lệnh nào cần được gọi đầu tiên?
+A. `runApp(...)`
+B. `WidgetsFlutterBinding.ensureInitialized();`
+C. `SystemChrome.setPreferredOrientations(...)`
+D. `flutterLocalNotificationsPlugin.show(...)`
+
+DAP AN
+1. B
+2. B
+3. B
+4. A
+5. B
+6. A,B
+7. A
+8. A
+9. B
+10. A
+11. A,B
+12. A,B
+13. A
+14. B
+15. A,B
+16. B
+17. A
+18. B
+19. A
+20. A
+21. A
+22. B
+23. B
+24. A
+25. B
+26. A
+27. B
+28. A
+29. B
+30. B
+31. A
+32. A,B
+33. A,B
+34. A
+35. A,B
+36. B
+37. A
+38. A
+39. A
+40. B
+41. B
+42. A
+43. A
+44. B
+45. A
+46. B
+47. A
+48. A
+49. A
+50. B

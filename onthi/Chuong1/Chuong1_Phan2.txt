@@ -1,0 +1,302 @@
+Cau 1: Trong lập trình hướng đối tượng với Dart, một lớp (class) kết hợp hai thành phần chính nào thành một cấu trúc đơn nhất?
+A. Biến toàn cục và hằng số
+B. Dữ liệu (thuộc tính) và hàm (phương thức)
+C. Chuỗi và mảng
+D. Gói thư viện và tập tin
+Cau 2: Khi tạo một đối tượng mới từ một lớp trong Dart (ví dụ `final user1 = User();`), từ khóa `new` có bắt buộc không?
+A. Bắt buộc trong mọi trường hợp
+B. Không bắt buộc (tùy chọn)
+C. Chỉ bắt buộc khi lớp có hàm xây dựng tùy biến
+D. Bắt buộc khi dùng cùng từ khóa `final`
+Cau 3: Trong đoạn mã `final user2 = User()..name = 'Peter'..id = 22;`, ký hiệu `..` được gọi là gì?
+A. Toán tử làm phẳng (Spread operator)
+B. Ký pháp xếp tầng (Cascade notation)
+C. Toán tử phạm vi (Scope operator)
+D. Toán tử nối chuỗi (Concatenation operator)
+Cau 4: Để tùy chỉnh cách biểu diễn dạng chuỗi của một đối tượng khi in ra bằng `print()`, ta ghi đè phương thức nào của lớp?
+A. toJson()
+B. toText()
+C. toString()
+D. stringify()
+Cau 5: Chú thích (annotation) nào được đặt phía trên phương thức `toString()` trong lớp `User` để đánh dấu việc ghi đè phương thức từ lớp cha?
+A. @super
+B. @overwrite
+C. @override
+D. @virtual
+Cau 6: Phương thức `toJson()` trong lớp `User` (Slide 39) trả về chuỗi định dạng JSON nào cho `id` (kiểu `int`) và `name` (kiểu `String`)?
+A. '{"id":$id, "name":"$name"}'
+B. '{id:$id, name:$name}'
+C. '[id:$id, name:"$name"]'
+D. '("id":$id, "name":"$name")'
+Cau 7: Điều gì xảy ra nếu một lớp trong Dart KHÔNG định nghĩa bất kỳ hàm xây dựng (constructor) nào một cách tường minh?
+A. Trình biên dịch sẽ báo lỗi
+B. Không thể khởi tạo đối tượng từ lớp đó
+C. Dart tự động cung cấp một hàm xây dựng mặc định không tham số
+D. Lớp đó tự động trở thành lớp trừu tượng
+Cau 8: Trong định nghĩa hàm xây dựng dạng dài (long-form constructor) `User(int id, String name) { this.id = id; this.name = name; }`, từ khóa `this` dùng để làm gì?
+A. Tham chiếu đến lớp cha
+B. Phân biệt thuộc tính của đối tượng hiện tại với tham số có cùng tên
+C. Tạo ra một bản sao mới của đối tượng
+D. Khai báo biến tĩnh
+Cau 9: Cách viết hàm xây dựng dạng rút gọn (short-form constructor) tương đương với `User(int id, String name) { this.id = id; this.name = name; }` là gì?
+A. User(id, name);
+B. User(this.id, this.name);
+C. User(var id, var name);
+D. User.short(this.id, this.name);
+Cau 10: Hàm xây dựng có dạng `User.anonymous() { id = 0; name = 'anonymous'; }` được gọi là gì?
+A. Hàm xây dựng mặc định (Default constructor)
+B. Hàm xây dựng có tên (Named constructor)
+C. Hàm xây dựng hằng (Constant constructor)
+D. Hàm xây dựng ẩn danh (Anonymous constructor)
+Cau 11: Trong lớp `User`, dòng mã `User.anonymous() : this(0, 'anonymous');` minh họa cho loại hàm xây dựng nào?
+A. Hàm xây dựng chuyển tiếp (Forwarding constructor)
+B. Hàm xây dựng factory (Factory constructor)
+C. Hàm xây dựng sao chép (Copy constructor)
+D. Hàm xây dựng mặc định (Default constructor)
+Cau 12: Xét hàm xây dựng `User({this.id = 0, this.name = 'anonymous'});`. Cách gọi nào sau đây là hợp lệ? (Chọn 2 đáp án)
+A. User()
+B. User(id: 42, name: 'Ray')
+C. User(42, 'Ray')
+D. User('Ray', 42)
+Cau 13: Trong Dart, làm thế nào để đánh dấu một thuộc tính hoặc phương thức là private?
+A. Thêm từ khóa `private` trước tên
+B. Bắt đầu tên bằng dấu gạch dưới `_` (underscore)
+C. Bắt đầu tên bằng dấu `#`
+D. Đặt trong khối `private { ... }`
+Cau 14: Phạm vi truy cập của thuộc tính private (bắt đầu bằng `_`) trong Dart là gì?
+A. Chỉ trong nội bộ lớp đó (class scope)
+B. Trong phạm vi thư viện / tập tin chứa lớp đó (library/file scope)
+C. Trong toàn bộ dự án
+D. Chỉ trong lớp đó và các lớp con kế thừa nó
+Cau 15: Trong hàm xây dựng `User({int id = 0, String name = 'anonymous'}) : _id = id, _name = name;`, phần `: _id = id, _name = name` được gọi là gì và thực thi khi nào?
+A. Danh sách khởi tạo (Initializer list), thực thi trước thân hàm xây dựng
+B. Danh sách tham số (Parameter list), thực thi sau thân hàm xây dựng
+C. Danh sách kế thừa (Inheritance list), thực thi khi hủy đối tượng
+D. Danh sách gán mặc định, chỉ thực thi khi không truyền tham số
+Cau 16: Để khai báo các thuộc tính bất biến (immutable) không thể thay đổi sau khi đối tượng được khởi tạo, ta dùng từ khóa nào?
+A. static
+B. final
+C. var
+D. immutable
+Cau 17: Điều kiện nào cần thiết để có thể thêm từ khóa `const` vào trước một hàm xây dựng (constant constructor) trong Dart?
+A. Lớp đó không được có phương thức nào
+B. Tất cả các thuộc tính của lớp phải là bất biến (`final`)
+C. Lớp đó phải có ít nhất một thành viên `static`
+D. Tất cả các thuộc tính phải là kiểu `int` hoặc `String`
+Cau 18: Lợi ích chính của việc sử dụng các hằng đối tượng (tạo từ `const` constructor) trong Dart là gì?
+A. Có thể thay đổi giá trị thuộc tính nhanh hơn
+B. Có lợi về hiệu năng
+C. Tự động chuyển đổi sang JSON
+D. Cho phép truy cập thuộc tính private từ tập tin khác
+Cau 19: Sự khác biệt chính giữa hàm xây dựng sinh (generative constructor) và hàm xây dựng factory (factory constructor) là gì? (Chọn 2 đáp án)
+A. Generative constructor chỉ có thể trả về một thể hiện mới thuộc chính lớp đó
+B. Factory constructor có thể trả về đối tượng đang tồn tại của lớp hoặc đối tượng của lớp con
+C. Generative constructor phải luôn dùng từ khóa `return`
+D. Factory constructor không thể nhận tham số đầu vào
+Cau 20: Từ khóa nào dùng để định nghĩa một factory constructor (ví dụ `User.fromJson`)?
+A. static
+B. builder
+C. factory
+D. create
+Cau 21: Xét phương thức `int get id => _id;`. Từ khóa `get` dùng để định nghĩa thành phần nào của lớp?
+A. Setter
+B. Getter
+C. Factory constructor
+D. Static method
+Cau 22: Khi lớp `User` có getter `int get id => _id;`, làm thế nào để truy xuất `id` từ đối tượng `ray`?
+A. ray.id()
+B. ray.getId()
+C. ray.id
+D. ray->id
+Cau 23: Phương thức đặc biệt nào được định nghĩa bằng từ khóa `set` để gán giá trị cho một thuộc tính của lớp?
+A. Getter
+B. Setter
+C. Modifier
+D. Assigner
+Cau 24: Cho lớp `Email` có setter `set value(String address) => _address = address;`. Cách sử dụng setter này nào sau đây là đúng?
+A. email.value('ray@example.com');
+B. email.setValue('ray@example.com');
+C. email.value = 'ray@example.com';
+D. Email.value = 'ray@example.com';
+Cau 25: Thành viên được khai báo với từ khóa `static` trong lớp có đặc điểm nào sau đây? (Chọn 2 đáp án)
+A. Thuộc về lớp thay vì thuộc về từng đối tượng cụ thể
+B. Được truy xuất trực tiếp thông qua tên lớp (ví dụ `SomeClass.myProperty`)
+C. Mỗi đối tượng tạo ra sẽ có một bản sao riêng của biến `static`
+D. Không thể gọi phương thức `static` từ hàm `main()`
+Cau 26: Trong lập trình Dart, giá trị `null` có ý nghĩa gì?
+A. Giá trị số 0
+B. Chuỗi rỗng `""`
+C. Không có giá trị, sự vắng mặt của giá trị
+D. Giá trị sai (`false`)
+Cau 27: Tính năng "sound null safety" được Dart giới thiệu từ phiên bản nào?
+A. Dart 1.0
+B. Dart 2.0
+C. Dart 2.12
+D. Dart 3.0
+Cau 28: Với tính năng sound null safety của Dart, phát biểu nào sau đây là ĐÚNG? (Chọn 2 đáp án)
+A. Các kiểu dữ liệu mặc định KHÔNG thể chứa giá trị `null`
+B. Giúp phòng tránh một số lỗi liên quan đến `null` ngay tại thời điểm biên dịch
+C. Mọi biến khai báo bằng `int` đều mặc định có giá trị ban đầu là `null`
+D. Câu lệnh `int myNumber = null;` luôn hợp lệ
+Cau 29: Để khai báo một kiểu dữ liệu có thể chứa giá trị `null` (nullable type) trong Dart, ta thêm ký tự nào vào cuối tên kiểu?
+A. !
+B. ?
+C. *
+D. ~
+Cau 30: Những khai báo biến nullable nào sau đây là hợp lệ trong Dart? (Chọn 2 đáp án)
+A. int? myInt = null;
+B. String? myString = null;
+C. double myDouble = null;
+D. bool! myBool = null;
+Cau 31: Trong Dart, toán tử `??` (if-null operator) có chức năng gì?
+A. Gán giá trị cho biến nếu biến đang là `null`
+B. Trả về giá trị thay thế ở vế phải nếu biểu thức ở vế trái là `null`
+C. Ép kiểu một biến từ nullable sang non-nullable
+D. So sánh hai biến có cùng là `null` hay không
+Cau 32: Cho đoạn mã `String? message; final text = message ?? 'Error';`. Giá trị của `text` là gì?
+A. null
+B. ''
+C. 'Error'
+D. Lỗi biên dịch
+Cau 33: Toán tử `??=` (null-aware assignment) hoạt động như thế nào?
+A. Luôn gán giá trị mới cho biến bất kể biến đang có giá trị gì
+B. Chỉ gán giá trị cho biến nếu biến đó hiện đang có giá trị `null`
+C. Xóa giá trị của biến thành `null` nếu hai vế bằng nhau
+D. Kiểm tra xem biến có khác `null` không và trả về `bool`
+Cau 34: Cho đoạn mã: `double? fontSize; fontSize ??= 20.0; fontSize ??= 30.0;`. Giá trị cuối cùng của `fontSize` là bao nhiêu?
+A. null
+B. 20.0
+C. 30.0
+D. 50.0
+Cau 35: Toán tử `?.` trong Dart được dùng để làm gì?
+A. Truy xuất thuộc tính hoặc gọi phương thức nếu đối tượng không `null` (nếu `null` thì trả về `null`)
+B. Ném ra ngoại lệ nếu đối tượng là `null`
+C. Gán giá trị mặc định cho thuộc tính của đối tượng
+D. Kiểm tra kiểu dữ liệu của đối tượng
+Cau 36: Cho đoạn mã `int? age; print(age?.isNegative);`. Kết quả in ra màn hình là gì?
+A. false
+B. true
+C. null
+D. Lỗi khi chạy chương trình (Runtime Error)
+Cau 37: Toán tử `!` đặt sau một biểu thức nullable (ví dụ `isBeautiful('flower')!`) có ý nghĩa gì?
+A. Phủ định giá trị logic của biểu thức
+B. Xác nhận với trình biên dịch rằng giá trị đó chắc chắn không `null` (null assertion)
+C. Chuyển đổi giá trị thành `null`
+D. Tự động bắt lỗi nếu biểu thức bằng `null`
+Cau 38: Toán tử nào dùng để truy xuất phần tử trong mảng/danh sách nếu danh sách đó không `null`?
+A. []?
+B. ?[]
+C. ![]
+D. ??[]
+Cau 39: Vì `bool` là kiểu con (subtype) của `bool?`, ngoài việc dùng toán tử `!`, ta có thể chuyển kết quả `isBeautiful('flower')` (kiểu `bool?`) sang `bool` bằng cách nào?
+A. isBeautiful('flower') as bool
+B. isBeautiful('flower').toBool()
+C. (bool)isBeautiful('flower')
+D. bool.from(isBeautiful('flower'))
+Cau 40: Khi tạo một đối tượng từ lớp trong Dart (có sound null safety), quy tắc nào áp dụng cho các biến thành viên không thể nhận giá trị `null` (non-nullable)?
+A. Có thể để trống không cần khởi tạo
+B. Tất cả các biến thành viên non-nullable bắt buộc phải được khởi tạo
+C. Tự động nhận giá trị `0` hoặc `""`
+D. Chỉ cần khởi tạo nếu biến là `static`
+Cau 41: Từ khóa `late` trong khai báo biến thành viên của lớp có tác dụng gì?
+A. Cho phép biến nhận giá trị `null` bất cứ lúc nào
+B. Trì hoãn quá trình khởi tạo biến thành viên (lazy initialization) cho đến khi biến được truy xuất lần đầu tiên
+C. Đánh dấu biến sẽ bị xóa ở phiên bản sau
+D. Biến chỉ được khởi tạo sau khi chương trình kết thúc
+Cau 42: Trong lớp `User` có `late final int _secretNumber = _calculateSecret();`, phương thức `_calculateSecret()` sẽ được gọi vào thời điểm nào?
+A. Ngay tại thời điểm biên dịch
+B. Ngay khi hàm xây dựng `User()` được gọi
+C. Khi thuộc tính `_secretNumber` được truy xuất lần đầu tiên
+D. Mỗi lần thuộc tính `_secretNumber` được đọc
+Cau 43: Việc dùng từ khóa `late` kết hợp với `final` trong `late final int _secretNumber = _calculateSecret();` cho phép điều gì? (Chọn 2 đáp án)
+A. Gọi phương thức thực thể `_calculateSecret()` (vốn dùng thuộc tính `name`) để khởi tạo biến
+B. Đảm bảo `_secretNumber` chỉ được khởi tạo một lần duy nhất và không thể gán lại sau đó
+C. Cho phép gán lại `_secretNumber` nhiều lần miễn là khác `null`
+D. Cho phép `_secretNumber` lưu trữ giá trị `null`
+Cau 44: Xét lớp `User` có `const User({int id = 0, String name = 'anonymous'}) : _id = id, _name = name;`. Tại sao không thể viết trực tiếp `const User({this._id = 0, this._name = 'anonymous'});`?
+A. Vì tham số có tên (named parameter) không được bắt đầu bằng dấu gạch dưới `_` (private)
+B. Vì `const` constructor không hỗ trợ tham số có tên
+C. Vì thuộc tính `final` không thể gán trong constructor
+D. Vì kiểu `int` không thể có giá trị mặc định là `0`
+Cau 45: Trong lớp `User`, hàm xây dựng `User.fromJson(Map<String, Object> json)` trích xuất `userId` bằng câu lệnh `final userId = json['id'] as int;`. Mục đích của `as int` ở đây là gì?
+A. Chuyển đổi chuỗi thành số nguyên
+B. Ép kiểu giá trị lấy từ `Map<String, Object>` sang kiểu `int`
+C. Kiểm tra xem `id` có phải là `null` không
+D. Tạo một bản sao của `json['id']`
+Cau 46: Điều gì xảy ra nếu ta dùng toán tử `!` lên một biến nullable mà tại thời điểm chạy (runtime) biến đó thực sự mang giá trị `null`?
+A. Trả về giá trị mặc định `0` hoặc `false`
+B. Chương trình bỏ qua dòng lệnh đó
+C. Phát sinh lỗi tại thời điểm thực thi (runtime exception)
+D. Trình biên dịch tự động đổi kiểu biến thành `dynamic`
+Cau 47: Trong các cách tạo đối tượng sau, cách nào giúp gán nhiều thuộc tính liên tiếp cho cùng một đối tượng mà không cần lặp lại tên biến đối tượng?
+A. Sử dụng toán tử `?.`
+B. Sử dụng ký pháp xếp tầng `..` (cascade notation)
+C. Sử dụng toán tử `??=`
+D. Sử dụng hàm `toString()`
+Cau 48: Trong Dart, một lớp có thể có tối đa bao nhiêu hàm xây dựng có tên (named constructor)?
+A. Chỉ 1
+B. Tối đa 2
+C. Không giới hạn số lượng, miễn là khác tên nhau
+D. Không hỗ trợ hàm xây dựng có tên
+Cau 49: Nếu khai báo một biến cục bộ là `int? count;` mà không gán giá trị khởi tạo, giá trị mặc định ban đầu của `count` là gì?
+A. 0
+B. null
+C. undefined
+D. Lỗi biên dịch vì chưa khởi tạo
+Cau 50: Đâu là điểm khác nhau giữa việc dùng getter `int get id => _id;` so với để thuộc tính `id` là public (`int id;`)?
+A. Getter cho phép đọc giá trị `_id` từ bên ngoài nhưng ngăn việc thay đổi trực tiếp giá trị đó (nếu không có setter)
+B. Getter bắt buộc phải gọi bằng dấu ngoặc tròn `()`
+C. Thuộc tính public không thể dùng với `const` constructor
+D. Getter chỉ dùng được cho biến `static`
+
+DAP AN
+1. B
+2. B
+3. B
+4. C
+5. C
+6. A
+7. C
+8. B
+9. B
+10. B
+11. A
+12. A,B
+13. B
+14. B
+15. A
+16. B
+17. B
+18. B
+19. A,B
+20. C
+21. B
+22. C
+23. B
+24. C
+25. A,B
+26. C
+27. C
+28. A,B
+29. B
+30. A,B
+31. B
+32. C
+33. B
+34. B
+35. A
+36. C
+37. B
+38. B
+39. A
+40. B
+41. B
+42. C
+43. A,B
+44. A
+45. B
+46. C
+47. B
+48. C
+49. B
+50. A
